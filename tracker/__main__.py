@@ -17,6 +17,7 @@ from .render import render, update_readme
 
 ROOT = Path(__file__).resolve().parent.parent
 JOBS, CACHE = ROOT / "data/jobs.json", ROOT / "data/cache.json"
+DETAILS_PER_RUN = 250  # per company; a longer backlog continues in the next run
 MISSES_TO_CLOSE = 2  # a posting must be absent from this many successful checks before it is removed
 
 
@@ -31,7 +32,10 @@ def save(path, data):
 def check(company, platform, spec, cache):
     """Return (matching jobs, facts to cache, number of India postings, number of descriptions that failed)."""
     postings = sources.fetch(platform, spec)
-    todo = [p for p in postings if classify.maybe_relevant(p["title"])]
+    todo = [p for p in postings if p["title"] is None or classify.maybe_relevant(p["title"])]
+    unread = [p for p in todo if "text" not in p and f"{company}:{p['id']}" not in cache]
+    later = {p["id"] for p in unread[DETAILS_PER_RUN:]}
+    todo = [p for p in todo if p["id"] not in later]
     broken = []
 
     def examine(p):
@@ -46,7 +50,11 @@ def check(company, platform, spec, cache):
             except Exception as e:  # one bad posting must not lose the rest; it is retried next run
                 broken.append(f"{p['title']}: {type(e).__name__}")
                 return key, None, None
-            f = classify.facts(d.get("text")) | {k: d[k] for k in ("posted", "deadline", "locations") if d.get(k)}
+            f = d if d.get("skip") else classify.facts(d.get("text")) | {
+                k: d[k] for k in ("title", "posted", "deadline", "locations") if d.get(k)}
+        if f.get("skip"):
+            return key, f, None
+        p = p | {"title": f.get("title") or p["title"]}
         field = classify.field_of(p["title"], p.get("dept"))
         if not field and classify.GENERIC.match(p["title"]) and f.get("software") and not classify.OFF_TOPIC.search(p.get("dept") or ""):
             field = "SWE"
@@ -60,7 +68,7 @@ def check(company, platform, spec, cache):
 
     results = sources.pmap(examine, todo)
     facts = {k: f for (k, f, _), p in zip(results, todo) if f is not None and "text" not in p}
-    return {k: j for k, _, j in results if j}, facts, len(postings), broken
+    return {k: j for k, _, j in results if j}, facts, len(postings), broken, len(later)
 
 
 def notify(jobs):
@@ -109,8 +117,9 @@ def main():
                 failed.append(name)
                 print(f"FAILED {name}: {type(res).__name__}: {str(res)[:150]}", file=sys.stderr)
                 continue
-            found, facts, total, broken = res
-            print(f"{name}: {total} in India, {len(found)} match ({took:.0f}s)"
+            found, facts, total, broken, later = res
+            print(f"{name}: {total} listed, {len(found)} match ({took:.0f}s)"
+                  + (f"; {later} more to read next run" if later else "")
                   + (f"; {len(broken)} descriptions failed, e.g. {broken[0]}" if broken else ""))
             cache = {k: v for k, v in cache.items() if not k.startswith(name + ":")} | facts
             for k, j in found.items():

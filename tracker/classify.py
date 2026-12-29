@@ -38,11 +38,11 @@ FIELDS = [
     ("Data", re.compile(r"\b(data|analytics engineer|business intel\w* engineer|etl|big ?data|database|bi (engineer|developer))\b", I)),
     ("Systems", re.compile(
         r"(c\+\+|\b(systems? (software|engineer\w*|programm\w*|develop\w*|intern)|kernel|firmware|embedded|compiler|"
-        r"device drivers?|low.latency|infrastructure|sre|site reliability|devops|platform engineer\w*|distributed|storage|"
+        r"device drivers?|low.latency|infrastructure|sre|reliability engineer\w*|site reliability|devops|platform engineer\w*|distributed|storage|"
         r"gpu|cloud (engineer|developer)|linux|production engineer\w*|network(ing)? (software|engineer|developer))\b)", I)),
     ("SWE", re.compile(
         r"\b(software|sw|sde|swe|sdet|develop(er|ment)|programmer|back.?end|front.?end|full.?stack|android|ios|mobile|web|java|"
-        r"python|golang|member of technical staff|mts|technology (analyst|associate|intern)|application\w* engineer|"
+        r"python|golang|member of technical staff|mts|member,? tech|technology (analyst|associate|intern)|application\w* engineer|"
         r"security engineer|automation engineer|qa engineer|quality assurance engineer|test engineer|computer scientist|tech(nology)? (graduate|intern))\b", I)),
 ]
 # Titles such as "Intern" or "Graduate Engineer Trainee" say nothing about the field: look at the department and text.
@@ -107,6 +107,7 @@ PHD = re.compile(r"\bph\.?\s?d\b|\bdoctoral\b(?<!pre-doctoral)(?<!predoctoral)",
 def too_senior(title):
     title = STAFF_OK.sub(" ", tidy(title))
     title = re.sub(r"\bi\s*/\s*ii\b", "I", title, flags=I)  # "Engineer I/II" is open to level 1
+    title = re.sub(r"\b(\w+)\s*/\s*(senior|sr\.?) \1\b", r"\1", title, flags=I)  # so is "Member/Senior Member"
     if CAMPUS.search(title):  # "2027 Campus Hire, Sr. Engineer" is the campus grade for master's graduates
         title = re.sub(r"\b(sr|senior)\b", "", title, flags=I)
     return bool(SENIOR.search(YEARS.sub(" ", title)))

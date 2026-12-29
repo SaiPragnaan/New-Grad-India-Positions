@@ -1,15 +1,17 @@
 """One function per hiring platform. Each returns the company's India postings as a list of dicts:
 
 id, title, url, locations, posted, deadline, dept, and either `text` (full description)
-or `detail` (a function that fetches {text, posted, deadline, locations} for that one job).
+or `detail` (a function that fetches {text, title, posted, deadline, locations} for that one job, or
+{"skip": True} when the job turns out not to be in India). `title` may be None until `detail` is read.
 """
+import html
 import json
 import re
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 import requests
 
@@ -211,7 +213,162 @@ def oracle(spec):
     return out
 
 
+def _posting(page):
+    """The schema.org JobPosting that careers pages embed for search engines."""
+    for block in re.findall(r"<script[^>]*ld(?:\+|&#x2B;|&#43;)json[^>]*>(.*?)</script>", page, re.S | re.I):
+        try:
+            data = json.loads(block, strict=False)
+        except ValueError:
+            continue
+        for d in data if isinstance(data, list) else data.get("@graph", [data]):
+            if d.get("@type") == "JobPosting":
+                return d
+    return None
+
+
+# Quadeye labels every office, Chicago included, with country "IN".
+ABROAD = re.compile(r"\b(chicago|new york|london|singapore|hong kong|romania|bucharest|amsterdam|dubai)\b", re.I)
+
+
+def sitemap(url):
+    """Sites that list their jobs in a sitemap for crawlers. The title is guessed from the link until the page is read."""
+    def links(u, depth=0):
+        body = http("GET", u).text
+        found = [html.unescape(x) for x in re.findall(r"<loc>\s*(.*?)\s*</loc>", body)]
+        if "<sitemapindex" in body and depth < 2:
+            return [l for part in pmap(lambda x: links(x, depth + 1), found) for l in part]
+        return found
+
+    out = []
+    for link in dict.fromkeys(links(url)):
+        m = re.search(r"/(?:jobs?|job_details|JobDetail)/(.+?)/?$", link)
+        if not m or not re.search(r"\d", m.group(1)):
+            continue
+        parts = m.group(1).split("/")
+        slug = max((p for p in parts if re.search(r"[a-z]{3}", p, re.I) and not re.fullmatch(r"[a-z]*\d+", p, re.I)), key=len, default="")
+
+        def detail(link=link):
+            d = _posting(http("GET", link).text)
+            if not d:
+                raise ValueError("no job data in page")
+            places = d.get("jobLocation") or []
+            locs = []
+            for p in places if isinstance(places, list) else [places]:
+                a = p.get("address") or {}
+                a = {"addressLocality": a} if isinstance(a, str) else a
+                country = a.get("addressCountry") or ""
+                country = country.get("name", "") if isinstance(country, dict) else country
+                locs.append(", ".join(dict.fromkeys(filter(None, (
+                    p.get("name"), a.get("addressLocality"), "India" if country == "IN" else country)))))
+            locs = [l for l in locs if in_india(l) and not ABROAD.search(l)]
+            if not locs:
+                return {"skip": True}
+            posted, deadline = day(d.get("datePosted")), day(d.get("validThrough"))
+            if posted == datetime.now(timezone.utc).date().isoformat():
+                # Some sites stamp every job with today's date and a closing date counted from it. Trust neither;
+                # the date first seen is shown instead.
+                posted = deadline = None
+            return {"title": html.unescape(d["title"]), "locations": locs, "posted": posted,
+                    "deadline": deadline,
+                    "text": "\n".join(str(d.get(k) or "") for k in ("description", "responsibilities", "qualifications"))}
+
+        out.append(dict(id=next(p for p in parts if re.search(r"\d", p) and (p != slug or len(parts) == 1)) if len(parts) > 1 else parts[0],
+                        title=re.sub(r"[-_]+", " ", unquote(slug)) or None, url=link, locations=["India"], detail=detail))
+    return out
+
+
+def _smart_page(link):
+    """Description, dates and country from a public jobs.smartrecruiters.com page."""
+    page = http("GET", link, headers={"Accept": "text/html"}).text
+    if page.lstrip().startswith("{"):  # the site's cache answers with JSON or HTML, whatever was asked for
+        d = json.loads(page)
+        if not in_india(d.get("jobAdLocation")):
+            return {"skip": True}
+        return {"text": "\n".join(s.get("text") or "" for s in d["content"]["sections"].values()),
+                "posted": day(d.get("postedDate")), "locations": [d["jobAdLocation"]]}
+    prop = lambda name: html.unescape(next(iter(re.findall(rf'itemprop="{name}"[^>]*content="([^"]*)"', page)), ""))
+    country = prop("addressCountry")
+    if country and country not in ("India", "IN", "in"):
+        return {"skip": True}
+    start = page.find('itemprop="description"')
+    return {"text": page[start:] if start > 0 else page, "posted": day(prop("datePosted")),
+            "locations": [", ".join(filter(None, (prop("addressLocality"), "India")))]}
+
+
+def smartrecruiters(company):
+    """The public careers page. (The separate API host asks robots to stay out, so it is not used.)"""
+    base = f"https://careers.smartrecruiters.com/{company}"
+    first = http("GET", base, params={"search": "India"}).text
+    pages = int(next(iter(re.findall(r'data-groups-pages="(\d+)"', first)), 1))
+    parts = [first] + pmap(lambda n: http("GET", base + "/api/groups", params={"search": "India", "page": n}).text, range(1, pages))
+    jobs = {}
+
+    def collect(chunk):
+        found = re.findall(r'<a href="([^"]+)"[^>]*js-job-ad-link[^>]*>.*?<h4[^>]*>(.*?)</h4>', chunk, re.S)
+        for link, title in found:
+            link = html.unescape(link)
+            jobs[link] = html.unescape(re.sub(r"<[^>]+>", "", title)).strip()
+        return len(found)
+
+    more = []
+    for section in "".join(parts).split("<section")[1:]:
+        collect(section)
+        place = html.unescape(next(iter(re.findall(r'<h3 class="opening-title[^>]*>(.*?)</h3>', section)), ""))
+        for value, kind in re.findall(r'data-value="([^"]*)"[^>]*data-type="([^"]*)"', section):
+            if kind != "location" or in_india(place):
+                more.append((value, kind))
+
+    def rest(args):
+        value, kind = args
+        for n in range(50):
+            if not collect(http("GET", base + "/api/more", params={
+                    "type": kind, "value": unquote(value), "page": n, "search": "India"}).text):
+                break
+
+    pmap(rest, more)
+    return [dict(id=re.search(r"/(\d+)", l).group(1), title=t, url=l, locations=["India"], detail=lambda l=l: _smart_page(l))
+            for l, t in jobs.items()]
+
+
 # ---------------------------------------------------------------- companies with their own careers site
+def swiggy(_):
+    return [dict(id=re.search(r"/(\d+)", j["u"]).group(1), title=j["t"], url=j["u"].split("?")[0], locations=[j.get("l") or "India"],
+                 posted=day(j.get("d")), dept=j.get("b"), detail=lambda u=j["u"]: _smart_page(u))
+            for j in get("https://careers.swiggy.in/api/jobs.json")["jobs"]]
+
+
+def phonepe(_):
+    return [dict(id=re.search(r"/(\d+)", j["applyUrl"]).group(1), title=j["title"], url=j["applyUrl"],
+                 locations=[f"{j.get('location') or ''}, India"], dept=j.get("department"), detail=lambda u=j["applyUrl"]: _smart_page(u))
+            for j in get("https://www.phonepe.com/apollo/job-postings/latest.json")["results"] if j.get("status") == "PUBLIC"]
+
+
+def deshaw(_):
+    page = http("GET", "https://www.deshawindia.com/careers").text
+    data = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))
+    out = []
+    # The page also carries "internalJobs", which the site does not show to the public; leave those alone.
+    for j in data["props"]["pageProps"]["regularJobs"]:
+        d, jd = j["data"], j["data"].get("jobDescription") or {}
+        if not d.get("activeOnJobsListing"):
+            continue
+        out.append(dict(id=str(d["id"]), title=d["displayName"], url="https://www.deshawindia.com/careers/" + d["jobUrl"],
+                        locations=[f"{o['name']}, India" for o in j.get("office") or []] or ["India"],
+                        deadline=day(d.get("validToDate")), dept=" ".join(j.get("category") or []),
+                        text="\n".join(str(v) for v in jd.values() if v)))
+    return out
+
+
+def atlassian(_):
+    root = "https://www.atlassian.com"
+    rows = re.findall(r'<a href="([^"]+)"[^>]*>([^<]*)</a></td><td[^>]*>(.*?)</td>', http("GET", root + "/company/careers/all-jobs").text)
+    if not rows:
+        raise ValueError("Atlassian careers page layout changed")
+    return [dict(id=re.search(r"\d+", h).group(0), title=html.unescape(t), url=h if h.startswith("http") else root + h,
+                 locations=[html.unescape(l)], detail=lambda h=h: {"text": http("GET", h if h.startswith("http") else root + h).text})
+            for h, t, l in rows if in_india(l) and re.search(r"\d", h)]
+
+
 def google(_):
     """robots.txt forbids result paging, so run several narrow searches and read only the first page of each."""
     levels = ("EARLY", "INTERN_AND_APPRENTICE")
@@ -285,8 +442,9 @@ def apple(_):
     return out
 
 
-PLATFORMS = dict(greenhouse=greenhouse, lever=lever, ashby=ashby, workday=workday, eightfold=eightfold, oracle=oracle)
-CUSTOM = dict(google=google, amazon=amazon, apple=apple)
+PLATFORMS = dict(greenhouse=greenhouse, lever=lever, ashby=ashby, workday=workday, eightfold=eightfold, oracle=oracle,
+                 smartrecruiters=smartrecruiters, sitemap=sitemap)
+CUSTOM = dict(google=google, amazon=amazon, apple=apple, swiggy=swiggy, phonepe=phonepe, deshaw=deshaw, atlassian=atlassian)
 
 
 def fetch(platform, spec):
