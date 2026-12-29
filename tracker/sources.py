@@ -1,0 +1,294 @@
+"""One function per hiring platform. Each returns the company's India postings as a list of dicts:
+
+id, title, url, locations, posted, deadline, dept, and either `text` (full description)
+or `detail` (a function that fetches {text, posted, deadline, locations} for that one job).
+"""
+import json
+import re
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from urllib.parse import urlsplit
+
+import requests
+
+from .classify import in_india
+
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; india-newgrad-jobs/1.0)", "Accept": "application/json, text/html",
+           "Accept-Encoding": "gzip, deflate"}  # some sites send zstd that requests cannot always decode
+_local = threading.local()
+_host_slots, _slots_lock = {}, threading.Lock()
+
+
+def http(method, url, **kw):
+    """Request with retries, honouring Retry-After, and never more than 4 at once per host."""
+    host = urlsplit(url).netloc
+    with _slots_lock:
+        slot = _host_slots.setdefault(host, threading.Semaphore(4))
+    if not hasattr(_local, "session"):
+        _local.session = requests.Session()
+        _local.session.headers.update(HEADERS)
+    for attempt in range(4):
+        try:
+            with slot:
+                r = _local.session.request(method, url, timeout=30, **kw)
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+            continue
+        if r.status_code not in (429, 500, 502, 503, 504) or attempt == 3:
+            r.raise_for_status()
+            return r
+        wait = r.headers.get("Retry-After", "")
+        time.sleep(min(int(wait) if wait.isdigit() else 2 ** (attempt + 1), 30))
+
+
+def get(url, **params):
+    return http("GET", url, params=params or None).json()
+
+
+def day(value):
+    """Any timestamp to YYYY-MM-DD."""
+    if value in (None, ""):
+        return None
+    if isinstance(value, (int, float)):
+        return datetime.fromtimestamp(value / 1000 if value > 1e11 else value, timezone.utc).date().isoformat()
+    return str(value)[:10]
+
+
+def pmap(fn, items):
+    with ThreadPoolExecutor(4) as ex:
+        return list(ex.map(fn, items))
+
+
+def greenhouse(board):
+    base = f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs"
+    out = []
+    for j in get(base)["jobs"]:
+        loc = j["location"]["name"]
+        if not in_india(loc):
+            continue
+
+        def detail(id=j["id"]):
+            d = get(f"{base}/{id}")
+            return {"text": d.get("content"), "deadline": day(d.get("application_deadline"))}
+
+        out.append(dict(id=str(j["id"]), title=j["title"], url=j["absolute_url"], locations=re.split(r"\s*[;|]\s*", loc),
+                        posted=day(j.get("first_published") or j.get("updated_at")),
+                        deadline=day(j.get("application_deadline")), detail=detail))
+    return out
+
+
+def lever(board):
+    out = []
+    for j in get(f"https://api.lever.co/v0/postings/{board}", mode="json"):
+        c = j.get("categories") or {}
+        locs = c.get("allLocations") or [c.get("location") or ""]
+        if j.get("country") != "IN" and not any(map(in_india, locs)):
+            continue
+        text = "\n".join([j.get("description") or "", *(f"<p>{l['text']}</p>{l['content']}" for l in j.get("lists") or []),
+                          j.get("additional") or ""])
+        out.append(dict(id=j["id"], title=j["text"], url=j["hostedUrl"], locations=locs, posted=day(j.get("createdAt")),
+                        dept=f"{c.get('department') or ''} {c.get('team') or ''}", text=text))
+    return out
+
+
+def ashby(board):
+    out = []
+    for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{board}")["jobs"]:
+        locs = [j.get("location") or ""] + [s.get("location") or "" for s in j.get("secondaryLocations") or []]
+        country = ((j.get("address") or {}).get("postalAddress") or {}).get("addressCountry") or ""
+        if j.get("isListed") is False or not (any(map(in_india, locs)) or in_india(country)):
+            continue
+        out.append(dict(id=j["id"], title=j["title"], url=j["jobUrl"], locations=locs, posted=day(j.get("publishedAt")),
+                        dept=f"{j.get('department') or ''} {j.get('team') or ''}", text=j.get("descriptionHtml")))
+    return out
+
+
+def _india_facets(facets):
+    """Workday filter ids that mean 'India': the country itself if offered, otherwise every Indian city."""
+    country, cities = {}, {}
+
+    def walk(values, param):
+        for v in values or []:
+            if "values" in v:
+                walk(v["values"], v.get("facetParameter") or param)
+            elif param:  # some sites give these filters meaningless names, so go by the value
+                name = (v.get("descriptor") or "").strip()
+                if name.lower() in ("india", "ind"):
+                    country.setdefault(param, []).append(v["id"])
+                elif in_india(name):
+                    cities.setdefault(param, []).append(v["id"])
+
+    walk(facets, None)
+    chosen = country or cities
+    return dict(sorted(chosen.items())[:1])  # filters on different parameters would be ANDed
+
+
+def workday(spec):
+    host, site = spec.split("/")
+    tenant = host.split(".")[0]
+    base = f"https://{host}.myworkdayjobs.com/wday/cxs/{tenant}/{site}"
+
+    def page(offset, facets):
+        return http("POST", base + "/jobs",
+                    json={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": ""}).json()
+
+    facets = _india_facets(page(0, {})["facets"])
+    if not facets:
+        return []
+    first = page(0, facets)
+    rows = first["jobPostings"] + [
+        j for p in pmap(lambda o: page(o, facets), range(20, min(first["total"], 2000), 20)) for j in p["jobPostings"]]
+    out = []
+    for j in rows:
+        if not j.get("externalPath"):
+            continue
+
+        def detail(path=j["externalPath"]):
+            d = http("GET", base + path).json()["jobPostingInfo"]
+            locs = [l for l in [d.get("location"), *(d.get("additionalLocations") or [])] if l]
+            return {"text": d.get("jobDescription"), "posted": day(d.get("startDate")), "deadline": day(d.get("endDate")),
+                    "locations": [l for l in locs if in_india(l)] or locs}
+
+        out.append(dict(id=j["externalPath"].rsplit("_", 1)[-1], title=j["title"],
+                        url=f"https://{host}.myworkdayjobs.com/{site}{j['externalPath']}",
+                        locations=[j.get("locationsText") or "India"], detail=detail))
+    return out
+
+
+def eightfold(spec):
+    host, domain = spec.split("/")
+
+    def page(start):
+        return get(f"https://{host}/api/pcsx/search", domain=domain, query="", location="India", start=start)["data"]
+
+    first = page(0)
+    step = len(first["positions"]) or 10
+    rows = first["positions"] + [j for p in pmap(page, range(step, first["count"], step)) for j in p["positions"]]
+    out = []
+    for j in rows:
+        locs = (j.get("locations") or []) + (j.get("standardizedLocations") or [])
+        if not any(in_india(l) or l.endswith(", IN") for l in locs):
+            continue
+
+        def detail(id=j["id"]):
+            return {"text": get(f"https://{host}/api/pcsx/position_details", position_id=id, domain=domain)["data"].get("jobDescription")}
+
+        out.append(dict(id=str(j["id"]), title=j["name"], url=f"https://{host}{j['positionUrl']}", dept=j.get("department"),
+                        locations=j.get("locations") or locs, posted=day(j.get("postedTs")), detail=detail))
+    return out
+
+
+def oracle(spec):
+    host, site = spec.split("/")
+    base = f"https://{host}/hcmRestApi/resources/latest/"
+
+    def page(offset):
+        return get(base + "recruitingCEJobRequisitions", onlyData="true", expand="requisitionList.secondaryLocations",
+                   finder=f"findReqs;siteNumber={site},limit=25,offset={offset},keyword=India,sortBy=POSTING_DATES_DESC")["items"][0]
+
+    first = page(0)
+    rows = first["requisitionList"] + [
+        j for p in pmap(page, range(25, min(first["TotalJobsCount"], 2000), 25)) for j in p["requisitionList"]]
+    out = []
+    for j in rows:
+        locs = [j.get("PrimaryLocation") or ""] + [s.get("Name") or "" for s in j.get("secondaryLocations") or []]
+        if j.get("PrimaryLocationCountry") != "IN" and not any(map(in_india, locs)):
+            continue
+
+        def detail(id=j["Id"]):
+            d = get(base + "recruitingCEJobRequisitionDetails", onlyData="true", expand="all",
+                    finder=f'ById;Id="{id}",siteNumber={site}')["items"][0]
+            text = "\n".join(d.get(k) or "" for k in
+                             ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr"))
+            return {"text": text, "deadline": day(d.get("ExternalPostedEndDate"))}
+
+        out.append(dict(id=str(j["Id"]), title=j["Title"], locations=locs, posted=day(j.get("PostedDate")), detail=detail,
+                        dept=j.get("JobFamily"), url=f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{j['Id']}"))
+    return out
+
+
+# ---------------------------------------------------------------- companies with their own careers site
+def google(_):
+    """robots.txt forbids result paging, so run several narrow searches and read only the first page of each."""
+    levels = ("EARLY", "INTERN_AND_APPRENTICE")
+    queries = ("", "software engineer", "machine learning", "research", "data", "student researcher", "graduate", "infrastructure")
+    url = "https://www.google.com/about/careers/applications/jobs/results/"
+
+    def search(args):
+        level, q = args
+        params = {"location": "India", "target_level": level, "sort_by": "date", **({"q": q} if q else {})}
+        page = http("GET", url, params=params).text
+        m = re.search(r"AF_initDataCallback\(\{key: 'ds:1'.*?data:(.*?), sideChannel", page, re.S)
+        if not m:
+            raise ValueError("Google careers page layout changed")
+        return json.loads(m.group(1))[0] or []
+
+    found = {j[0]: j for rows in pmap(search, [(l, q) for l in levels for q in queries]) for j in rows}
+    out = []
+    for j in found.values():
+        locs = [l[0] for l in j[9] or []]
+        if not any(map(in_india, locs)):
+            continue
+        slug = re.sub(r"[^a-z0-9]+", "-", j[1].lower()).strip("-")
+        out.append(dict(id=j[0], title=j[1], url=f"{url}{j[0]}-{slug}", locations=locs, posted=day(j[12][0] if j[12] else None),
+                        text="\n".join(x[1] or "" for x in (j[4], j[3], j[10]) if x)))
+    return out
+
+
+def amazon(_):
+    def page(offset):
+        return get("https://www.amazon.jobs/en/search.json", **{"normalized_country_code[]": "IND"},
+                   result_limit=100, offset=offset, sort="recent")
+
+    first = page(0)
+    rows = first["jobs"] + [j for p in pmap(page, range(100, min(first["hits"], 9900), 100)) for j in p["jobs"]]
+    out = []
+    for j in rows:
+        posted = re.sub(r"\s+", " ", j.get("posted_date") or "")
+        out.append(dict(id=str(j["id_icims"]), title=j["title"], url="https://www.amazon.jobs" + j["job_path"],
+                        locations=[j.get("normalized_location") or j.get("location") or "India"], dept=j.get("job_category"),
+                        posted=datetime.strptime(posted, "%B %d, %Y").date().isoformat() if posted else None,
+                        text=(j.get("basic_qualifications") or "") + "\n" + (j.get("description") or "")))
+    return out
+
+
+def apple(_):
+    def hydrate(url, **params):
+        m = re.search(r'__staticRouterHydrationData = JSON\.parse\("(.*?)"\);', http("GET", url, params=params).text, re.S)
+        if not m:
+            raise ValueError("Apple careers page layout changed")
+        return json.loads(json.loads(f'"{m.group(1)}"'))["loaderData"]
+
+    def page(n):
+        return hydrate("https://jobs.apple.com/en-us/search", location="india-INDC", page=n)["search"]
+
+    first = page(1)
+    size = len(first["searchResults"]) or 20
+    rows = first["searchResults"] + [
+        j for p in pmap(page, range(2, first["totalRecords"] // size + 2)) for j in p["searchResults"]]
+    out = []
+    for j in rows:
+        url = f"https://jobs.apple.com/en-us/details/{j['positionId']}/{j['transformedPostingTitle']}"
+
+        def detail(url=url):
+            d = hydrate(url)["jobDetails"]["jobsData"]
+            return {"text": "\n".join(str(d.get(k) or "") for k in ("minimumQualifications", "description", "jobSummary"))}
+
+        out.append(dict(id=str(j["positionId"]), title=j["postingTitle"], url=url, posted=day(j.get("postDateInGMT")),
+                        dept=(j.get("team") or {}).get("teamName"), detail=detail,
+                        locations=[", ".join(filter(None, (l.get("city") or l.get("name"), l.get("countryName"))))
+                                   for l in j.get("locations") or []] or ["India"]))
+    return out
+
+
+PLATFORMS = dict(greenhouse=greenhouse, lever=lever, ashby=ashby, workday=workday, eightfold=eightfold, oracle=oracle)
+CUSTOM = dict(google=google, amazon=amazon, apple=apple)
+
+
+def fetch(platform, spec):
+    jobs = {j["id"]: j for j in (CUSTOM[spec] if platform == "custom" else PLATFORMS[platform])(spec)}
+    return list(jobs.values())
