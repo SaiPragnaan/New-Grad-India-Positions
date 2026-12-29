@@ -31,6 +31,8 @@ class Titles(unittest.TestCase):
             ("Software Engineer, C++ Low Latency, New Grad", "SWE", "newgrad"),
             ("Member of Technical Staff - New Grad", "SWE", "newgrad"),
             ("Data Engineer", "Data", "unstated"),
+            ("Member/Senior Member, Data Engineer (Data Extraction)", "Data", "unstated"),
+            ("2027 Graduate - Systems Engineer", "Systems", "newgrad"),
         ]:
             self.assertTrue(maybe_relevant(title), title)
             self.assertEqual((field_of(title), level_of(title, {})), (field, level), title)
@@ -40,7 +42,7 @@ class Titles(unittest.TestCase):
                       "Reference Data Management Representative", "Product Management Intern", "Senior Software Engineer",
                       "Software Development Engineer II, FinTech", "Staff Applied Scientist I", "Software Engineer 2",
                       "Software Engineer - Python/Go - 5 to 8 yrs - BLR", "Associate Director, Data Science",
-                      "Corporate Analytics & Portfolio Management, Analyst", "Associate Engineer - DFT"):
+                      "Corporate Analytics & Portfolio Management, Analyst", "Associate Engineer - DFT", "Senior Member, Tech (Comply Tech) - Frontend"):
             self.assertIsNone(verdict(title), title)
 
     def test_generic_title_uses_description(self):
