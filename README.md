@@ -3,9 +3,11 @@
 Software, systems, AI/ML, data and quant openings in India for students and new graduates, collected every 3 hours from the companies' own careers feeds. Every link goes to the company's posting.
 
 <!-- jobs:start -->
-**100 new grad / entry-level** and **22 internship** openings across 155 companies. Last changed 2026-12-29.
+**101 new grad / entry-level** and **22 internship** openings across 155 companies. Last changed 2026-12-29.
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
+
+Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, Barclays, BlackRock, Broadcom, Cadence, Cisco, Citi, CrowdStrike, Deutsche Bank, Fidelity, Genesys, Guidewire, HPE, Intel, KLA, LSEG, Lowe's, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, PayPal, Philips, Red Hat, Samsung, Sprinklr, Target, Thomson Reuters, Trimble, Wells Fargo, Workday, Zoom, eBay.
 
 ## New grad / entry level
 
@@ -90,6 +92,7 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **Amazon** | [Applied Scientist I, Amazon Shipping](https://www.amazon.jobs/en/jobs/10557374/applied-scientist-i-amazon-shipping) | AI/ML | Gurugram | 2026-09-23 |  |
 | **Amazon** | [Software Dev Engineer I FTC](https://www.amazon.jobs/en/jobs/10551515/software-dev-engineer-i-ftc) | SWE | Bengaluru | 2026-09-17 |  |
 | **Apple** | [Junior Software Development Engineer in Test, Retail Engineering - IS&T](https://jobs.apple.com/en-us/details/200682312/junior-software-development-engineer-in-test-retail-engineering-is-t) | SWE | Bengaluru | 2026-09-11 |  |
+| **Amazon** | [Network Development Engineer, Corporate Network Engineering - Core](https://www.amazon.jobs/en/jobs/10535923/network-development-engineer-corporate-network-engineering-core) | SWE | Bengaluru | 2026-09-10 |  |
 | **Qualcomm** | [2027 Campus Hire_Engineer_SW](https://careers.qualcomm.com/careers/job/446719783573) | SWE | Hyderabad | 2026-09-09 |  |
 | **Infineon** | [Junior Software Developer (Contract)](https://infineon.eightfold.ai/careers/job/563808971932858) | SWE | Bengaluru | 2026-09-07 |  |
 | **Qualcomm** | [AI Engineer](https://careers.qualcomm.com/careers/job/446719366353) | AI/ML | Bengaluru | 2026-09-01 |  |
