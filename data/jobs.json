@@ -770,6 +770,42 @@
   "title": "Algorithm Developer",
   "url": "https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Algorithm-Developer_R2635683-1"
  },
+ "Arcesium:4853118007": {
+  "company": "Arcesium",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Hyderabad, Gurugram"
+  ],
+  "posted": "2025-10-23",
+  "title": "Software Engineer - Test Engineering",
+  "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/4853118007"
+ },
+ "Arista:744000103096425": {
+  "company": "Arista",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-01-12",
+  "title": "Software Engineer- SONiC",
+  "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000103096425-software-engineer-sonic"
+ },
+ "Arista:744000154647541": {
+  "company": "Arista",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-10-09",
+  "title": "Network System Test Engineer (Manual/Solution)",
+  "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000154647541-network-system-test-engineer-manual-solution-"
+ },
  "Atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
   "company": "Atlan",
   "field": "AI/ML",
@@ -807,6 +843,19 @@
   "posted": "2026-12-28",
   "title": "Platform Engineering",
   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Platform-Engineering_JR-0000100184"
+ },
+ "Barclays:JR-0000117056-1": {
+  "company": "Barclays",
+  "deadline": "2026-12-30",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Chennai, DLF IT Park"
+  ],
+  "posted": "2026-12-29",
+  "title": "Reporting Developer",
+  "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Reporting-Developer_JR-0000117056-1"
  },
  "Barclays:JR-0000123295-1": {
   "company": "Barclays",
@@ -897,6 +946,30 @@
   "posted": "2026-12-22",
   "title": "Algo Engineer (Software Engineer), Municipals (PMG), Analyst",
   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Algo-Engineer--Software-Engineer---Municipals--PMG---Analyst_R267637"
+ },
+ "Bolna:5224acad-a878-41ae-88da-b2be6678b3d0": {
+  "company": "Bolna",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru"
+  ],
+  "posted": "2026-12-09",
+  "title": "Data Scientist",
+  "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0"
+ },
+ "Cerebras:c2198d42-ccad-4bee-aa43-83027aa5e46e": {
+  "company": "Cerebras",
+  "field": "AI/ML",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, IND"
+  ],
+  "posted": "2026-10-09",
+  "title": "Full Stack Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/cerebras/c2198d42-ccad-4bee-aa43-83027aa5e46e"
  },
  "Cisco:2026312": {
   "company": "Cisco",
@@ -1202,6 +1275,115 @@
   "title": "Vermilion Developer",
   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Gurgaon-Haryana-India/Performance-Reporting-Analyst_26965522"
  },
+ "CloudSEK:6251277004": {
+  "company": "CloudSEK",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "intern",
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-12-21",
+  "title": "Security Researcher - Intern",
+  "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004"
+ },
+ "CloudSEK:6264006004": {
+  "company": "CloudSEK",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-11-24",
+  "title": "Threat Researcher - 1",
+  "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6264006004"
+ },
+ "Continental:744000152599925": {
+  "company": "Continental",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Mysuru, India"
+  ],
+  "posted": "2026-09-30",
+  "title": "Salesforce DevOps Engineer",
+  "url": "https://jobs.smartrecruiters.com/Continental/744000152599925-salesforce-devops-engineer"
+ },
+ "D. E. Shaw:7310": {
+  "company": "D. E. Shaw",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Hyderabad, India",
+   "Gurugram, India"
+  ],
+  "title": "Member/Senior Member, Tech Ops (GAI Tech)",
+  "url": "https://www.deshawindia.com/careers/Member-Senior-Member-Tech-Ops-GAI-Tech-7310"
+ },
+ "D. E. Shaw:8617": {
+  "company": "D. E. Shaw",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Hyderabad, India",
+   "Bengaluru, India",
+   "Gurugram, India"
+  ],
+  "title": "Member/Senior Member, Data Engineer (Data Extraction)",
+  "url": "https://www.deshawindia.com/careers/Member-Senior-Member-Data-Engineer-Data-Extraction-8617"
+ },
+ "DXC Technology:51582605": {
+  "company": "DXC Technology",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "IND - HR - NOIDA"
+  ],
+  "posted": "2026-09-17",
+  "title": "Vantage/wmA Developer",
+  "url": "https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/IND---HR---NOIDA/Vantage-wmA-Developer_51582605"
+ },
+ "DXC Technology:51592355": {
+  "company": "DXC Technology",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "IND - HR - NOIDA"
+  ],
+  "posted": "2026-11-23",
+  "title": "RR-0452079-Insurance Software Engineer",
+  "url": "https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/IND---HR---NOIDA/RR-0452079-Insurance-Software-Engineer_51592355"
+ },
+ "DXC Technology:51596512": {
+  "company": "DXC Technology",
+  "field": "AI/ML",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "IND - TN - CHENNAI"
+  ],
+  "posted": "2026-12-20",
+  "title": "ML Platform Engineer with strong Site Reliability Engineering (SRE)",
+  "url": "https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/IND---TN---CHENNAI/ML-Platform-Engineer-with-strong-Site-Reliability-Engineering--SRE-_51596512"
+ },
+ "DeepIntent:5987259004": {
+  "company": "DeepIntent",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Pune, India "
+  ],
+  "posted": "2026-05-15",
+  "title": "Software Engineer - Data",
+  "url": "https://job-boards.greenhouse.io/deepintent/jobs/5987259004"
+ },
  "Deliveroo:8456045": {
   "company": "Deliveroo",
   "field": "SWE",
@@ -1237,6 +1419,30 @@
   "posted": "2026-11-02",
   "title": "Trading Enabler Analyst",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Trading-Enabler-Analyst_R0457309"
+ },
+ "Experian:744000161059610": {
+  "company": "Experian",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Hyderabad, India"
+  ],
+  "posted": "2026-11-11",
+  "title": "BI Developer (Oracle Apex)",
+  "url": "https://jobs.smartrecruiters.com/Experian/744000161059610-bi-developer-oracle-apex-"
+ },
+ "F5:RP1039790": {
+  "company": "F5",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Hyderabad (SEZ)"
+  ],
+  "posted": "2026-12-23",
+  "title": "Cloud Infrastructure / Platform Engineer - FinOps",
+  "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Cloud-Infrastructure---Platform-Engineer---FinOps_RP1039790"
  },
  "GitLab:8867649002": {
   "company": "GitLab",
@@ -1285,6 +1491,18 @@
   "posted": "2026-12-09",
   "title": "Quality Assurance Engineer",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002"
+ },
+ "GlobalFoundries:JR-2602192-1": {
+  "company": "GlobalFoundries",
+  "field": "AI/ML",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "IND - Maharashtra - Pune"
+  ],
+  "posted": "2026-12-09",
+  "title": "AI/ML Compiler & Runtime Software Engineer",
+  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/IND---Maharashtra---Pune/AI-ML-Compiler---Runtime-Software-Engineer_JR-2602192-1"
  },
  "Google:109976286780105414": {
   "company": "Google",
@@ -1389,6 +1607,42 @@
   "title": "Quantitative Analyst",
   "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/6947471002"
  },
+ "HP:3154694-2": {
+  "company": "HP",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2025-12-16",
+  "title": "Data Scientist",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Data-Scientist_3154694-2"
+ },
+ "HP:3159851": {
+  "company": "HP",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-02-17",
+  "title": "India Development Centre (IDC)",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/India-Development-Centre--IDC-_3159851"
+ },
+ "HP:3168584-1": {
+  "company": "HP",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-09-10",
+  "title": "India Development Centre - IDC",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/India-Development-Centre---IDC_3168584-1"
+ },
  "HPE:1191423": {
   "company": "HPE",
   "field": "AI/ML",
@@ -1461,6 +1715,18 @@
   "posted": "2026-12-21",
   "title": "Networking Software Engineer – Data Plane",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Networking-Software-Engineer---Data-Plane_1219753-1"
+ },
+ "Headout:575a9f45-486b-4368-a69c-aab596733817": {
+  "company": "Headout",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru"
+  ],
+  "posted": "2026-12-08",
+  "title": "Software Engineer in Test",
+  "url": "https://jobs.ashbyhq.com/headout/575a9f45-486b-4368-a69c-aab596733817"
  },
  "Hevo Data:4eccaf98-ba19-42ea-b040-e0976d4dadfe": {
   "company": "Hevo Data",
@@ -1550,6 +1816,18 @@
   "posted": "2026-11-16",
   "title": "IT Software Engineer Salesforce Data Cloud (f/m/div)",
   "url": "https://infineon.eightfold.ai/careers/job/563808972296614"
+ },
+ "Instawork:4590775006": {
+  "company": "Instawork",
+  "field": "AI/ML",
+  "first_seen": "2026-12-29",
+  "level": "intern",
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2025-08-07",
+  "title": "QA Interns || Robotics",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4590775006"
  },
  "Intel:JR0290481-1": {
   "company": "Intel",
@@ -1711,6 +1989,30 @@
   "title": "Core Platform Engineer – Platform – India",
   "url": "https://jobs.ashbyhq.com/lyzr/e0a202b1-4845-4bcc-8738-b9123fdd7641"
  },
+ "MUFG:10078060-WD": {
+  "company": "MUFG",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-09-21",
+  "title": "Java Developer",
+  "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Java-Developer_10078060-WD"
+ },
+ "MUFG:10081013-WD": {
+  "company": "MUFG",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-25",
+  "title": "DOT NET Developer - Analyst",
+  "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/DOT-NET-Developer---Analyst_10081013-WD"
+ },
  "Marvell:2604253": {
   "company": "Marvell",
   "field": "AI/ML",
@@ -1812,6 +2114,18 @@
   "posted": "2026-07-28",
   "title": "MTS - Analog Design",
   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Bengaluru-India/MTS---Analog-Design_JR106926"
+ },
+ "Micron:JR106972": {
+  "company": "Micron",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Sanand - 303A - AT/SSD/MOD, India"
+  ],
+  "posted": "2026-10-19",
+  "title": "Global Quality Product Quality and Reliability Engineer",
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Global-Quality-Product-Quality-and-Reliability-Engineer_JR106972"
  },
  "Micron:JR115190": {
   "company": "Micron",
@@ -1935,6 +2249,18 @@
   "title": "Security and Automation Engineer",
   "url": "https://jobs.lever.co/mindtickle/d62b36db-b088-48c7-a606-4ed458e30208"
  },
+ "Morgan Stanley:549801634533": {
+  "company": "Morgan Stanley",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Mumbai, Maharashtra, India"
+  ],
+  "posted": "2026-12-16",
+  "title": "Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)",
+  "url": "https://morganstanley.eightfold.ai/careers/job/549801634533"
+ },
  "Motorola Solutions:R68186": {
   "company": "Motorola Solutions",
   "field": "SWE",
@@ -2056,6 +2382,44 @@
   "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
  },
+ "NielsenIQ:744000164776070": {
+  "company": "NielsenIQ",
+  "field": "AI/ML",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Vadodara, India"
+  ],
+  "posted": "2026-12-02",
+  "title": "Research Associate",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164776070-research-associate"
+ },
+ "Northern Trust:R159413-1": {
+  "company": "Northern Trust",
+  "deadline": "2026-12-31",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-11",
+  "title": "Analyst (Python) - Software Engineering",
+  "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Analyst---Software-Engineering_R159413-1"
+ },
+ "Northern Trust:R162452": {
+  "company": "Northern Trust",
+  "deadline": "2026-12-31",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-16",
+  "title": "Quantitative Engineer - Associate",
+  "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Quantitative-Engineer---Associate_R162452"
+ },
  "OpenAI:bf036b23-cd23-46d0-a02f-4b1483f4698a": {
   "company": "OpenAI",
   "field": "AI/ML",
@@ -2161,6 +2525,78 @@
   "title": "Machine Learning, AI Intern",
   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940"
  },
+ "PhonePe:1000000000003063": {
+  "company": "PhonePe",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-25",
+  "title": "Site Reliability Engineer - On-Prem (1 to 4 Years)",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003063-site-reliability-engineer-on-prem-1-to-4-years-"
+ },
+ "PhonePe:1000000000004487": {
+  "company": "PhonePe",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-21",
+  "title": "Site Reliability Engineer - On-Prem (1 to 4 Years)",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487-site-reliability-engineer-on-prem-1-to-4-years-"
+ },
+ "PhonePe:1000000000007750": {
+  "company": "PhonePe",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-03",
+  "title": "Software Engineer - iOS",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007750-software-engineer-ios-"
+ },
+ "PhonePe:1000000000008138": {
+  "company": "PhonePe",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-08",
+  "title": "Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008138-site-reliability-engineer-aws-1-to-4-years-bangalore"
+ },
+ "PhonePe:1000000000008144": {
+  "company": "PhonePe",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-08",
+  "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144-site-reliability-engineer-big-data-1-to-3-years-"
+ },
+ "PhonePe:1000000000008588": {
+  "company": "PhonePe",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-14",
+  "title": "Site Reliability Engineer (1 to 3 Years) - Pune",
+  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588-site-reliability-engineer-1-to-3-years-pune"
+ },
  "Plane:0076054c-1df5-4f73-88b0-2af635e20f51": {
   "company": "Plane",
   "field": "SWE",
@@ -2208,6 +2644,43 @@
   "posted": "2025-12-26",
   "title": "Software Engineer, Backend (Node.js)",
   "url": "https://jobs.ashbyhq.com/plane/188f905e-3f6f-4569-9a32-d8ec48dfe656"
+ },
+ "Proofpoint:R14190": {
+  "company": "Proofpoint",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, India - Remote"
+  ],
+  "posted": "2026-05-13",
+  "title": "Backend Golang Developer",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Bengaluru-India---Remote/Backend-Golang-Developer_R14190"
+ },
+ "Proofpoint:R14192": {
+  "company": "Proofpoint",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru, India - Remote"
+  ],
+  "posted": "2026-05-13",
+  "title": "Backend Golang Developer",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Bengaluru-India---Remote/Backend-Golang-Developer_R14192"
+ },
+ "Proofpoint:R15075": {
+  "company": "Proofpoint",
+  "deadline": "2027-04-01",
+  "field": "AI/ML",
+  "first_seen": "2026-12-29",
+  "level": "intern",
+  "locations": [
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-03",
+  "title": "AI Research Intern",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
  },
  "Pure Storage:8169046": {
   "company": "Pure Storage",
@@ -2329,6 +2802,139 @@
   "title": "Devops Engineer",
   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8476128"
  },
+ "Quadeye:10": {
+  "company": "Quadeye",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "intern",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "2027 Intern - Software Developer (Product)",
+  "url": "https://www.quadeye.com/jobs/10/2027-intern-software-developer-product"
+ },
+ "Quadeye:12": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "intern",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "2027 Intern - Quant Researcher",
+  "url": "https://www.quadeye.com/jobs/12/2027-intern-quant-researcher"
+ },
+ "Quadeye:33": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "Quantitative Researcher - Machine Learning / Data Science",
+  "url": "https://www.quadeye.com/jobs/33/quantitative-researcher-machine-learning-data-science"
+ },
+ "Quadeye:34": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "Quantitative Researcher Commodity, Crypto and India",
+  "url": "https://www.quadeye.com/jobs/34/quantitative-researcher-commodity-crypto-and-india"
+ },
+ "Quadeye:36": {
+  "company": "Quadeye",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "Systems Engineer - (C++ Developer)",
+  "url": "https://www.quadeye.com/jobs/36/systems-engineer-c-developer"
+ },
+ "Quadeye:37": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "Quantitative Researcher - Derivatives and Crypto",
+  "url": "https://www.quadeye.com/jobs/37/quantitative-researcher-derivatives-and-crypto"
+ },
+ "Quadeye:39": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "Quantitative Researcher- Derivatives",
+  "url": "https://www.quadeye.com/jobs/39/quantitative-researcher-derivatives"
+ },
+ "Quadeye:40": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "Quantitative Researcher- All Asset Classes",
+  "url": "https://www.quadeye.com/jobs/40/quantitative-researcher-all-asset-classes"
+ },
+ "Quadeye:46": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "Quantitative Researcher- All Asset Classes | All Market",
+  "url": "https://www.quadeye.com/jobs/46/quantitative-researcher-all-asset-classes-all-market"
+ },
+ "Quadeye:47": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Gurugram, India",
+   "Remote, India"
+  ],
+  "title": "Quantitative Trader",
+  "url": "https://www.quadeye.com/jobs/47/quantitative-trader"
+ },
+ "Quadeye:8": {
+  "company": "Quadeye",
+  "field": "Systems",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "2027 Graduate - Systems Engineer",
+  "url": "https://www.quadeye.com/jobs/8/2027-graduate-systems-engineer"
+ },
+ "Quadeye:9": {
+  "company": "Quadeye",
+  "field": "Quant",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Gurugram, India"
+  ],
+  "title": "2027 Graduate - Quantitative Researcher",
+  "url": "https://www.quadeye.com/jobs/9/2027-graduate-quantitative-researcher"
+ },
  "Qualcomm:446717035100": {
   "company": "Qualcomm",
   "field": "AI/ML",
@@ -2388,6 +2994,18 @@
   "posted": "2026-12-10",
   "title": "Interim Engineering Intern_2027_SW",
   "url": "https://careers.qualcomm.com/careers/job/446719785836"
+ },
+ "Qualcomm:446719935404": {
+  "company": "Qualcomm",
+  "field": "AI/ML",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-07-23",
+  "title": "Engineer/Senior Engineer- ML Libraries/ARM",
+  "url": "https://careers.qualcomm.com/careers/job/446719935404"
  },
  "Qualcomm:446720816242": {
   "company": "Qualcomm",
@@ -2727,6 +3345,58 @@
   "title": "Software Engineer",
   "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847"
  },
+ "S&P Global:332720-1": {
+  "company": "S&P Global",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Hyderabad, Telangana",
+   "Gurugram, Haryana",
+   "Noida, Uttarpradesh"
+  ],
+  "posted": "2026-12-16",
+  "title": "Network Security Engineer",
+  "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Network-Security-Engineer_332720-1"
+ },
+ "S&P Global:333898-2": {
+  "company": "S&P Global",
+  "deadline": "2027-01-04",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "intern",
+  "locations": [
+   "Ahmedabad, Gujarat"
+  ],
+  "posted": "2026-12-24",
+  "title": "Apprentice, Data Research",
+  "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Data-Research_333898-2"
+ },
+ "S&P Global:333914-1": {
+  "company": "S&P Global",
+  "deadline": "2027-01-01",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Hyderabad, Telangana"
+  ],
+  "posted": "2026-12-28",
+  "title": "Data Research – Associate",
+  "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Data-Research---Associate_333914-1"
+ },
+ "Safe Security:6c2f5678-38a5-40ac-a0d7-f5274a1fd620": {
+  "company": "Safe Security",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "New Delhi"
+  ],
+  "posted": "2025-09-30",
+  "title": "Software Development Engineer I",
+  "url": "https://jobs.lever.co/safe/6c2f5678-38a5-40ac-a0d7-f5274a1fd620"
+ },
  "Salesforce:JR350272": {
   "company": "Salesforce",
   "deadline": "2026-12-30",
@@ -2764,6 +3434,18 @@
   "title": "Data Scientist",
   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8951153002"
  },
+ "Smallest.ai:f0879803-4119-4278-bcfc-4f0b25df943b": {
+  "company": "Smallest.ai",
+  "field": "SWE",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bengaluru"
+  ],
+  "posted": "2026-10-22",
+  "title": "Software Engineer - Systems and Reliablity",
+  "url": "https://jobs.ashbyhq.com/smallest/f0879803-4119-4278-bcfc-4f0b25df943b"
+ },
  "Squarepoint Capital:239376": {
   "company": "Squarepoint Capital",
   "field": "Quant",
@@ -2800,6 +3482,19 @@
   "title": "Junior Quant Researcher - ML Alpha Research",
   "url": "https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464"
  },
+ "State Street:R-801556": {
+  "company": "State Street",
+  "deadline": "2026-12-31",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "unstated",
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-24",
+  "title": "Data Engineer - Oficer",
+  "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Data-Engineer---Oficer_R-801556"
+ },
  "Tower Research Capital:8441554": {
   "company": "Tower Research Capital",
   "field": "Quant",
@@ -2823,6 +3518,32 @@
   "posted": "2021-04-27",
   "title": "Associate Software Engineer - Test Automation",
   "url": "https://jobs.lever.co/veeva/d0704c83-8c0f-4545-8a40-eb48bcfec299"
+ },
+ "Verizon:R-1102824-1": {
+  "company": "Verizon",
+  "deadline": "2027-01-09",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "Chennai, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-22",
+  "title": "Analyst-Data Rptg & Analysis",
+  "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Chennai-India/Analyst-Data-Rptg---Analysis_R-1102824-1"
+ },
+ "Visa:REF087958W": {
+  "company": "Visa",
+  "field": "Data",
+  "first_seen": "2026-12-29",
+  "level": "newgrad",
+  "locations": [
+   "IN - Bengaluru, India"
+  ],
+  "posted": "2026-12-17",
+  "title": "Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W"
  },
  "WorldQuant:4673030006": {
   "company": "WorldQuant",

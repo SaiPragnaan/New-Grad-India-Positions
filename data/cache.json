@@ -1,4 +1,19 @@
 {
+ "AQR:7493464": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "AQR:8112238": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "AQR:8230054": {
+  "grad": false,
+  "software": true,
+  "years": 7.0
+ },
  "Adobe:R173016": {
   "grad": false,
   "locations": [
@@ -58,6 +73,11 @@
   "grad": false,
   "software": false,
   "years": 10.0
+ },
+ "Apple:200608564": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
  },
  "Apple:200622263": {
   "grad": false,
@@ -577,6 +597,165 @@
   "software": true,
   "years": 4.0
  },
+ "Arcesium:4853118007": {
+  "grad": false,
+  "software": true,
+  "years": 0.6
+ },
+ "Arista:744000101547755": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-01-05",
+  "software": true,
+  "years": 2.0
+ },
+ "Arista:744000103096425": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-01-12",
+  "software": true,
+  "years": 1.0
+ },
+ "Arista:744000103241897": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-01-13",
+  "software": true,
+  "years": 3.0
+ },
+ "Arista:744000121126778": {
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-04-16",
+  "software": true,
+  "years": 10.0
+ },
+ "Arista:744000132384569": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-06-16",
+  "software": true,
+  "years": 6.0
+ },
+ "Arista:744000132384629": {
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-06-16",
+  "software": true,
+  "years": 6.0
+ },
+ "Arista:744000132384634": {
+  "grad": false,
+  "locations": [
+   "Chennai, Tamil Nadu, India"
+  ],
+  "posted": "2026-06-16",
+  "software": true,
+  "years": 6.0
+ },
+ "Arista:744000132384890": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-06-16",
+  "software": true,
+  "years": 6.0
+ },
+ "Arista:744000143091750": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-08-12",
+  "software": true,
+  "years": 5.0
+ },
+ "Arista:744000146960659": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-02",
+  "software": true,
+  "years": 5.0
+ },
+ "Arista:744000150058443": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-17",
+  "software": true,
+  "years": 4.0
+ },
+ "Arista:744000154647541": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-10-09",
+  "software": true,
+  "years": null
+ },
+ "Arista:744000157964409": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-27",
+  "software": true,
+  "years": 5.0
+ },
+ "Arista:744000158051849": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-27",
+  "software": true,
+  "years": 5.0
+ },
+ "Arista:744000163144459": {
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-11-23",
+  "software": true,
+  "years": 5.0
+ },
+ "Arista:744000164729099": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 5.0
+ },
+ "AstraZeneca:R-267238-1": {
+  "deadline": "2027-01-04",
+  "grad": false,
+  "locations": [
+   "India - Chennai"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 12.0
+ },
  "Barclays:JR-0000091499": {
   "deadline": "2026-12-31",
   "grad": false,
@@ -594,6 +773,16 @@
    "Pune, Gera Commerzone SEZ"
   ],
   "posted": "2026-12-28",
+  "software": true,
+  "years": null
+ },
+ "Barclays:JR-0000117056-1": {
+  "deadline": "2026-12-30",
+  "grad": false,
+  "locations": [
+   "Chennai, DLF IT Park"
+  ],
+  "posted": "2026-12-29",
   "software": true,
   "years": null
  },
@@ -655,6 +844,21 @@
   "posted": "2026-12-23",
   "software": true,
   "years": null
+ },
+ "BitGo:8362046002": {
+  "grad": false,
+  "software": true,
+  "years": 6.0
+ },
+ "BitGo:8869949002": {
+  "grad": false,
+  "software": false,
+  "years": 6.0
+ },
+ "BitGo:8879340002": {
+  "grad": false,
+  "software": false,
+  "years": 4.0
  },
  "BlackRock:R260054": {
   "deadline": "2027-01-31",
@@ -755,6 +959,15 @@
   "grad": false,
   "software": true,
   "years": 2.0
+ },
+ "Ciena:R032028": {
+  "grad": false,
+  "locations": [
+   "Gurugram"
+  ],
+  "posted": "2026-10-29",
+  "software": true,
+  "years": 4.0
  },
  "Cisco:2011903": {
   "grad": false,
@@ -1089,6 +1302,15 @@
   "posted": "2026-12-03",
   "software": false,
   "years": 5.0
+ },
+ "Cisco:2028173-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-09",
+  "software": true,
+  "years": 8.0
  },
  "Cisco:2028363": {
   "grad": false,
@@ -2636,15 +2858,245 @@
   "software": false,
   "years": 2.0
  },
+ "CloudSEK:6210527004": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "CloudSEK:6251277004": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "CloudSEK:6264006004": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
  "Coinbase:8165441": {
   "grad": false,
   "software": false,
   "years": 3.0
  },
+ "Contentstack:8012782003": {
+  "grad": false,
+  "software": false,
+  "years": 6.0
+ },
+ "Continental:744000047118282": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2025-03-11",
+  "software": false,
+  "years": 2.0
+ },
+ "Continental:744000048934665": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2025-03-20",
+  "software": false,
+  "years": 2.0
+ },
+ "Continental:744000148716589": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-10",
+  "software": true,
+  "years": 5.0
+ },
+ "Continental:744000152599925": {
+  "grad": false,
+  "locations": [
+   "Mysuru, India"
+  ],
+  "posted": "2026-09-30",
+  "software": true,
+  "years": null
+ },
+ "Continental:744000154002299": {
+  "grad": false,
+  "locations": [
+   "Electronic City,  Bengaluru, India"
+  ],
+  "posted": "2026-10-07",
+  "software": true,
+  "years": 4.0
+ },
+ "Couchbase:4738379006": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "DXC Technology:51582605": {
+  "grad": false,
+  "locations": [
+   "IND - HR - NOIDA"
+  ],
+  "posted": "2026-09-17",
+  "software": false,
+  "years": null
+ },
+ "DXC Technology:51583891": {
+  "grad": false,
+  "locations": [
+   "IND - HR - NOIDA"
+  ],
+  "posted": "2026-10-09",
+  "software": true,
+  "years": 4.0
+ },
+ "DXC Technology:51584626-1": {
+  "grad": false,
+  "locations": [
+   "IND - MH - MUMBAI"
+  ],
+  "posted": "2026-09-01",
+  "software": true,
+  "years": 3.0
+ },
+ "DXC Technology:51584725": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": 5.0
+ },
+ "DXC Technology:51586514": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 2.0
+ },
+ "DXC Technology:51587368": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-11-10",
+  "software": true,
+  "years": 2.0
+ },
+ "DXC Technology:51587689": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-09-24",
+  "software": false,
+  "years": 5.0
+ },
+ "DXC Technology:51589973": {
+  "grad": false,
+  "locations": [
+   "IND - MP - INDORE"
+  ],
+  "posted": "2026-11-20",
+  "software": false,
+  "years": 4.0
+ },
+ "DXC Technology:51592355": {
+  "grad": false,
+  "locations": [
+   "IND - HR - NOIDA"
+  ],
+  "posted": "2026-11-23",
+  "software": false,
+  "years": null
+ },
+ "DXC Technology:51593073": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": 4.0
+ },
+ "DXC Technology:51593266": {
+  "grad": false,
+  "locations": [
+   "IND - HR - NOIDA"
+  ],
+  "posted": "2026-11-25",
+  "software": false,
+  "years": 3.0
+ },
+ "DXC Technology:51593439-1": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 7.0
+ },
+ "DXC Technology:51593441": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-11-10",
+  "software": true,
+  "years": 8.0
+ },
+ "DXC Technology:51596414": {
+  "grad": false,
+  "locations": [
+   "IND - KA - BANGALORE"
+  ],
+  "posted": "2026-12-15",
+  "software": false,
+  "years": 3.0
+ },
+ "DXC Technology:51596512": {
+  "grad": false,
+  "locations": [
+   "IND - TN - CHENNAI"
+  ],
+  "posted": "2026-12-20",
+  "software": true,
+  "years": null
+ },
  "Databricks:8998855002": {
   "grad": false,
   "software": false,
   "years": 4.0
+ },
+ "DeepIntent:5987259004": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "DeepIntent:6204899004": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "DeepIntent:6241731004": {
+  "grad": false,
+  "software": true,
+  "years": 1.5
+ },
+ "DeepIntent:6263851004": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "DeepIntent:6265171004": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
  },
  "Deliveroo:8456045": {
   "grad": false,
@@ -2686,6 +3138,51 @@
   "posted": "2026-11-02",
   "software": true,
   "years": null
+ },
+ "Experian:744000161059610": {
+  "grad": false,
+  "locations": [
+   "Hyderabad, India"
+  ],
+  "posted": "2026-11-11",
+  "software": false,
+  "years": null
+ },
+ "F5:RP1039790": {
+  "grad": false,
+  "locations": [
+   "Hyderabad (SEZ)"
+  ],
+  "posted": "2026-12-23",
+  "software": false,
+  "years": null
+ },
+ "FactSet:R33425": {
+  "grad": false,
+  "locations": [
+   "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)"
+  ],
+  "posted": "2026-11-10",
+  "software": true,
+  "years": 5.0
+ },
+ "FactSet:R33490": {
+  "grad": false,
+  "locations": [
+   "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)"
+  ],
+  "posted": "2026-12-07",
+  "software": true,
+  "years": 5.0
+ },
+ "FactSet:R33492": {
+  "grad": false,
+  "locations": [
+   "India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3)"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 5.0
  },
  "Genesys:JR113375": {
   "grad": false,
@@ -2741,6 +3238,68 @@
   "software": false,
   "years": 3.0
  },
+ "GlobalFoundries:JR-2404025": {
+  "grad": false,
+  "locations": [
+   "IND - Karnataka - Bengaluru - North"
+  ],
+  "posted": "2026-02-27",
+  "software": false,
+  "years": null
+ },
+ "GlobalFoundries:JR-2602192-1": {
+  "grad": false,
+  "locations": [
+   "IND - Maharashtra - Pune"
+  ],
+  "posted": "2026-12-09",
+  "software": true,
+  "years": 1.0
+ },
+ "GlobalFoundries:JR-2602594": {
+  "grad": false,
+  "locations": [
+   "IND - Karnataka - Bengaluru - Central",
+   "IND - Maharashtra - Pune",
+   "IND - Karnataka - Bengaluru - North",
+   "Hyderabad"
+  ],
+  "posted": "2026-10-29",
+  "software": false,
+  "years": 6.0
+ },
+ "GlobalFoundries:JR-2602966": {
+  "grad": false,
+  "locations": [
+   "IND - Karnataka - Bengaluru - North"
+  ],
+  "posted": "2026-07-31",
+  "software": false,
+  "years": 4.0
+ },
+ "GlobalFoundries:JR-2603702-1": {
+  "grad": false,
+  "locations": [
+   "IND - Karnataka - Bengaluru - North",
+   "IND - Karnataka - Bengaluru - Central"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 8.0
+ },
+ "GlobalFoundries:JR-2606179-1": {
+  "grad": false,
+  "locations": [
+   "IND - Maharashtra - Pune",
+   "IND - Karnataka - Bengaluru - Central"
+  ],
+  "posted": "2026-11-04",
+  "software": true,
+  "years": 4.0
+ },
+ "Grab:744000152899085": {
+  "skip": true
+ },
  "Graviton Research Capital:4004918002": {
   "grad": false,
   "software": false,
@@ -2762,6 +3321,11 @@
   "years": null
  },
  "Graviton Research Capital:8147013002": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Graviton Research Capital:8781321002": {
   "grad": false,
   "software": true,
   "years": 2.0
@@ -2801,6 +3365,60 @@
   "posted": "2026-12-02",
   "software": true,
   "years": 3.0
+ },
+ "HP:3154694-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2025-12-16",
+  "software": true,
+  "years": null
+ },
+ "HP:3159851": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-02-17",
+  "software": false,
+  "years": null
+ },
+ "HP:3165880-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-11-03",
+  "software": true,
+  "years": 3.0
+ },
+ "HP:3168584-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-09-10",
+  "software": false,
+  "years": null
+ },
+ "HP:3170449-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 3.0
+ },
+ "HP:3170490-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-11-19",
+  "software": true,
+  "years": 12.0
  },
  "HPE:1191423": {
   "grad": false,
@@ -3441,6 +4059,11 @@
   "software": true,
   "years": null
  },
+ "Instawork:4590775006": {
+  "grad": false,
+  "software": false,
+  "years": 2.0
+ },
  "Intel:JR0286602": {
   "grad": false,
   "locations": [
@@ -3494,6 +4117,15 @@
   "posted": "2026-11-17",
   "software": true,
   "years": 4.0
+ },
+ "Intel:JR0289483": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-11-24",
+  "software": false,
+  "years": 5.0
  },
  "Intel:JR0289547": {
   "grad": false,
@@ -3557,6 +4189,34 @@
   "posted": "2026-12-29",
   "software": true,
   "years": 1.0
+ },
+ "Intuitive:744000143132300": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-08-12",
+  "software": false,
+  "years": 8.0
+ },
+ "Intuitive:744000153403619": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-05",
+  "software": true,
+  "years": 4.0
+ },
+ "JFrog:8420234": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "JFrog:8420240": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
  },
  "KLA:2636502": {
   "grad": false,
@@ -3946,6 +4606,160 @@
   "software": true,
   "years": 1.0
  },
+ "LinkedIn:744000167366988": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 2.0
+ },
+ "MUFG:10077058-WD": {
+  "grad": false,
+  "locations": [
+   "India - Mumbai Branch (BKC)"
+  ],
+  "posted": "2026-06-25",
+  "software": false,
+  "years": 5.0
+ },
+ "MUFG:10077481-WD": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-06-24",
+  "software": false,
+  "years": 3.0
+ },
+ "MUFG:10078060-WD": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-09-21",
+  "software": false,
+  "years": null
+ },
+ "MUFG:10078409-WD": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-08-04",
+  "software": true,
+  "years": 8.0
+ },
+ "MUFG:10079182-WD-2": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-09-24",
+  "software": false,
+  "years": 6.0
+ },
+ "MUFG:10079431-WD-1": {
+  "grad": false,
+  "locations": [
+   "India - Mumbai Branch (BKC)"
+  ],
+  "posted": "2026-09-25",
+  "software": false,
+  "years": 2.0
+ },
+ "MUFG:10079497-WD-1": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)",
+   "MUFG Global Service Private Ltd. - Pune"
+  ],
+  "posted": "2026-09-17",
+  "software": true,
+  "years": 3.0
+ },
+ "MUFG:10080458-WD-1": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-06",
+  "software": true,
+  "years": 2.0
+ },
+ "MUFG:10080520-WD-1": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-11",
+  "software": false,
+  "years": 10.0
+ },
+ "MUFG:10080521-WD-1": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-11",
+  "software": false,
+  "years": 5.0
+ },
+ "MUFG:10080675-WD": {
+  "grad": false,
+  "locations": [
+   "India - New Delhi Branch"
+  ],
+  "posted": "2026-11-16",
+  "software": false,
+  "years": 6.0
+ },
+ "MUFG:10080757-WD-2": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-16",
+  "software": true,
+  "years": 2.0
+ },
+ "MUFG:10080763-WD": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-13",
+  "software": true,
+  "years": 5.0
+ },
+ "MUFG:10080855-WD": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-18",
+  "software": true,
+  "years": 3.0
+ },
+ "MUFG:10081013-WD": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": null
+ },
+ "MUFG:10081379-WD-2": {
+  "grad": false,
+  "locations": [
+   "MUFG Global Service Private Ltd. - Bengaluru (BCIT)"
+  ],
+  "posted": "2026-12-21",
+  "software": false,
+  "years": 5.0
+ },
  "Maersk:R192435": {
   "grad": true,
   "locations": [
@@ -4039,6 +4853,2006 @@
   "software": false,
   "years": 8.0
  },
+ "Meta:1001245402541256": {
+  "skip": true
+ },
+ "Meta:1001507553013147": {
+  "skip": true
+ },
+ "Meta:1010403672130173": {
+  "skip": true
+ },
+ "Meta:1010937694678906": {
+  "skip": true
+ },
+ "Meta:1012096054809383": {
+  "skip": true
+ },
+ "Meta:1013029088279316": {
+  "skip": true
+ },
+ "Meta:1016147127616653": {
+  "skip": true
+ },
+ "Meta:1018315140966528": {
+  "skip": true
+ },
+ "Meta:1019023187115447": {
+  "skip": true
+ },
+ "Meta:1019098644606906": {
+  "skip": true
+ },
+ "Meta:1019587750697118": {
+  "skip": true
+ },
+ "Meta:1023092976990066": {
+  "skip": true
+ },
+ "Meta:1023154190171838": {
+  "skip": true
+ },
+ "Meta:1023297133814750": {
+  "skip": true
+ },
+ "Meta:1023800746932113": {
+  "skip": true
+ },
+ "Meta:1027001140424022": {
+  "skip": true
+ },
+ "Meta:1027492196490833": {
+  "skip": true
+ },
+ "Meta:1027757380349917": {
+  "skip": true
+ },
+ "Meta:1028996116950025": {
+  "skip": true
+ },
+ "Meta:1030344333459517": {
+  "skip": true
+ },
+ "Meta:1031032768371242": {
+  "skip": true
+ },
+ "Meta:1031603826679930": {
+  "skip": true
+ },
+ "Meta:1032486706154756": {
+  "skip": true
+ },
+ "Meta:1038226098734847": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-07-01",
+  "software": true,
+  "title": "ASIC Engineer, Design Verification",
+  "years": 6.0
+ },
+ "Meta:1047956890981577": {
+  "skip": true
+ },
+ "Meta:1048049836887307": {
+  "skip": true
+ },
+ "Meta:1048284581217404": {
+  "skip": true
+ },
+ "Meta:1050177734644029": {
+  "skip": true
+ },
+ "Meta:1050656780699848": {
+  "skip": true
+ },
+ "Meta:1050865923976384": {
+  "skip": true
+ },
+ "Meta:1053192694324641": {
+  "skip": true
+ },
+ "Meta:1053305197675966": {
+  "skip": true
+ },
+ "Meta:1055258313794341": {
+  "skip": true
+ },
+ "Meta:1061685746738012": {
+  "skip": true
+ },
+ "Meta:1061795906099278": {
+  "skip": true
+ },
+ "Meta:1061832823523863": {
+  "skip": true
+ },
+ "Meta:1062032900196411": {
+  "skip": true
+ },
+ "Meta:1062146936728112": {
+  "skip": true
+ },
+ "Meta:1062583486402341": {
+  "skip": true
+ },
+ "Meta:1063946209792967": {
+  "skip": true
+ },
+ "Meta:1064155186370895": {
+  "skip": true
+ },
+ "Meta:1070147800777577": {
+  "skip": true
+ },
+ "Meta:1070865265322507": {
+  "skip": true
+ },
+ "Meta:1074024352049491": {
+  "skip": true
+ },
+ "Meta:1075389717795087": {
+  "skip": true
+ },
+ "Meta:1077183915190935": {
+  "skip": true
+ },
+ "Meta:1078260851861948": {
+  "skip": true
+ },
+ "Meta:1078555431621233": {
+  "skip": true
+ },
+ "Meta:1078872338374844": {
+  "skip": true
+ },
+ "Meta:1079627324896327": {
+  "skip": true
+ },
+ "Meta:1084428050580464": {
+  "skip": true
+ },
+ "Meta:1084587480946081": {
+  "skip": true
+ },
+ "Meta:1086151640855627": {
+  "skip": true
+ },
+ "Meta:1086502401129423": {
+  "skip": true
+ },
+ "Meta:1086884784057067": {
+  "skip": true
+ },
+ "Meta:1094628856764257": {
+  "skip": true
+ },
+ "Meta:1095695516417829": {
+  "skip": true
+ },
+ "Meta:1096443896755762": {
+  "skip": true
+ },
+ "Meta:1099237849230868": {
+  "skip": true
+ },
+ "Meta:1099441729787962": {
+  "skip": true
+ },
+ "Meta:1100647539653532": {
+  "skip": true
+ },
+ "Meta:1101189332938258": {
+  "skip": true
+ },
+ "Meta:1102480206144794": {
+  "skip": true
+ },
+ "Meta:1105424948927978": {
+  "skip": true
+ },
+ "Meta:1105677638566510": {
+  "skip": true
+ },
+ "Meta:1107154275003262": {
+  "skip": true
+ },
+ "Meta:1110879381568123": {
+  "skip": true
+ },
+ "Meta:1112322581632595": {
+  "skip": true
+ },
+ "Meta:1112603071314216": {
+  "skip": true
+ },
+ "Meta:1114515371646131": {
+  "skip": true
+ },
+ "Meta:1115457674878736": {
+  "skip": true
+ },
+ "Meta:1118179174549006": {
+  "skip": true
+ },
+ "Meta:1120246580831156": {
+  "skip": true
+ },
+ "Meta:1121061487198475": {
+  "skip": true
+ },
+ "Meta:1121828427300243": {
+  "skip": true
+ },
+ "Meta:1123262887278541": {
+  "skip": true
+ },
+ "Meta:1125933666493700": {
+  "skip": true
+ },
+ "Meta:1126386997113911": {
+  "skip": true
+ },
+ "Meta:1126899676481179": {
+  "skip": true
+ },
+ "Meta:1129574636745960": {
+  "skip": true
+ },
+ "Meta:1133607676345910": {
+  "skip": true
+ },
+ "Meta:1133946719401422": {
+  "skip": true
+ },
+ "Meta:1136354555738164": {
+  "skip": true
+ },
+ "Meta:1139865145249047": {
+  "skip": true
+ },
+ "Meta:1139887762235474": {
+  "skip": true
+ },
+ "Meta:1140741035136616": {
+  "skip": true
+ },
+ "Meta:1141335791853416": {
+  "skip": true
+ },
+ "Meta:1141624422205525": {
+  "skip": true
+ },
+ "Meta:1144181248272927": {
+  "skip": true
+ },
+ "Meta:1144505648496677": {
+  "skip": true
+ },
+ "Meta:1147386151339314": {
+  "skip": true
+ },
+ "Meta:1147556521353379": {
+  "skip": true
+ },
+ "Meta:1149590921138924": {
+  "skip": true
+ },
+ "Meta:1151356350748440": {
+  "skip": true
+ },
+ "Meta:1151602707382306": {
+  "skip": true
+ },
+ "Meta:1151950804119089": {
+  "skip": true
+ },
+ "Meta:1155263317248978": {
+  "skip": true
+ },
+ "Meta:1156010767045524": {
+  "skip": true
+ },
+ "Meta:1157120480511542": {
+  "grad": false,
+  "locations": [
+   "Gurgaon, India, Gurgaon, India"
+  ],
+  "posted": "2026-11-30",
+  "software": false,
+  "title": "Public Policy Manager, India",
+  "years": 10.0
+ },
+ "Meta:1157623203700639": {
+  "skip": true
+ },
+ "Meta:1159789876480295": {
+  "skip": true
+ },
+ "Meta:1160173373062983": {
+  "skip": true
+ },
+ "Meta:1162184956309538": {
+  "skip": true
+ },
+ "Meta:1162454883371561": {
+  "skip": true
+ },
+ "Meta:1163260232775705": {
+  "skip": true
+ },
+ "Meta:1165956655947586": {
+  "skip": true
+ },
+ "Meta:1167939459178411": {
+  "skip": true
+ },
+ "Meta:1168799399028708": {
+  "skip": true
+ },
+ "Meta:1168925102171753": {
+  "skip": true
+ },
+ "Meta:1169040629421002": {
+  "grad": false,
+  "locations": [
+   "Mumbai, India, Mumbai, India"
+  ],
+  "posted": "2026-12-14",
+  "software": false,
+  "title": "Client Partner - Financial Services",
+  "years": 7.0
+ },
+ "Meta:1170241752590890": {
+  "skip": true
+ },
+ "Meta:1170527559024641": {
+  "skip": true
+ },
+ "Meta:1172768971855228": {
+  "skip": true
+ },
+ "Meta:1174484095113472": {
+  "skip": true
+ },
+ "Meta:1174692835146874": {
+  "skip": true
+ },
+ "Meta:1175501598509771": {
+  "skip": true
+ },
+ "Meta:1176937274687383": {
+  "skip": true
+ },
+ "Meta:1179649934451406": {
+  "skip": true
+ },
+ "Meta:1179914281250695": {
+  "skip": true
+ },
+ "Meta:1181252721301212": {
+  "skip": true
+ },
+ "Meta:1181642137575132": {
+  "skip": true
+ },
+ "Meta:1182031294274726": {
+  "skip": true
+ },
+ "Meta:1182314127688102": {
+  "skip": true
+ },
+ "Meta:1182422647651082": {
+  "skip": true
+ },
+ "Meta:1187958502273564": {
+  "skip": true
+ },
+ "Meta:1191104166717755": {
+  "skip": true
+ },
+ "Meta:1193291693145257": {
+  "skip": true
+ },
+ "Meta:1197871019082672": {
+  "skip": true
+ },
+ "Meta:1198735375923955": {
+  "skip": true
+ },
+ "Meta:1200055949124180": {
+  "skip": true
+ },
+ "Meta:1201426332340927": {
+  "grad": false,
+  "locations": [
+   "Gurgaon, India, Gurgaon, India"
+  ],
+  "posted": "2026-12-14",
+  "software": false,
+  "title": "Public Policy Manager, Strategic Response Policy",
+  "years": 10.0
+ },
+ "Meta:1203016587809246": {
+  "skip": true
+ },
+ "Meta:1206110849029302": {
+  "skip": true
+ },
+ "Meta:1209043004893414": {
+  "skip": true
+ },
+ "Meta:1212783797947097": {
+  "skip": true
+ },
+ "Meta:1213381114967782": {
+  "skip": true
+ },
+ "Meta:1220089580446143": {
+  "skip": true
+ },
+ "Meta:1223843270332620": {
+  "skip": true
+ },
+ "Meta:1224473440536433": {
+  "skip": true
+ },
+ "Meta:1228846816759577": {
+  "skip": true
+ },
+ "Meta:1229945984832289": {
+  "skip": true
+ },
+ "Meta:1238249364564427": {
+  "skip": true
+ },
+ "Meta:1276926793901855": {
+  "skip": true
+ },
+ "Meta:1277398403727586": {
+  "skip": true
+ },
+ "Meta:1277771494565971": {
+  "skip": true
+ },
+ "Meta:1278473358193132": {
+  "skip": true
+ },
+ "Meta:1283364266159062": {
+  "skip": true
+ },
+ "Meta:1288834486094873": {
+  "skip": true
+ },
+ "Meta:1296230207698571": {
+  "skip": true
+ },
+ "Meta:1307734557921429": {
+  "skip": true
+ },
+ "Meta:1336334539566931": {
+  "skip": true
+ },
+ "Meta:1346637694687934": {
+  "skip": true
+ },
+ "Meta:1363180574984325": {
+  "skip": true
+ },
+ "Meta:1373603594867455": {
+  "skip": true
+ },
+ "Meta:1373697218136616": {
+  "skip": true
+ },
+ "Meta:1374944864644668": {
+  "skip": true
+ },
+ "Meta:1379969380674941": {
+  "skip": true
+ },
+ "Meta:1380648274069496": {
+  "skip": true
+ },
+ "Meta:1381403427393368": {
+  "skip": true
+ },
+ "Meta:1382338574054675": {
+  "skip": true
+ },
+ "Meta:1383588067176943": {
+  "skip": true
+ },
+ "Meta:1385075853585083": {
+  "skip": true
+ },
+ "Meta:1385120943705766": {
+  "skip": true
+ },
+ "Meta:1390888449604521": {
+  "skip": true
+ },
+ "Meta:1391579109078509": {
+  "skip": true
+ },
+ "Meta:1391737762386085": {
+  "skip": true
+ },
+ "Meta:1392405056173265": {
+  "skip": true
+ },
+ "Meta:1394915781774041": {
+  "skip": true
+ },
+ "Meta:1397212694826926": {
+  "skip": true
+ },
+ "Meta:1400453972255145": {
+  "skip": true
+ },
+ "Meta:1403870205235329": {
+  "skip": true
+ },
+ "Meta:1406087328180524": {
+  "skip": true
+ },
+ "Meta:1412629094407475": {
+  "skip": true
+ },
+ "Meta:1416549056773684": {
+  "skip": true
+ },
+ "Meta:1416898639859504": {
+  "skip": true
+ },
+ "Meta:1419329117926909": {
+  "skip": true
+ },
+ "Meta:1420853345578936": {
+  "skip": true
+ },
+ "Meta:1424516936229124": {
+  "skip": true
+ },
+ "Meta:1428978125312655": {
+  "skip": true
+ },
+ "Meta:1429008335773176": {
+  "skip": true
+ },
+ "Meta:1431630225750624": {
+  "skip": true
+ },
+ "Meta:1432499278390948": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-10-29",
+  "software": false,
+  "title": "Forward Deployed Engineer, Enterprise AI (Bangalore)",
+  "years": 4.0
+ },
+ "Meta:1434154382200527": {
+  "skip": true
+ },
+ "Meta:1435584105043784": {
+  "skip": true
+ },
+ "Meta:1435698018748066": {
+  "skip": true
+ },
+ "Meta:1436615821934863": {
+  "skip": true
+ },
+ "Meta:1438513018018212": {
+  "skip": true
+ },
+ "Meta:1438523398456873": {
+  "skip": true
+ },
+ "Meta:1440766381530344": {
+  "skip": true
+ },
+ "Meta:1441208201111348": {
+  "skip": true
+ },
+ "Meta:1442149171184618": {
+  "skip": true
+ },
+ "Meta:1446699654285629": {
+  "skip": true
+ },
+ "Meta:1447201557503496": {
+  "skip": true
+ },
+ "Meta:1455343886118674": {
+  "skip": true
+ },
+ "Meta:1455804789817348": {
+  "skip": true
+ },
+ "Meta:1455976896722903": {
+  "skip": true
+ },
+ "Meta:1458974916132836": {
+  "skip": true
+ },
+ "Meta:1460936037111355": {
+  "skip": true
+ },
+ "Meta:1461164175486256": {
+  "skip": true
+ },
+ "Meta:1463640159052438": {
+  "skip": true
+ },
+ "Meta:1466388538850943": {
+  "skip": true
+ },
+ "Meta:1467618968078530": {
+  "skip": true
+ },
+ "Meta:1467640208651964": {
+  "skip": true
+ },
+ "Meta:1468763265366666": {
+  "skip": true
+ },
+ "Meta:1469513825336753": {
+  "skip": true
+ },
+ "Meta:1475483788092881": {
+  "skip": true
+ },
+ "Meta:1476374641074357": {
+  "skip": true
+ },
+ "Meta:1478668027795676": {
+  "skip": true
+ },
+ "Meta:1478745077202332": {
+  "skip": true
+ },
+ "Meta:1481937976921461": {
+  "skip": true
+ },
+ "Meta:1482654180642143": {
+  "skip": true
+ },
+ "Meta:1482829803819229": {
+  "skip": true
+ },
+ "Meta:1485143910434470": {
+  "skip": true
+ },
+ "Meta:1489207229762040": {
+  "skip": true
+ },
+ "Meta:1494123969078009": {
+  "skip": true
+ },
+ "Meta:1495307885284022": {
+  "skip": true
+ },
+ "Meta:1497515718628019": {
+  "skip": true
+ },
+ "Meta:1505309724221503": {
+  "skip": true
+ },
+ "Meta:1505410424873243": {
+  "skip": true
+ },
+ "Meta:1505453715043868": {
+  "skip": true
+ },
+ "Meta:1505899738040251": {
+  "skip": true
+ },
+ "Meta:1506071248013060": {
+  "skip": true
+ },
+ "Meta:1507641867358116": {
+  "skip": true
+ },
+ "Meta:1508340500461438": {
+  "skip": true
+ },
+ "Meta:1510576574212840": {
+  "skip": true
+ },
+ "Meta:1512065736047495": {
+  "skip": true
+ },
+ "Meta:1513917620622763": {
+  "skip": true
+ },
+ "Meta:1518844336827534": {
+  "skip": true
+ },
+ "Meta:1519237106842550": {
+  "skip": true
+ },
+ "Meta:1519471390201718": {
+  "skip": true
+ },
+ "Meta:1522213942607714": {
+  "skip": true
+ },
+ "Meta:1524373675727629": {
+  "skip": true
+ },
+ "Meta:1530708702250234": {
+  "skip": true
+ },
+ "Meta:1537392101611010": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-12-15",
+  "software": false,
+  "title": "Product Management Director",
+  "years": 12.0
+ },
+ "Meta:1543033930899022": {
+  "skip": true
+ },
+ "Meta:1545399120674825": {
+  "skip": true
+ },
+ "Meta:1546217040431552": {
+  "skip": true
+ },
+ "Meta:1550711770416670": {
+  "skip": true
+ },
+ "Meta:1551507749512061": {
+  "skip": true
+ },
+ "Meta:1553890293163197": {
+  "skip": true
+ },
+ "Meta:1553981462703398": {
+  "skip": true
+ },
+ "Meta:1559003698884457": {
+  "skip": true
+ },
+ "Meta:1559676779328422": {
+  "skip": true
+ },
+ "Meta:1566155018177167": {
+  "skip": true
+ },
+ "Meta:1567168005156007": {
+  "skip": true
+ },
+ "Meta:1567974541826977": {
+  "skip": true
+ },
+ "Meta:1568520751782493": {
+  "skip": true
+ },
+ "Meta:1568866285073773": {
+  "skip": true
+ },
+ "Meta:1570526374374766": {
+  "skip": true
+ },
+ "Meta:1575742013956905": {
+  "skip": true
+ },
+ "Meta:1583033776429868": {
+  "skip": true
+ },
+ "Meta:1584010830440215": {
+  "skip": true
+ },
+ "Meta:1584033410435097": {
+  "skip": true
+ },
+ "Meta:1584046418118241": {
+  "skip": true
+ },
+ "Meta:1585631866900502": {
+  "skip": true
+ },
+ "Meta:1590981789387161": {
+  "skip": true
+ },
+ "Meta:1592359289294367": {
+  "skip": true
+ },
+ "Meta:1592438412650175": {
+  "skip": true
+ },
+ "Meta:1595642668679409": {
+  "skip": true
+ },
+ "Meta:1603473437930348": {
+  "skip": true
+ },
+ "Meta:1606503408178719": {
+  "skip": true
+ },
+ "Meta:1610270957450121": {
+  "skip": true
+ },
+ "Meta:1612676913871919": {
+  "skip": true
+ },
+ "Meta:1615767092855621": {
+  "skip": true
+ },
+ "Meta:1615792219955083": {
+  "skip": true
+ },
+ "Meta:1616812923224613": {
+  "skip": true
+ },
+ "Meta:1617201660104678": {
+  "skip": true
+ },
+ "Meta:1618444803369050": {
+  "skip": true
+ },
+ "Meta:1619290696213069": {
+  "skip": true
+ },
+ "Meta:1619310463194108": {
+  "skip": true
+ },
+ "Meta:1620771789592841": {
+  "skip": true
+ },
+ "Meta:1625515955324134": {
+  "skip": true
+ },
+ "Meta:1625547319594475": {
+  "skip": true
+ },
+ "Meta:1626919348826835": {
+  "skip": true
+ },
+ "Meta:1630079122041389": {
+  "skip": true
+ },
+ "Meta:1631617535230983": {
+  "skip": true
+ },
+ "Meta:1632974211940516": {
+  "skip": true
+ },
+ "Meta:1633096478817942": {
+  "skip": true
+ },
+ "Meta:1633165088206590": {
+  "skip": true
+ },
+ "Meta:1636221097847538": {
+  "skip": true
+ },
+ "Meta:1638042967801474": {
+  "skip": true
+ },
+ "Meta:1638723163769070": {
+  "skip": true
+ },
+ "Meta:1639248364381190": {
+  "skip": true
+ },
+ "Meta:1641406750475279": {
+  "skip": true
+ },
+ "Meta:1641729270190677": {
+  "skip": true
+ },
+ "Meta:1641813793959909": {
+  "skip": true
+ },
+ "Meta:1645503493182815": {
+  "skip": true
+ },
+ "Meta:1648122343381284": {
+  "skip": true
+ },
+ "Meta:1649069223327170": {
+  "skip": true
+ },
+ "Meta:1652003733344311": {
+  "skip": true
+ },
+ "Meta:1653585749638236": {
+  "skip": true
+ },
+ "Meta:1653726129532121": {
+  "skip": true
+ },
+ "Meta:1657933385282251": {
+  "skip": true
+ },
+ "Meta:1661606045269642": {
+  "skip": true
+ },
+ "Meta:1665646581625034": {
+  "skip": true
+ },
+ "Meta:1665891037811282": {
+  "skip": true
+ },
+ "Meta:1670868001495706": {
+  "skip": true
+ },
+ "Meta:1674758030272242": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India",
+   "Mumbai, India, Mumbai, India"
+  ],
+  "posted": "2026-07-20",
+  "software": false,
+  "title": "Creative Director, International Marketing",
+  "years": 20.0
+ },
+ "Meta:1676116714093186": {
+  "skip": true
+ },
+ "Meta:1676541020697010": {
+  "skip": true
+ },
+ "Meta:1676903474082602": {
+  "skip": true
+ },
+ "Meta:1677343409989364": {
+  "skip": true
+ },
+ "Meta:1678014973457946": {
+  "skip": true
+ },
+ "Meta:1678529896662208": {
+  "skip": true
+ },
+ "Meta:1678750017179659": {
+  "skip": true
+ },
+ "Meta:1679977606935278": {
+  "skip": true
+ },
+ "Meta:1680738306922736": {
+  "skip": true
+ },
+ "Meta:1681135373559278": {
+  "skip": true
+ },
+ "Meta:1685872255913876": {
+  "skip": true
+ },
+ "Meta:1688435655553539": {
+  "skip": true
+ },
+ "Meta:1688447586058996": {
+  "skip": true
+ },
+ "Meta:1690022942358388": {
+  "skip": true
+ },
+ "Meta:1690437809449371": {
+  "skip": true
+ },
+ "Meta:1691384855945656": {
+  "skip": true
+ },
+ "Meta:1691589682565164": {
+  "skip": true
+ },
+ "Meta:1692282032594409": {
+  "skip": true
+ },
+ "Meta:1692628531801921": {
+  "skip": true
+ },
+ "Meta:1692800585841002": {
+  "skip": true
+ },
+ "Meta:1696085495552320": {
+  "skip": true
+ },
+ "Meta:1697496568544506": {
+  "skip": true
+ },
+ "Meta:1699326024937141": {
+  "skip": true
+ },
+ "Meta:1700962954937243": {
+  "skip": true
+ },
+ "Meta:1701743568294425": {
+  "skip": true
+ },
+ "Meta:1701897034667033": {
+  "skip": true
+ },
+ "Meta:1703761087566475": {
+  "skip": true
+ },
+ "Meta:1704822071642848": {
+  "skip": true
+ },
+ "Meta:1706405131066667": {
+  "skip": true
+ },
+ "Meta:1708516640623154": {
+  "skip": true
+ },
+ "Meta:1709646870834088": {
+  "skip": true
+ },
+ "Meta:1711716557400510": {
+  "skip": true
+ },
+ "Meta:1712138067367693": {
+  "skip": true
+ },
+ "Meta:1713216779808487": {
+  "skip": true
+ },
+ "Meta:1713521230163666": {
+  "skip": true
+ },
+ "Meta:1716085273021955": {
+  "skip": true
+ },
+ "Meta:1716372963526911": {
+  "skip": true
+ },
+ "Meta:1717713506367848": {
+  "skip": true
+ },
+ "Meta:1721414708926696": {
+  "skip": true
+ },
+ "Meta:1721502346224644": {
+  "skip": true
+ },
+ "Meta:1722686882157341": {
+  "skip": true
+ },
+ "Meta:1726750962115920": {
+  "skip": true
+ },
+ "Meta:1726856978909197": {
+  "skip": true
+ },
+ "Meta:1726922768424430": {
+  "skip": true
+ },
+ "Meta:1728618411914287": {
+  "skip": true
+ },
+ "Meta:1729156851493432": {
+  "skip": true
+ },
+ "Meta:1729712192138253": {
+  "skip": true
+ },
+ "Meta:1741263556937331": {
+  "skip": true
+ },
+ "Meta:1747033630209085": {
+  "skip": true
+ },
+ "Meta:1748238196304989": {
+  "skip": true
+ },
+ "Meta:1748339936263356": {
+  "skip": true
+ },
+ "Meta:1751935042548465": {
+  "skip": true
+ },
+ "Meta:1753601116368347": {
+  "skip": true
+ },
+ "Meta:1755220638866949": {
+  "skip": true
+ },
+ "Meta:1759122348532861": {
+  "skip": true
+ },
+ "Meta:1760057165819699": {
+  "skip": true
+ },
+ "Meta:1761926741754475": {
+  "skip": true
+ },
+ "Meta:1769429977466758": {
+  "skip": true
+ },
+ "Meta:1770870020490643": {
+  "skip": true
+ },
+ "Meta:1774440550364950": {
+  "skip": true
+ },
+ "Meta:1775960613501724": {
+  "skip": true
+ },
+ "Meta:1777714903507624": {
+  "skip": true
+ },
+ "Meta:1779272886591909": {
+  "skip": true
+ },
+ "Meta:1781398486203764": {
+  "skip": true
+ },
+ "Meta:1789380188995838": {
+  "skip": true
+ },
+ "Meta:1794418755199423": {
+  "skip": true
+ },
+ "Meta:1798744768209840": {
+  "skip": true
+ },
+ "Meta:1800562137670782": {
+  "skip": true
+ },
+ "Meta:1804119604135160": {
+  "skip": true
+ },
+ "Meta:1805076500545259": {
+  "skip": true
+ },
+ "Meta:1805871593942690": {
+  "skip": true
+ },
+ "Meta:1811645993254851": {
+  "skip": true
+ },
+ "Meta:1811714969850096": {
+  "skip": true
+ },
+ "Meta:1812755293205458": {
+  "skip": true
+ },
+ "Meta:1816550559629267": {
+  "skip": true
+ },
+ "Meta:1817278782937025": {
+  "skip": true
+ },
+ "Meta:1820926619136280": {
+  "skip": true
+ },
+ "Meta:1821640745640199": {
+  "skip": true
+ },
+ "Meta:1828281961786935": {
+  "skip": true
+ },
+ "Meta:1828905044780700": {
+  "skip": true
+ },
+ "Meta:1836406051056723": {
+  "skip": true
+ },
+ "Meta:1839680137188723": {
+  "skip": true
+ },
+ "Meta:1842634287090273": {
+  "skip": true
+ },
+ "Meta:1847186939636437": {
+  "skip": true
+ },
+ "Meta:1848021223006437": {
+  "skip": true
+ },
+ "Meta:1849789769345973": {
+  "skip": true
+ },
+ "Meta:1849835952851802": {
+  "skip": true
+ },
+ "Meta:1852411295782141": {
+  "skip": true
+ },
+ "Meta:1854498562466510": {
+  "skip": true
+ },
+ "Meta:1859643131946338": {
+  "skip": true
+ },
+ "Meta:1862410398245588": {
+  "skip": true
+ },
+ "Meta:1863525258169409": {
+  "skip": true
+ },
+ "Meta:1864104884808218": {
+  "skip": true
+ },
+ "Meta:1866761794487684": {
+  "skip": true
+ },
+ "Meta:1867832837892904": {
+  "skip": true
+ },
+ "Meta:1875991733421297": {
+  "skip": true
+ },
+ "Meta:1883872846321140": {
+  "skip": true
+ },
+ "Meta:1884150872626182": {
+  "skip": true
+ },
+ "Meta:1885691272599336": {
+  "skip": true
+ },
+ "Meta:1886039392386822": {
+  "skip": true
+ },
+ "Meta:1886061252565030": {
+  "skip": true
+ },
+ "Meta:1889721088833773": {
+  "skip": true
+ },
+ "Meta:1892788948394862": {
+  "skip": true
+ },
+ "Meta:1894922404836233": {
+  "skip": true
+ },
+ "Meta:1896618758027186": {
+  "skip": true
+ },
+ "Meta:1903232531024141": {
+  "skip": true
+ },
+ "Meta:1906777907122097": {
+  "skip": true
+ },
+ "Meta:1909148776743090": {
+  "skip": true
+ },
+ "Meta:1913004339725913": {
+  "skip": true
+ },
+ "Meta:1922657572055462": {
+  "skip": true
+ },
+ "Meta:1926054501729741": {
+  "skip": true
+ },
+ "Meta:1931026907586265": {
+  "skip": true
+ },
+ "Meta:1943285187038342": {
+  "skip": true
+ },
+ "Meta:1946423456740549": {
+  "skip": true
+ },
+ "Meta:1952991802037374": {
+  "skip": true
+ },
+ "Meta:1954534635924920": {
+  "skip": true
+ },
+ "Meta:1955323192103510": {
+  "skip": true
+ },
+ "Meta:1972071223955803": {
+  "skip": true
+ },
+ "Meta:1987182942659790": {
+  "skip": true
+ },
+ "Meta:2018699405745973": {
+  "skip": true
+ },
+ "Meta:2022366255149228": {
+  "skip": true
+ },
+ "Meta:2023573541674193": {
+  "skip": true
+ },
+ "Meta:2035912784006651": {
+  "skip": true
+ },
+ "Meta:2038889080121637": {
+  "skip": true
+ },
+ "Meta:2041601249825323": {
+  "skip": true
+ },
+ "Meta:2065281677624998": {
+  "skip": true
+ },
+ "Meta:2074478733432625": {
+  "skip": true
+ },
+ "Meta:2076926089596128": {
+  "skip": true
+ },
+ "Meta:2082780019279407": {
+  "skip": true
+ },
+ "Meta:2083510102283247": {
+  "skip": true
+ },
+ "Meta:2086110022265579": {
+  "skip": true
+ },
+ "Meta:2092854164702280": {
+  "skip": true
+ },
+ "Meta:2103834143641313": {
+  "skip": true
+ },
+ "Meta:2104757860111699": {
+  "skip": true
+ },
+ "Meta:2107392413997738": {
+  "skip": true
+ },
+ "Meta:2112263732733825": {
+  "skip": true
+ },
+ "Meta:2113722309536553": {
+  "skip": true
+ },
+ "Meta:2113846392549888": {
+  "skip": true
+ },
+ "Meta:2115329859097811": {
+  "skip": true
+ },
+ "Meta:2119062762001462": {
+  "skip": true
+ },
+ "Meta:2126277451575466": {
+  "skip": true
+ },
+ "Meta:2150686428888451": {
+  "skip": true
+ },
+ "Meta:2150975465508798": {
+  "skip": true
+ },
+ "Meta:2153803492149585": {
+  "skip": true
+ },
+ "Meta:2154626415429881": {
+  "skip": true
+ },
+ "Meta:2162194194667254": {
+  "skip": true
+ },
+ "Meta:2176819739360965": {
+  "skip": true
+ },
+ "Meta:2180490782513668": {
+  "skip": true
+ },
+ "Meta:2180715022825228": {
+  "skip": true
+ },
+ "Meta:2182266976043602": {
+  "skip": true
+ },
+ "Meta:2193201618154538": {
+  "skip": true
+ },
+ "Meta:2196901684265008": {
+  "skip": true
+ },
+ "Meta:2196911030886112": {
+  "skip": true
+ },
+ "Meta:2209189103138259": {
+  "skip": true
+ },
+ "Meta:2211974449401350": {
+  "skip": true
+ },
+ "Meta:2215187919424149": {
+  "skip": true
+ },
+ "Meta:2220426085498247": {
+  "skip": true
+ },
+ "Meta:2226129517969205": {
+  "skip": true
+ },
+ "Meta:2233391874108263": {
+  "skip": true
+ },
+ "Meta:2234213677445377": {
+  "skip": true
+ },
+ "Meta:2237395286830639": {
+  "skip": true
+ },
+ "Meta:2241203016462012": {
+  "skip": true
+ },
+ "Meta:2268617957253836": {
+  "skip": true
+ },
+ "Meta:2269281750552752": {
+  "skip": true
+ },
+ "Meta:2278871193049971": {
+  "skip": true
+ },
+ "Meta:2279831909459993": {
+  "skip": true
+ },
+ "Meta:2281070982817094": {
+  "skip": true
+ },
+ "Meta:2282367178830920": {
+  "skip": true
+ },
+ "Meta:2284544722467595": {
+  "skip": true
+ },
+ "Meta:2295101871223305": {
+  "skip": true
+ },
+ "Meta:2299049220936207": {
+  "skip": true
+ },
+ "Meta:2310355666487379": {
+  "skip": true
+ },
+ "Meta:2320793501830331": {
+  "skip": true
+ },
+ "Meta:2322361288548512": {
+  "skip": true
+ },
+ "Meta:2326680978102421": {
+  "skip": true
+ },
+ "Meta:2335486577027873": {
+  "skip": true
+ },
+ "Meta:2355872251876510": {
+  "skip": true
+ },
+ "Meta:2356838165115744": {
+  "skip": true
+ },
+ "Meta:2356892281747003": {
+  "skip": true
+ },
+ "Meta:2368433610564528": {
+  "skip": true
+ },
+ "Meta:2370743383693146": {
+  "skip": true
+ },
+ "Meta:2371617566946574": {
+  "skip": true
+ },
+ "Meta:2380332142707958": {
+  "skip": true
+ },
+ "Meta:2389925061779623": {
+  "skip": true
+ },
+ "Meta:2393605391403407": {
+  "skip": true
+ },
+ "Meta:2408326996652440": {
+  "skip": true
+ },
+ "Meta:2415511932187448": {
+  "skip": true
+ },
+ "Meta:2420642692010378": {
+  "skip": true
+ },
+ "Meta:2421488678622640": {
+  "skip": true
+ },
+ "Meta:2433915370787674": {
+  "skip": true
+ },
+ "Meta:2450572595421422": {
+  "skip": true
+ },
+ "Meta:2457864701708968": {
+  "skip": true
+ },
+ "Meta:2464918144030553": {
+  "skip": true
+ },
+ "Meta:2474739616386250": {
+  "skip": true
+ },
+ "Meta:2480130759129688": {
+  "skip": true
+ },
+ "Meta:2486789151677735": {
+  "skip": true
+ },
+ "Meta:2495000261308579": {
+  "skip": true
+ },
+ "Meta:2503995206787248": {
+  "skip": true
+ },
+ "Meta:25066716436359390": {
+  "skip": true
+ },
+ "Meta:2534705430272869": {
+  "skip": true
+ },
+ "Meta:2543470749484713": {
+  "grad": false,
+  "locations": [
+   "Gurgaon, India, Gurgaon, India"
+  ],
+  "posted": "2026-10-31",
+  "software": true,
+  "title": "Applied AI Architect, Meta Enterprise Platform (India)",
+  "years": 5.0
+ },
+ "Meta:2557535021423887": {
+  "skip": true
+ },
+ "Meta:2576057236250217": {
+  "skip": true
+ },
+ "Meta:2581011072359613": {
+  "skip": true
+ },
+ "Meta:2581539778923658": {
+  "skip": true
+ },
+ "Meta:2587813805031375": {
+  "skip": true
+ },
+ "Meta:2590816078008008": {
+  "skip": true
+ },
+ "Meta:2618466118649421": {
+  "skip": true
+ },
+ "Meta:2639983996421681": {
+  "skip": true
+ },
+ "Meta:2640447616470444": {
+  "skip": true
+ },
+ "Meta:2647717112305510": {
+  "skip": true
+ },
+ "Meta:2657619158074216": {
+  "skip": true
+ },
+ "Meta:2664058087376341": {
+  "grad": false,
+  "locations": [
+   "Gurgaon, India, Gurgaon, India",
+   "Mumbai, India, Mumbai, India"
+  ],
+  "posted": "2026-12-09",
+  "software": false,
+  "title": "Business Development Manager, Telco Messaging & API Partnerships",
+  "years": 8.0
+ },
+ "Meta:2675369806256575": {
+  "skip": true
+ },
+ "Meta:2681348678993026": {
+  "skip": true
+ },
+ "Meta:2691921477935597": {
+  "skip": true
+ },
+ "Meta:2699888846886727": {
+  "skip": true
+ },
+ "Meta:2700681457060166": {
+  "skip": true
+ },
+ "Meta:2703179156789065": {
+  "skip": true
+ },
+ "Meta:2707337663040171": {
+  "skip": true
+ },
+ "Meta:2708206756295104": {
+  "skip": true
+ },
+ "Meta:2709819839377555": {
+  "skip": true
+ },
+ "Meta:27114457308176161": {
+  "skip": true
+ },
+ "Meta:27256481520713890": {
+  "skip": true
+ },
+ "Meta:27754665087526682": {
+  "skip": true
+ },
+ "Meta:2775606732876692": {
+  "skip": true
+ },
+ "Meta:2777534669351461": {
+  "skip": true
+ },
+ "Meta:2787411734955554": {
+  "skip": true
+ },
+ "Meta:28014079301609056": {
+  "skip": true
+ },
+ "Meta:28124832457102718": {
+  "skip": true
+ },
+ "Meta:28245852058411164": {
+  "skip": true
+ },
+ "Meta:28481093051507524": {
+  "skip": true
+ },
+ "Meta:28622085427440843": {
+  "skip": true
+ },
+ "Meta:2889145938130511": {
+  "skip": true
+ },
+ "Meta:29030081546642214": {
+  "skip": true
+ },
+ "Meta:29044546168568671": {
+  "skip": true
+ },
+ "Meta:2922422108141088": {
+  "skip": true
+ },
+ "Meta:29302503642738038": {
+  "skip": true
+ },
+ "Meta:29305125179104964": {
+  "skip": true
+ },
+ "Meta:29358420983776961": {
+  "skip": true
+ },
+ "Meta:2955418764833759": {
+  "skip": true
+ },
+ "Meta:29634607806177757": {
+  "skip": true
+ },
+ "Meta:29735894042711656": {
+  "skip": true
+ },
+ "Meta:29794806430135909": {
+  "skip": true
+ },
+ "Meta:2983607128688068": {
+  "skip": true
+ },
+ "Meta:30074803715536707": {
+  "skip": true
+ },
+ "Meta:3075796242772521": {
+  "skip": true
+ },
+ "Meta:3108906696119886": {
+  "skip": true
+ },
+ "Meta:3179330068927252": {
+  "skip": true
+ },
+ "Meta:3221791248029792": {
+  "skip": true
+ },
+ "Meta:3265378000517806": {
+  "skip": true
+ },
+ "Meta:3410384422679511": {
+  "skip": true
+ },
+ "Meta:34138980215746375": {
+  "skip": true
+ },
+ "Meta:3414246448833665": {
+  "skip": true
+ },
+ "Meta:3421177881408026": {
+  "skip": true
+ },
+ "Meta:3455551204832865": {
+  "skip": true
+ },
+ "Meta:3557491641077012": {
+  "skip": true
+ },
+ "Meta:3579602805553049": {
+  "skip": true
+ },
+ "Meta:3606207859545659": {
+  "skip": true
+ },
+ "Meta:3619470651584996": {
+  "skip": true
+ },
+ "Meta:3661368204023469": {
+  "skip": true
+ },
+ "Meta:3713685685437806": {
+  "skip": true
+ },
+ "Meta:3727662564049855": {
+  "skip": true
+ },
+ "Meta:3752838624853950": {
+  "skip": true
+ },
+ "Meta:40169212642721848": {
+  "skip": true
+ },
+ "Meta:4043567932553615": {
+  "skip": true
+ },
+ "Meta:4099041130399756": {
+  "skip": true
+ },
+ "Meta:4174376409533796": {
+  "skip": true
+ },
+ "Meta:4276370712655722": {
+  "skip": true
+ },
+ "Meta:4300742433556946": {
+  "skip": true
+ },
+ "Meta:4306076489609814": {
+  "skip": true
+ },
+ "Meta:435020605866341": {
+  "skip": true
+ },
+ "Meta:438521235471941": {
+  "skip": true
+ },
+ "Meta:4385739228344797": {
+  "skip": true
+ },
+ "Meta:4456053234655827": {
+  "skip": true
+ },
+ "Meta:4484682335124635": {
+  "skip": true
+ },
+ "Meta:4502174973433397": {
+  "skip": true
+ },
+ "Meta:4503480619943127": {
+  "skip": true
+ },
+ "Meta:4505238863028026": {
+  "skip": true
+ },
+ "Meta:4539253743016608": {
+  "skip": true
+ },
+ "Meta:4606561916156440": {
+  "skip": true
+ },
+ "Meta:4613457905576736": {
+  "skip": true
+ },
+ "Meta:4624255451136138": {
+  "skip": true
+ },
+ "Meta:4639028663082379": {
+  "skip": true
+ },
+ "Meta:4639779289682243": {
+  "skip": true
+ },
+ "Meta:4696318910587452": {
+  "skip": true
+ },
+ "Meta:4748097332169551": {
+  "skip": true
+ },
+ "Meta:4779539398942214": {
+  "skip": true
+ },
+ "Meta:5486943914865119": {
+  "skip": true
+ },
+ "Meta:612870871828801": {
+  "skip": true
+ },
+ "Meta:613354727793690": {
+  "skip": true
+ },
+ "Meta:687249053364137": {
+  "skip": true
+ },
+ "Meta:691715269835265": {
+  "skip": true
+ },
+ "Meta:699608119727078": {
+  "skip": true
+ },
+ "Meta:704019139159184": {
+  "skip": true
+ },
+ "Meta:744914351191839": {
+  "skip": true
+ },
+ "Meta:769709699353828": {
+  "skip": true
+ },
+ "Meta:7868993783158276": {
+  "skip": true
+ },
+ "Meta:816501496761265": {
+  "skip": true
+ },
+ "Meta:831663409504316": {
+  "skip": true
+ },
+ "Meta:855251524209676": {
+  "skip": true
+ },
+ "Meta:877502507478895": {
+  "skip": true
+ },
+ "Meta:899348339326560": {
+  "skip": true
+ },
+ "Meta:902109179409028": {
+  "skip": true
+ },
+ "Meta:903804022277159": {
+  "skip": true
+ },
+ "Meta:906391792398202": {
+  "skip": true
+ },
+ "Meta:908559655650427": {
+  "skip": true
+ },
+ "Meta:913369835101676": {
+  "skip": true
+ },
+ "Meta:916838077403328": {
+  "skip": true
+ },
+ "Meta:919118150955812": {
+  "skip": true
+ },
+ "Meta:921348677281196": {
+  "skip": true
+ },
+ "Meta:922440380285797": {
+  "skip": true
+ },
+ "Meta:922800770859927": {
+  "skip": true
+ },
+ "Meta:925028560620591": {
+  "skip": true
+ },
+ "Meta:929757023499411": {
+  "skip": true
+ },
+ "Meta:931355703118349": {
+  "skip": true
+ },
+ "Meta:932919123033502": {
+  "skip": true
+ },
+ "Meta:935421859289673": {
+  "skip": true
+ },
+ "Meta:942632712213062": {
+  "skip": true
+ },
+ "Meta:944627678134503": {
+  "skip": true
+ },
+ "Meta:945520495299801": {
+  "skip": true
+ },
+ "Meta:954075164459022": {
+  "skip": true
+ },
+ "Meta:957354176761521": {
+  "skip": true
+ },
+ "Meta:957720287051540": {
+  "skip": true
+ },
+ "Meta:959228449078140": {
+  "skip": true
+ },
+ "Meta:960109816485944": {
+  "skip": true
+ },
+ "Meta:960129209791256": {
+  "skip": true
+ },
+ "Meta:960296203804116": {
+  "skip": true
+ },
+ "Meta:964072439510184": {
+  "skip": true
+ },
+ "Meta:964675182893333": {
+  "skip": true
+ },
+ "Meta:9657291271065759": {
+  "skip": true
+ },
+ "Meta:966396852519991": {
+  "skip": true
+ },
+ "Meta:967336483024875": {
+  "skip": true
+ },
+ "Meta:968590792368057": {
+  "skip": true
+ },
+ "Meta:969100159096154": {
+  "skip": true
+ },
+ "Meta:969104649572753": {
+  "skip": true
+ },
+ "Meta:969739795749328": {
+  "skip": true
+ },
+ "Meta:972158015944364": {
+  "skip": true
+ },
+ "Meta:974625728914769": {
+  "skip": true
+ },
+ "Meta:975658808735541": {
+  "skip": true
+ },
+ "Meta:979367111616403": {
+  "skip": true
+ },
+ "Meta:980930315066694": {
+  "skip": true
+ },
+ "Meta:983457374379126": {
+  "skip": true
+ },
+ "Meta:984888621045346": {
+  "skip": true
+ },
+ "Meta:987021634424487": {
+  "skip": true
+ },
+ "Meta:994737396214791": {
+  "skip": true
+ },
+ "Meta:998357492128826": {
+  "skip": true
+ },
  "Micron:JR101206": {
   "grad": false,
   "locations": [
@@ -4057,12 +6871,30 @@
   "software": true,
   "years": null
  },
+ "Micron:JR106148": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-08-14",
+  "software": false,
+  "years": 3.0
+ },
  "Micron:JR106926": {
   "grad": false,
   "locations": [
    "Bengaluru, India"
   ],
   "posted": "2026-07-28",
+  "software": false,
+  "years": null
+ },
+ "Micron:JR106972": {
+  "grad": false,
+  "locations": [
+   "Sanand - 303A - AT/SSD/MOD, India"
+  ],
+  "posted": "2026-10-19",
   "software": false,
   "years": null
  },
@@ -4100,6 +6932,15 @@
   ],
   "posted": "2026-11-06",
   "software": true,
+  "years": 3.0
+ },
+ "Micron:JR112346": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-10-12",
+  "software": false,
   "years": 3.0
  },
  "Micron:JR114208": {
@@ -4273,6 +7114,11 @@
   "grad": false,
   "software": true,
   "years": 4.0
+ },
+ "Morgan Stanley:549801634533": {
+  "grad": false,
+  "software": false,
+  "years": null
  },
  "Morgan Stanley:549801673620": {
   "grad": false,
@@ -4537,6 +7383,205 @@
   "software": true,
   "years": 4.0
  },
+ "Nasuni:5481269008": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Nasuni:5508084008": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Nasuni:5508257008": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "NielsenIQ:744000164776070": {
+  "grad": false,
+  "locations": [
+   "Vadodara, India"
+  ],
+  "posted": "2026-12-02",
+  "software": false,
+  "years": null
+ },
+ "NielsenIQ:744000165302079": {
+  "skip": true
+ },
+ "NielsenIQ:744000166376773": {
+  "grad": false,
+  "locations": [
+   "Vadodara, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 2.0
+ },
+ "NielsenIQ:744000167531989": {
+  "skip": true
+ },
+ "NielsenIQ:744000169006388": {
+  "grad": false,
+  "locations": [
+   "Vadodara, India"
+  ],
+  "posted": "2026-12-26",
+  "software": true,
+  "years": 2.0
+ },
+ "Northern Trust:R158438": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-10-23",
+  "software": true,
+  "years": 9.0
+ },
+ "Northern Trust:R159413-1": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-11",
+  "software": false,
+  "years": null
+ },
+ "Northern Trust:R162452": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 1.0
+ },
+ "Northern Trust:R162854": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-11-24",
+  "software": true,
+  "years": 9.0
+ },
+ "Northern Trust:R163688": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-14",
+  "software": false,
+  "years": 4.0
+ },
+ "Northern Trust:R164279": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-24",
+  "software": true,
+  "years": 10.0
+ },
+ "Novartis:REQ-10093342": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Hyderabad (Office)"
+  ],
+  "posted": "2026-11-24",
+  "software": true,
+  "years": 8.0
+ },
+ "Nutanix:32366": {
+  "skip": true
+ },
+ "Nutanix:32603": {
+  "skip": true
+ },
+ "Nutanix:32673": {
+  "skip": true
+ },
+ "Nutanix:32693": {
+  "skip": true
+ },
+ "Nutanix:32879": {
+  "skip": true
+ },
+ "Nutanix:32888": {
+  "skip": true
+ },
+ "Nutanix:32891": {
+  "skip": true
+ },
+ "Nutanix:32969": {
+  "skip": true
+ },
+ "Nutanix:32976": {
+  "skip": true
+ },
+ "Nutanix:33020": {
+  "skip": true
+ },
+ "Nutanix:33023": {
+  "skip": true
+ },
+ "Nutanix:33026": {
+  "skip": true
+ },
+ "Nutanix:33036": {
+  "skip": true
+ },
+ "Nutanix:33039": {
+  "skip": true
+ },
+ "Nutanix:33041": {
+  "skip": true
+ },
+ "Nutanix:33080": {
+  "skip": true
+ },
+ "Nutanix:33113": {
+  "skip": true
+ },
+ "Nutanix:33126": {
+  "skip": true
+ },
+ "Nutanix:33134": {
+  "skip": true
+ },
+ "Nutanix:33155": {
+  "skip": true
+ },
+ "Nutanix:33162": {
+  "skip": true
+ },
+ "Nutanix:33179": {
+  "skip": true
+ },
+ "Nutanix:33200": {
+  "skip": true
+ },
+ "Nutanix:33232": {
+  "skip": true
+ },
+ "Nutanix:33244": {
+  "skip": true
+ },
+ "Nutanix:33267": {
+  "skip": true
+ },
+ "Nutanix:33281": {
+  "skip": true
+ },
  "Okta:8377182": {
   "grad": false,
   "software": true,
@@ -4660,6 +7705,321 @@
   "software": false,
   "years": 8.0
  },
+ "PhonePe:1000000000001523": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-04",
+  "software": true,
+  "years": 7.0
+ },
+ "PhonePe:1000000000001753": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-04",
+  "software": false,
+  "years": 4.0
+ },
+ "PhonePe:1000000000001770": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-04",
+  "software": false,
+  "years": null
+ },
+ "PhonePe:1000000000001806": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-07",
+  "software": false,
+  "years": 7.0
+ },
+ "PhonePe:1000000000001812": {
+  "grad": false,
+  "locations": [
+   "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103, Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-09-07",
+  "software": false,
+  "years": 4.0
+ },
+ "PhonePe:1000000000001903": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-09",
+  "software": true,
+  "years": 4.0
+ },
+ "PhonePe:1000000000003063": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-25",
+  "software": false,
+  "years": null
+ },
+ "PhonePe:1000000000003636": {
+  "grad": false,
+  "locations": [
+   "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103, Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-10-05",
+  "software": true,
+  "years": 5.0
+ },
+ "PhonePe:1000000000003916": {
+  "grad": false,
+  "locations": [
+   "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103, Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-10-12",
+  "software": false,
+  "years": 2.0
+ },
+ "PhonePe:1000000000003993": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-13",
+  "software": true,
+  "years": 3.0
+ },
+ "PhonePe:1000000000004487": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-21",
+  "software": false,
+  "years": 1.0
+ },
+ "PhonePe:1000000000004498": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-21",
+  "software": false,
+  "years": 4.0
+ },
+ "PhonePe:1000000000004581": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-22",
+  "software": false,
+  "years": 4.0
+ },
+ "PhonePe:1000000000004599": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-22",
+  "software": false,
+  "years": 2.0
+ },
+ "PhonePe:1000000000005239": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-30",
+  "software": true,
+  "years": 3.0
+ },
+ "PhonePe:1000000000005563": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-11-05",
+  "software": true,
+  "years": 7.0
+ },
+ "PhonePe:1000000000006009": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-11-12",
+  "software": false,
+  "years": null
+ },
+ "PhonePe:1000000000006364": {
+  "grad": false,
+  "locations": [
+   "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103, Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-11-18",
+  "software": false,
+  "years": 4.0
+ },
+ "PhonePe:1000000000006778": {
+  "grad": false,
+  "locations": [
+   "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103, Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": null
+ },
+ "PhonePe:1000000000007003": {
+  "grad": false,
+  "locations": [
+   "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103, Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 3.0
+ },
+ "PhonePe:1000000000007130": {
+  "grad": false,
+  "locations": [
+   "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103, Bengaluru, Karnataka, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 3.0
+ },
+ "PhonePe:1000000000007750": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-03",
+  "software": false,
+  "years": 1.0
+ },
+ "PhonePe:1000000000008041": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-07",
+  "software": false,
+  "years": null
+ },
+ "PhonePe:1000000000008047": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-07",
+  "software": false,
+  "years": null
+ },
+ "PhonePe:1000000000008126": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-08",
+  "software": false,
+  "years": null
+ },
+ "PhonePe:1000000000008132": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 2.0
+ },
+ "PhonePe:1000000000008138": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 1.0
+ },
+ "PhonePe:1000000000008144": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 1.0
+ },
+ "PhonePe:1000000000008588": {
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-14",
+  "software": false,
+  "years": null
+ },
+ "PhonePe:1000000000008594": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 3.0
+ },
+ "PhonePe:1000000000008763": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 3.0
+ },
+ "PhonePe:1000000000008872": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 7.0
+ },
+ "PhonePe:1000000000008878": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 7.0
+ },
+ "PhonePe:1000000000008884": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 7.0
+ },
+ "PhonePe:1000000000009154": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 5.0
+ },
  "Point72:8099477002": {
   "grad": false,
   "software": false,
@@ -4759,6 +8119,34 @@
   "grad": false,
   "software": true,
   "years": 3.0
+ },
+ "Proofpoint:R14190": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India - Remote"
+  ],
+  "posted": "2026-05-13",
+  "software": false,
+  "years": null
+ },
+ "Proofpoint:R14192": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India - Remote"
+  ],
+  "posted": "2026-05-13",
+  "software": false,
+  "years": null
+ },
+ "Proofpoint:R15075": {
+  "deadline": "2027-04-01",
+  "grad": false,
+  "locations": [
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": null
  },
  "Pure Storage:8130111": {
   "grad": false,
@@ -4905,6 +8293,142 @@
   "software": false,
   "years": null
  },
+ "Quadeye:10": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "2027 Intern - Software Developer (Product)",
+  "years": null
+ },
+ "Quadeye:12": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "2027 Intern - Quant Researcher",
+  "years": null
+ },
+ "Quadeye:18": {
+  "skip": true
+ },
+ "Quadeye:2": {
+  "skip": true
+ },
+ "Quadeye:23": {
+  "skip": true
+ },
+ "Quadeye:26": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Quantitative Researcher- Crypto and India",
+  "years": 3.0
+ },
+ "Quadeye:33": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Quantitative Researcher - Machine Learning / Data Science",
+  "years": null
+ },
+ "Quadeye:34": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Quantitative Researcher Commodity, Crypto and India",
+  "years": null
+ },
+ "Quadeye:35": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Quantitative Researcher- Global Equities,Options and Crypto",
+  "years": 3.0
+ },
+ "Quadeye:36": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Systems Engineer - (C++ Developer)",
+  "years": null
+ },
+ "Quadeye:37": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Quantitative Researcher - Derivatives and Crypto",
+  "years": 1.0
+ },
+ "Quadeye:39": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Quantitative Researcher- Derivatives",
+  "years": null
+ },
+ "Quadeye:40": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": false,
+  "title": "Quantitative Researcher- All Asset Classes",
+  "years": 1.0
+ },
+ "Quadeye:46": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "Quantitative Researcher- All Asset Classes | All Market",
+  "years": null
+ },
+ "Quadeye:47": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India",
+   "Remote, India"
+  ],
+  "software": true,
+  "title": "Quantitative Trader",
+  "years": null
+ },
+ "Quadeye:8": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "2027 Graduate - Systems Engineer",
+  "years": null
+ },
+ "Quadeye:9": {
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "software": true,
+  "title": "2027 Graduate - Quantitative Researcher",
+  "years": null
+ },
  "Qualcomm:446715228264": {
   "grad": false,
   "software": true,
@@ -4979,6 +8503,11 @@
   "grad": false,
   "software": true,
   "years": 2.0
+ },
+ "Qualcomm:446719935404": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
  },
  "Qualcomm:446719935827": {
   "grad": false,
@@ -5064,6 +8593,11 @@
   "grad": false,
   "software": true,
   "years": 2.0
+ },
+ "Qualcomm:446721930436": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
  },
  "Qualcomm:446721996927": {
   "grad": false,
@@ -5235,6 +8769,106 @@
   "software": true,
   "years": 2.0
  },
+ "S&P Global:330903-2": {
+  "grad": false,
+  "locations": [
+   "IN - HYDERABAD ORION"
+  ],
+  "posted": "2026-11-30",
+  "software": false,
+  "years": 5.0
+ },
+ "S&P Global:332459-2": {
+  "grad": false,
+  "locations": [
+   "IN - HYDERABAD ORION",
+   "Hyderabad, Telangana",
+   "Gurugram, Haryana",
+   "Noida, Uttarpradesh"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 5.0
+ },
+ "S&P Global:332720-1": {
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana",
+   "Gurugram, Haryana",
+   "Noida, Uttarpradesh"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": null
+ },
+ "S&P Global:332759-2": {
+  "grad": false,
+  "locations": [
+   "Gurugram, Haryana"
+  ],
+  "posted": "2026-11-23",
+  "software": true,
+  "years": 5.0
+ },
+ "S&P Global:332989-1": {
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": 4.0
+ },
+ "S&P Global:333072-1": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": 4.0
+ },
+ "S&P Global:333698-2": {
+  "deadline": "2027-01-04",
+  "grad": false,
+  "locations": [
+   "Gurugram, Haryana"
+  ],
+  "posted": "2026-12-29",
+  "software": false,
+  "years": null
+ },
+ "S&P Global:333898-2": {
+  "deadline": "2027-01-04",
+  "grad": true,
+  "locations": [
+   "Ahmedabad, Gujarat"
+  ],
+  "posted": "2026-12-24",
+  "software": false,
+  "years": null
+ },
+ "S&P Global:333911-1": {
+  "deadline": "2026-12-30",
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana"
+  ],
+  "posted": "2026-12-28",
+  "software": false,
+  "years": null
+ },
+ "S&P Global:333914-1": {
+  "deadline": "2027-01-01",
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana"
+  ],
+  "posted": "2026-12-28",
+  "software": false,
+  "years": 1.0
+ },
  "Salesforce:JR350272": {
   "deadline": "2026-12-30",
   "grad": false,
@@ -5275,6 +8909,85 @@
   "software": true,
   "years": 2.0
  },
+ "ServiceNow:jbr0001244": {
+  "skip": true
+ },
+ "ServiceNow:jbr0001436": {
+  "skip": true
+ },
+ "ServiceNow:jbr0001782": {
+  "skip": true
+ },
+ "ServiceNow:jbr0001810": {
+  "skip": true
+ },
+ "ServiceNow:jbr0001816": {
+  "skip": true
+ },
+ "ServiceNow:jbr0001973": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002034": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002068": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002194": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002226": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002605": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002611": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002754": {
+  "grad": false,
+  "locations": [
+   "Hyderabad-India, Hyderabad, India"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "title": "Software Engineer",
+  "years": 2.0
+ },
+ "ServiceNow:jbr0002793": {
+  "skip": true
+ },
+ "ServiceNow:jbr0002971": {
+  "skip": true
+ },
+ "ServiceNow:jbr0003129": {
+  "skip": true
+ },
+ "ServiceNow:jbr0003560": {
+  "skip": true
+ },
+ "ServiceNow:jbr0003594": {
+  "skip": true
+ },
+ "ServiceNow:jbr0003610": {
+  "skip": true
+ },
+ "ServiceNow:jbr0004053": {
+  "skip": true
+ },
+ "ServiceNow:jbr0004056": {
+  "skip": true
+ },
+ "ServiceNow:jbr0004095": {
+  "skip": true
+ },
+ "ServiceNow:jbr0004504": {
+  "skip": true
+ },
+ "ServiceNow:jbr0005354": {
+  "skip": true
+ },
  "Sigmoid:8951153002": {
   "grad": false,
   "software": true,
@@ -5283,6 +8996,35 @@
  "Sigmoid:8956084002": {
   "grad": false,
   "software": false,
+  "years": 3.0
+ },
+ "Silicon Labs:20641-1": {
+  "grad": false,
+  "locations": [
+   "Hyderabad"
+  ],
+  "posted": "2026-02-17",
+  "software": true,
+  "years": 4.0
+ },
+ "Smartsheet:8232492": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Smartsheet:8317352": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Smartsheet:8395922": {
+  "grad": false,
+  "software": false,
+  "years": 4.0
+ },
+ "Smartsheet:8418847": {
+  "grad": false,
+  "software": true,
   "years": 3.0
  },
  "Sprinklr:112834-JOB-1": {
@@ -5338,6 +9080,36 @@
   "grad": false,
   "software": true,
   "years": 4.0
+ },
+ "State Street:R-795622": {
+  "deadline": "2027-01-04",
+  "grad": false,
+  "locations": [
+   "Hyderabad, India"
+  ],
+  "posted": "2026-11-02",
+  "software": false,
+  "years": 10.0
+ },
+ "State Street:R-801435": {
+  "deadline": "2027-01-16",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 9.0
+ },
+ "State Street:R-801556": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-24",
+  "software": false,
+  "years": null
  },
  "Stripe:7543868": {
   "grad": false,
@@ -5401,6 +9173,11 @@
   "software": true,
   "years": 3.0
  },
+ "Together AI:5180155007": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
  "Tower Research Capital:4357723": {
   "grad": false,
   "software": true,
@@ -5426,6 +9203,11 @@
   "software": true,
   "years": null
  },
+ "TrueFoundry:5518110008": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
  "Turing:6266941004": {
   "grad": false,
   "software": true,
@@ -5435,6 +9217,44 @@
   "grad": false,
   "software": true,
   "years": 5.0
+ },
+ "Verizon:R-1102824-1": {
+  "deadline": "2027-01-09",
+  "grad": false,
+  "locations": [
+   "Chennai, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-22",
+  "software": false,
+  "years": 1.0
+ },
+ "Visa:REF081808W": {
+  "grad": false,
+  "locations": [
+   "IN - Remote - IND"
+  ],
+  "posted": "2026-06-03",
+  "software": true,
+  "years": 2.0
+ },
+ "Visa:REF087958W": {
+  "grad": false,
+  "locations": [
+   "IN - Bengaluru, India"
+  ],
+  "posted": "2026-12-17",
+  "software": false,
+  "years": 3.0
+ },
+ "Visa:REF090671W": {
+  "grad": false,
+  "locations": [
+   "IN - Bengaluru, India"
+  ],
+  "posted": "2026-12-17",
+  "software": false,
+  "years": 3.0
  },
  "WorldQuant:4673030006": {
   "grad": false,
@@ -5451,6 +9271,11 @@
   "software": true,
   "years": null
  },
+ "Yext:8476900": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
  "Zscaler:5266827007": {
   "grad": false,
   "software": true,
@@ -5460,15 +9285,6 @@
   "grad": false,
   "software": true,
   "years": 2.0
- },
- "eBay:R0069578": {
-  "grad": false,
-  "locations": [
-   "Bengaluru, India"
-  ],
-  "posted": "2026-11-27",
-  "software": true,
-  "years": 8.0
  },
  "eBay:R0069928": {
   "grad": false,
