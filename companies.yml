@@ -1,0 +1,181 @@
+# One line per company. To add one, find which platform its careers page uses:
+#   greenhouse: boards.greenhouse.io/<board>      ->  Name: board
+#   lever:      jobs.lever.co/<board>             ->  Name: board
+#   ashby:      jobs.ashbyhq.com/<board>          ->  Name: board
+#   workday:    <host>.myworkdayjobs.com/<site>   ->  Name: host/site
+#   eightfold:  <host>/careers                    ->  Name: host/company-domain
+#   oracle:     <host>/hcmUI/.../sites/<site>     ->  Name: host/site
+# Then run:  python -m tracker --only "Name" --dry-run
+
+greenhouse:
+  # Quant / trading
+  Tower Research Capital: towerresearchcapital
+  Graviton Research Capital: gravitonresearchcapital
+  AlphaGrep: alphagrepsecurities
+  NK Securities Research: nksecuritiesresearch
+  IMC Trading: imc
+  Optiver: optiverus
+  Jump Trading: jumptrading
+  Hudson River Trading: wehrtyou
+  Squarepoint Capital: squarepointcapital
+  WorldQuant: worldquant
+  Qube Research & Technologies: quberesearchandtechnologies
+  Da Vinci: davinciderivatives
+  Point72: point72
+  # Product / infrastructure
+  Stripe: stripe
+  Databricks: databricks
+  Rubrik: rubrik
+  MongoDB: mongodb
+  Okta: okta
+  Zscaler: zscaler
+  Pure Storage: purestorage
+  Coupang: coupang
+  Celonis: celonis
+  GitLab: gitlab
+  Roblox: roblox
+  HackerRank: hackerrank
+  Truecaller: truecaller
+  Fivetran: fivetran
+  Netskope: netskope
+  Deliveroo: deliveroo
+  Glean: gleanwork
+  Sumo Logic: sumologic
+  Twilio: twilio
+  Wiz: wizinc
+  Elastic: elastic
+  Toast: toast
+  Anthropic: anthropic
+  SambaNova: sambanovasystems
+  Druva: druva
+  Turing: turing
+  Commvault: commvault
+  Harness: harnessinc
+  Flexport: flexport
+  Datadog: datadog
+  Samsara: samsara
+  Coinbase: coinbase
+  New Relic: newrelic
+  SingleStore: singlestore
+  Yugabyte: yugabyte
+  Tenstorrent: tenstorrent
+  Agoda: agoda
+  Mixpanel: mixpanel
+  LaunchDarkly: launchdarkly
+  Observe.AI: observeai
+  Waymo: waymo
+  AppsFlyer: appsflyer
+  Airbnb: airbnb
+  Figma: figma
+  Adyen: adyen
+  SentinelOne: sentinellabs
+  Qualtrics: qualtrics
+  Cloudflare: cloudflare
+  Scale AI: scaleai
+  # India-first
+  Razorpay: razorpaysoftwareprivatelimited
+  Groww: groww
+  InMobi: inmobi
+  Glance: glance
+  Sigmoid: sigmoid
+  Zenoti: zenoti
+  HighRadius: highradius
+
+lever:
+  CRED: cred
+  Meesho: meesho
+  Paytm: paytm
+  Zeta: zeta
+  FamPay: fampay
+  Pocket FM: pocketfm
+  Hevo Data: hevodata
+  Mindtickle: mindtickle
+  HighLevel: gohighlevel
+  Entrata: entrata
+  Nium: nium
+  ION: ion
+  Saviynt: saviynt
+  Veeva: veeva
+  Coupa: coupa
+  Netomi: netomi
+  Sonatype: sonatype
+  Palantir: palantir
+
+ashby:
+  Sarvam AI: sarvam
+  OpenAI: openai
+  Snowflake: snowflake
+  Lyzr: lyzr
+  Plane: plane
+  Ema: ema
+  SigNoz: signoz
+  Cognition: cognition
+  ElevenLabs: elevenlabs
+  Atlan: atlan
+  Harvey: harvey
+  HackerOne: hackerone
+  Poshmark: poshmark
+  Notion: notion
+  Deepgram: deepgram
+  Giga: gigaml
+  Redis: redis
+  UiPath: uipath
+
+workday:
+  NVIDIA: nvidia.wd5/NVIDIAExternalCareerSite
+  Adobe: adobe.wd5/external_experienced
+  Salesforce: salesforce.wd12/External_Career_Site
+  Intel: intel.wd1/External
+  Micron: micron.wd1/External
+  PayPal: paypal.wd1/jobs
+  Mastercard: mastercard.wd1/CorporateCareers
+  Walmart: walmart.wd504/WalmartExternal
+  Samsung: sec.wd3/Samsung_Careers
+  Broadcom: broadcom.wd1/External_Career
+  Marvell: marvell.wd1/MarvellCareers
+  BlackRock: blackrock.wd1/BlackRock_Professional
+  Workday: workday.wd5/Workday
+  Cadence: cadence.wd1/External_Careers
+  Cisco: cisco.wd5/Cisco_Careers
+  Citi: citi.wd5/2
+  Deutsche Bank: db.wd3/DBWebsite
+  Barclays: barclays.wd3/External_Career_Site_Barclays
+  Wells Fargo: wf.wd1/WellsFargoJobs
+  Fidelity: fmr.wd1/FidelityCareers
+  LSEG: lseg.wd3/Careers
+  HPE: hpe.wd5/Jobsathpe
+  eBay: ebay.wd5/apply
+  Target: target.wd5/targetcareers
+  Lowe's: lowes.wd5/LWS_External_CS
+  Expedia: expedia.wd108/search
+  CrowdStrike: crowdstrike.wd5/crowdstrikecareers
+  Red Hat: redhat.wd5/jobs
+  Sprinklr: sprinklr.wd1/careers
+  Guidewire: guidewire.wd5/external
+  Genesys: genesys.wd1/Genesys
+  Motorola Solutions: motorolasolutions.wd5/Careers
+  Analog Devices: analogdevices.wd1/External
+  Applied Materials: amat.wd1/External
+  KLA: kla.wd1/Search
+  Maersk: maersk.wd3/Maersk_Careers
+  Philips: philips.wd3/jobs-and-careers
+  Trimble: trimble.wd1/TrimbleCareers
+  Thomson Reuters: thomsonreuters.wd5/External_Career_Site
+  Zoom: zoom.wd5/Zoom
+
+eightfold:
+  Microsoft: apply.careers.microsoft.com/microsoft.com
+  Qualcomm: careers.qualcomm.com/qualcomm.com
+  Morgan Stanley: morganstanley.eightfold.ai/morganstanley.com
+  Infineon: infineon.eightfold.ai/infineon.com
+
+oracle:
+  JPMorgan Chase: jpmc.fa.oraclecloud.com/CX_1001
+  Oracle: eeho.fa.us2.oraclecloud.com/CX_45001
+  Texas Instruments: edbz.fa.us2.oraclecloud.com/CX
+
+# Companies with their own careers site; each has a dedicated function in sources.py
+custom:
+  Google: google
+  Amazon: amazon
+  Apple: apple
