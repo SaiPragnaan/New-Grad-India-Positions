@@ -1,0 +1,5611 @@
+{
+ "Adobe:R173016": {
+  "grad": false,
+  "locations": [
+   "Bangalore"
+  ],
+  "posted": "2026-10-19",
+  "software": false,
+  "years": null
+ },
+ "Adobe:R173660": {
+  "grad": false,
+  "locations": [
+   "Noida"
+  ],
+  "posted": "2026-11-17",
+  "software": true,
+  "years": 5.0
+ },
+ "Adobe:R173668": {
+  "grad": false,
+  "locations": [
+   "Noida"
+  ],
+  "posted": "2026-11-23",
+  "software": true,
+  "years": 4.0
+ },
+ "Adobe:R173771": {
+  "grad": false,
+  "locations": [
+   "Noida"
+  ],
+  "posted": "2026-11-23",
+  "software": true,
+  "years": 4.0
+ },
+ "Adobe:R174197": {
+  "grad": false,
+  "locations": [
+   "Bangalore"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 10.0
+ },
+ "AlphaGrep:6902979002": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "AlphaGrep:7266949002": {
+  "grad": false,
+  "software": true,
+  "years": 0.0
+ },
+ "Apple:200566920": {
+  "grad": false,
+  "software": false,
+  "years": 10.0
+ },
+ "Apple:200622263": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200625003": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "Apple:200625011": {
+  "grad": false,
+  "software": false,
+  "years": 9.0
+ },
+ "Apple:200625014": {
+  "grad": false,
+  "software": false,
+  "years": 2.0
+ },
+ "Apple:200646177": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200647012": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Apple:200647482": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Apple:200656049": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Apple:200663515": {
+  "grad": false,
+  "software": true,
+  "years": 10.0
+ },
+ "Apple:200664425": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Apple:200671360": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200674511": {
+  "grad": false,
+  "software": false,
+  "years": 4.0
+ },
+ "Apple:200675610": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "Apple:200677828": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200677836": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Apple:200677909": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Apple:200678050": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Apple:200678391": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200680900": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Apple:200682189": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Apple:200682312": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Apple:200682338": {
+  "grad": false,
+  "software": false,
+  "years": 4.0
+ },
+ "Apple:200682920": {
+  "grad": false,
+  "software": true,
+  "years": 6.0
+ },
+ "Apple:200683195": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "Apple:200684055": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Apple:200684126": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200684375": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200684775": {
+  "grad": false,
+  "software": true,
+  "years": 15.0
+ },
+ "Apple:200685067": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200686075": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Apple:200686533": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200686536": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200686703": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200686704": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200687867": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Apple:200688727": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Apple:200688733": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200689026": {
+  "grad": false,
+  "software": false,
+  "years": 1.0
+ },
+ "Apple:200690088": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200690641": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200690961": {
+  "grad": false,
+  "software": true,
+  "years": 6.0
+ },
+ "Apple:200691504": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200691510": {
+  "grad": false,
+  "software": false,
+  "years": 1.0
+ },
+ "Apple:200691519": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200691522": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200692176": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Apple:200692393": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200692400": {
+  "grad": false,
+  "software": true,
+  "years": 12.0
+ },
+ "Apple:200692863": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200694466": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Apple:200694893": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Apple:200696416": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Apple:200696858": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200696916": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200697664": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Apple:200698102": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200698104": {
+  "grad": false,
+  "software": true,
+  "years": 6.0
+ },
+ "Apple:200698105": {
+  "grad": false,
+  "software": false,
+  "years": 6.0
+ },
+ "Apple:200698736": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Apple:200698980": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200699236": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Apple:200699260": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200699494": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Apple:200699498": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200699506": {
+  "grad": false,
+  "software": false,
+  "years": 4.0
+ },
+ "Apple:200699728": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200699730": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Apple:200700703": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Apple:200701539": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Apple:200701540": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Apple:200701643": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Apple:200702422": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Applied Materials:R2417793": {
+  "grad": false,
+  "locations": [
+   "Mumbai,IND"
+  ],
+  "posted": "2024-09-20",
+  "software": false,
+  "years": 8.0
+ },
+ "Applied Materials:R2610414": {
+  "grad": true,
+  "locations": [
+   "Mumbai,IND"
+  ],
+  "posted": "2026-01-22",
+  "software": true,
+  "years": 5.0
+ },
+ "Applied Materials:R2629831": {
+  "deadline": "2027-01-30",
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 6.0
+ },
+ "Applied Materials:R2630885": {
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-10-19",
+  "software": true,
+  "years": 5.0
+ },
+ "Applied Materials:R2631249": {
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-10-15",
+  "software": true,
+  "years": 3.0
+ },
+ "Applied Materials:R2631361": {
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-10-21",
+  "software": true,
+  "years": 5.0
+ },
+ "Applied Materials:R2631904": {
+  "grad": false,
+  "locations": [
+   "Mumbai,IND"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 6.0
+ },
+ "Applied Materials:R2632452": {
+  "deadline": "2027-02-01",
+  "grad": false,
+  "locations": [
+   "Mumbai,IND"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 8.0
+ },
+ "Applied Materials:R2632934": {
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-11-03",
+  "software": true,
+  "years": 6.0
+ },
+ "Applied Materials:R2633864": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-12-07",
+  "software": false,
+  "years": null
+ },
+ "Applied Materials:R2635153": {
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-12-18",
+  "software": false,
+  "years": null
+ },
+ "Applied Materials:R2635281-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-12-14",
+  "software": false,
+  "years": 3.0
+ },
+ "Applied Materials:R2635682": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-12-16",
+  "software": false,
+  "years": 3.0
+ },
+ "Applied Materials:R2635683-1": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": null
+ },
+ "Applied Materials:R2635701": {
+  "grad": false,
+  "locations": [
+   "Bangalore,IND"
+  ],
+  "posted": "2026-12-14",
+  "software": false,
+  "years": 2.0
+ },
+ "Applied Materials:R2635826": {
+  "grad": false,
+  "locations": [
+   "Chennai,IND"
+  ],
+  "posted": "2026-12-18",
+  "software": true,
+  "years": 6.0
+ },
+ "Applied Materials:R2636092": {
+  "grad": false,
+  "locations": [
+   "Chennai,IND"
+  ],
+  "posted": "2026-12-18",
+  "software": true,
+  "years": 4.0
+ },
+ "Barclays:JR-0000091499": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune, Gera Commerzone SEZ"
+  ],
+  "posted": "2026-12-24",
+  "software": false,
+  "years": null
+ },
+ "Barclays:JR-0000100184": {
+  "deadline": "2027-01-03",
+  "grad": false,
+  "locations": [
+   "Pune, Gera Commerzone SEZ"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": null
+ },
+ "Barclays:JR-0000123295-1": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Gurugram, DLF Downtown"
+  ],
+  "posted": "2026-12-29",
+  "software": false,
+  "years": null
+ },
+ "Barclays:JR-0000133117": {
+  "deadline": "2027-01-05",
+  "grad": false,
+  "locations": [
+   "Chennai, DLF IT Park"
+  ],
+  "posted": "2026-12-28",
+  "software": false,
+  "years": 7.0
+ },
+ "Barclays:JR-0000135987": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune, Gera Commerzone SEZ"
+  ],
+  "posted": "2026-12-29",
+  "software": true,
+  "years": null
+ },
+ "Barclays:JR-0000137744-1": {
+  "deadline": "2027-01-04",
+  "grad": false,
+  "locations": [
+   "Pune, Gera Commerzone SEZ"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": null
+ },
+ "Barclays:JR-0000144480-1": {
+  "deadline": "2027-01-06",
+  "grad": false,
+  "locations": [
+   "Pune, Gera Commerzone SEZ"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": null
+ },
+ "Barclays:JR-0000145381-6": {
+  "grad": false,
+  "locations": [
+   "Pune, Gera Commerzone SEZ"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": null
+ },
+ "BlackRock:R260054": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Mumbai, India"
+  ],
+  "posted": "2026-12-17",
+  "software": false,
+  "years": 4.0
+ },
+ "BlackRock:R266668": {
+  "deadline": "2026-12-30",
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "posted": "2026-12-09",
+  "software": true,
+  "years": 3.0
+ },
+ "BlackRock:R267023": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Mumbai, India"
+  ],
+  "posted": "2026-11-03",
+  "software": false,
+  "years": 3.0
+ },
+ "BlackRock:R267351": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 3.0
+ },
+ "BlackRock:R267635": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": null
+ },
+ "BlackRock:R267637": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Gurugram, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": null
+ },
+ "Broadcom:R027913": {
+  "deadline": "2027-05-14",
+  "grad": false,
+  "locations": [
+   "IND-Bangalore Electronic City - S1"
+  ],
+  "posted": "2026-11-19",
+  "software": true,
+  "years": 4.0
+ },
+ "Broadcom:R028372": {
+  "deadline": "2027-06-01",
+  "grad": false,
+  "locations": [
+   "IND-Hyderabad 115 IT Park Area"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 8.0
+ },
+ "Broadcom:R028379-6": {
+  "deadline": "2027-06-15",
+  "grad": false,
+  "locations": [
+   "IND-Bangalore Electronic City - S1"
+  ],
+  "posted": "2026-12-21",
+  "software": false,
+  "years": 6.0
+ },
+ "Celonis:7885808003": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Celonis:8198070003": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2011903": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-01",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2015029": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2015832": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-09-30",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2017487": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-07-19",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2018322-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-07-17",
+  "software": false,
+  "years": 6.0
+ },
+ "Cisco:2018344-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-21",
+  "software": true,
+  "years": 6.0
+ },
+ "Cisco:2020546-1": {
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-08-20",
+  "software": true,
+  "years": 6.0
+ },
+ "Cisco:2021621": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2022624": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-08-25",
+  "software": false,
+  "years": 7.0
+ },
+ "Cisco:2023208-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-12",
+  "software": false,
+  "years": 5.0
+ },
+ "Cisco:2023209-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-17",
+  "software": false,
+  "years": 4.0
+ },
+ "Cisco:2023608": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-02",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2023643": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-09-02",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2023703-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-06",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2024098": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-09-16",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2024167-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-19",
+  "software": false,
+  "years": 8.0
+ },
+ "Cisco:2025101-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2025377-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 7.0
+ },
+ "Cisco:2025395": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-05",
+  "software": true,
+  "years": 7.0
+ },
+ "Cisco:2025525-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-09-29",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2025938-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2026312": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-05",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2026383": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-15",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2026385": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2026493-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-16",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2026814-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-27",
+  "software": true,
+  "years": null
+ },
+ "Cisco:2026818-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-22",
+  "software": true,
+  "years": 0.0
+ },
+ "Cisco:2026953": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-23",
+  "software": false,
+  "years": 8.0
+ },
+ "Cisco:2026955-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-12",
+  "software": false,
+  "years": 8.0
+ },
+ "Cisco:2026971": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-13",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2027016-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-03",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2027270-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2027309-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-13",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2027319-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2027719-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2027860": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2027886": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-03",
+  "software": false,
+  "years": 5.0
+ },
+ "Cisco:2028363": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-13",
+  "software": true,
+  "years": 12.0
+ },
+ "Cisco:2028366": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-14",
+  "software": true,
+  "years": 12.0
+ },
+ "Cisco:2028367": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-13",
+  "software": true,
+  "years": 12.0
+ },
+ "Cisco:2028666-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-26",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2028704": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-27",
+  "software": false,
+  "years": 7.0
+ },
+ "Cisco:2028796-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-13",
+  "software": false,
+  "years": 8.0
+ },
+ "Cisco:2029007-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2029076": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-04",
+  "software": false,
+  "years": 5.0
+ },
+ "Cisco:2029278-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-17",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2029280-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-17",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2029294": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-12",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2029299": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2029319-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-16",
+  "software": false,
+  "years": 8.0
+ },
+ "Cisco:2029682": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2029784": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-20",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2029808": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-03",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2029845-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 7.0
+ },
+ "Cisco:2029894-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-13",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2029906-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-13",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2030036-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-26",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2030040-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2030089-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-23",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2030090-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2030154-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-06",
+  "software": true,
+  "years": 0.0
+ },
+ "Cisco:2030171-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-30",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2030188-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2030252": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-04",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2030292": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-13",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2030320": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-13",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2030402-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2030453-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2030521": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2030565": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-02",
+  "software": false,
+  "years": 5.0
+ },
+ "Cisco:2030616-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-18",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2030683-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-19",
+  "software": false,
+  "years": 7.0
+ },
+ "Cisco:2030789": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Ahmedabad, India"
+  ],
+  "posted": "2026-12-11",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2030795-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Ahmedabad, India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2030800-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Ahmedabad, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2030936": {
+  "grad": false,
+  "locations": [
+   "Hyderabad, India"
+  ],
+  "posted": "2026-11-12",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2030943-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-09",
+  "software": true,
+  "years": 0.0
+ },
+ "Cisco:2030978": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-06",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2030983": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2031086": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 7.0
+ },
+ "Cisco:2031089": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2031092-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2031093-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2031151-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-23",
+  "software": false,
+  "years": 1.0
+ },
+ "Cisco:2031248": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Chennai, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2031250-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Chennai, India"
+  ],
+  "posted": "2026-11-26",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2031257-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 6.0
+ },
+ "Cisco:2031259": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-11",
+  "software": true,
+  "years": 6.0
+ },
+ "Cisco:2031291": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 6.0
+ },
+ "Cisco:2031305-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 6.0
+ },
+ "Cisco:2031307-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2031313": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-30",
+  "software": true,
+  "years": 7.0
+ },
+ "Cisco:2031354": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2031357": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2031359": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2031430": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-30",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2031432": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-30",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2031494": {
+  "deadline": "2027-04-30",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2031495": {
+  "deadline": "2027-03-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 6.0
+ },
+ "Cisco:2031516-2": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2031618-2": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 0.0
+ },
+ "Cisco:2031649-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": null
+ },
+ "Cisco:2031813-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2031969": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2031998-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2032086": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-07",
+  "software": true,
+  "years": 10.0
+ },
+ "Cisco:2032439-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-08",
+  "software": false,
+  "years": null
+ },
+ "Cisco:2032491-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-09",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2032494-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-09",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2032521-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-07",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2032549-1": {
+  "deadline": "2027-03-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2032551": {
+  "deadline": "2027-03-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2032557": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-18",
+  "software": true,
+  "years": 4.0
+ },
+ "Cisco:2032618": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-04",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2032632-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 2.0
+ },
+ "Cisco:2032737": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-07",
+  "software": true,
+  "years": 7.0
+ },
+ "Cisco:2032831": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2032930-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-11-30",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2032995-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2033062-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-23",
+  "software": false,
+  "years": null
+ },
+ "Cisco:2033063-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": null
+ },
+ "Cisco:2033221": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 7.0
+ },
+ "Cisco:2033288-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2033370": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-09",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2033530-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-18",
+  "software": false,
+  "years": 2.0
+ },
+ "Cisco:2033846-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": null
+ },
+ "Cisco:2034067": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": 5.0
+ },
+ "Cisco:2034337": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-23",
+  "software": false,
+  "years": 5.0
+ },
+ "Cisco:2034667-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": null
+ },
+ "Cisco:2034672-1": {
+  "grad": true,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 1.0
+ },
+ "Cisco:2034686": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India",
+   "Hyderabad, India"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": 3.0
+ },
+ "Cisco:2035036": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 8.0
+ },
+ "Cisco:2035038": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 8.0
+ },
+ "Citi:24719498": {
+  "grad": false,
+  "locations": [
+   "Mumbai Maharashtra India"
+  ],
+  "posted": "2024-02-08",
+  "software": true,
+  "years": 7.0
+ },
+ "Citi:24719511-1": {
+  "grad": false,
+  "locations": [
+   "Mumbai Maharashtra India"
+  ],
+  "posted": "2024-02-08",
+  "software": true,
+  "years": 7.0
+ },
+ "Citi:24753875": {
+  "grad": false,
+  "locations": [
+   "Mumbai Maharashtra India"
+  ],
+  "posted": "2024-06-10",
+  "software": false,
+  "years": 3.5
+ },
+ "Citi:24804011": {
+  "grad": false,
+  "locations": [
+   "Mumbai Maharashtra India"
+  ],
+  "posted": "2024-11-15",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:25825184": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2025-01-24",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:25827576-1": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-02-07",
+  "software": true,
+  "years": 2.0
+ },
+ "Citi:25839500": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-02-28",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:25840723": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-03-04",
+  "software": true,
+  "years": 3.0
+ },
+ "Citi:25840727": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-03-04",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:25845547": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-03-17",
+  "software": false,
+  "years": 0.0
+ },
+ "Citi:25867640": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-06-09",
+  "software": true,
+  "years": 2.0
+ },
+ "Citi:25882998": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-07-15",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:25883567": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-07-10",
+  "software": true,
+  "years": 2.0
+ },
+ "Citi:25883813-7": {
+  "grad": false,
+  "locations": [
+   "248, UDYOG VIHAR, PHASE 4  GURUGRAM"
+  ],
+  "posted": "2025-07-08",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:25897406-1": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-08-23",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:25898800": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2025-09-01",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:25899720": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2025-09-12",
+  "software": false,
+  "years": 6.0
+ },
+ "Citi:25903990": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India",
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-11-06",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:25906873": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-09-16",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:25907665": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-09-24",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:25909193": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-10-07",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:25909874": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2025-10-07",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:25913792": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-01-19",
+  "software": false,
+  "years": 7.0
+ },
+ "Citi:25925544": {
+  "grad": false,
+  "locations": [
+   "Bangalore Karnataka India"
+  ],
+  "posted": "2026-01-19",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:261000697": {
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-10-19",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:261000770": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-10-26",
+  "software": true,
+  "years": 2.0
+ },
+ "Citi:261001252": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 6.0
+ },
+ "Citi:261001423": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": 7.0
+ },
+ "Citi:261001542-1": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:261002487": {
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-11-06",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:261002630": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-11-02",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:261002939": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-16",
+  "software": false,
+  "years": 6.0
+ },
+ "Citi:261003372": {
+  "deadline": "2027-01-02",
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 2.0
+ },
+ "Citi:261004188": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-11-18",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:261006327": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-11-30",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:261006623": {
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-12-03",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:261007005": {
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:261007008": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-10",
+  "software": false,
+  "years": 3.0
+ },
+ "Citi:261007113": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:261007584": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2026-12-08",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:261008093": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India",
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-01",
+  "software": false,
+  "years": 8.0
+ },
+ "Citi:261008286": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:261008533-1": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:261008689": {
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-12-03",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:261009259": {
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-12-24",
+  "software": false,
+  "years": 3.0
+ },
+ "Citi:261009557": {
+  "grad": false,
+  "locations": [
+   "Bangaluru Karnataka India",
+   "Gurugram Haryana India",
+   "Mumbai Maharashtra India"
+  ],
+  "posted": "2026-12-16",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:261009609": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:261010364": {
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-12-08",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:261010601": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:261012257": {
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-12-14",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:261012954": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 2.0
+ },
+ "Citi:261013619": {
+  "deadline": "2027-01-08",
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2026-12-21",
+  "software": false,
+  "years": 6.0
+ },
+ "Citi:261015315": {
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-12-24",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:261015339": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:261016460": {
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 2.0
+ },
+ "Citi:261016730-1": {
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-12-21",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:26930352": {
+  "grad": false,
+  "locations": [
+   "Bangalore Karnataka India"
+  ],
+  "posted": "2026-01-20",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:26932650": {
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-01-28",
+  "software": false,
+  "years": 2.0
+ },
+ "Citi:26965522": {
+  "grad": false,
+  "locations": [
+   "Gurgaon Haryana India"
+  ],
+  "posted": "2026-08-04",
+  "software": true,
+  "years": null
+ },
+ "Citi:26969658": {
+  "grad": false,
+  "locations": [
+   "Gurgaon Haryana India"
+  ],
+  "posted": "2026-06-04",
+  "software": false,
+  "years": 8.0
+ },
+ "Citi:26975041": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-11-17",
+  "software": false,
+  "years": 4.0
+ },
+ "Citi:26980906": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2026-07-21",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:26980918": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-07-21",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:26980991": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-07-21",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:26983451": {
+  "grad": false,
+  "locations": [
+   "DLF CYBERCITY 12B"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:26993406": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India",
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2026-12-18",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:26995777": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": 8.0
+ },
+ "Citi:26996009": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-10-23",
+  "software": true,
+  "years": 4.0
+ },
+ "Citi:26996731": {
+  "grad": false,
+  "locations": [
+   "1/124, SHIVAJI GARDENS, MOONLI"
+  ],
+  "posted": "2026-10-14",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:26997368": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-10-13",
+  "software": false,
+  "years": 5.0
+ },
+ "Citi:26998653": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-12-24",
+  "software": true,
+  "years": 5.0
+ },
+ "Citi:26999005": {
+  "grad": false,
+  "locations": [
+   "Pune Maharashtra India"
+  ],
+  "posted": "2026-11-05",
+  "software": true,
+  "years": 6.0
+ },
+ "Citi:26999438": {
+  "grad": false,
+  "locations": [
+   "Chennai Tamil Nadu India"
+  ],
+  "posted": "2026-11-20",
+  "software": false,
+  "years": 2.0
+ },
+ "Coinbase:8165441": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Databricks:8998855002": {
+  "grad": false,
+  "software": false,
+  "years": 4.0
+ },
+ "Deliveroo:8456045": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Deutsche Bank:R0443326-1": {
+  "grad": false,
+  "locations": [
+   "(do not use) Mumbai Nirlon Know. Pk B4-B5"
+  ],
+  "posted": "2026-12-22",
+  "software": false,
+  "years": null
+ },
+ "Deutsche Bank:R0449356": {
+  "grad": false,
+  "locations": [
+   "(do not use) Bangalore, Velankani Tech Park"
+  ],
+  "posted": "2026-10-01",
+  "software": false,
+  "years": 4.0
+ },
+ "Deutsche Bank:R0449358": {
+  "grad": false,
+  "locations": [
+   "(do not use) Bangalore, Velankani Tech Park"
+  ],
+  "posted": "2026-10-01",
+  "software": false,
+  "years": 4.0
+ },
+ "Deutsche Bank:R0457309": {
+  "grad": false,
+  "locations": [
+   "Mumbai, Nirlon Knowledge Park"
+  ],
+  "posted": "2026-11-02",
+  "software": true,
+  "years": null
+ },
+ "Genesys:JR113375": {
+  "grad": false,
+  "locations": [
+   "Tamil Nadu, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 2.0
+ },
+ "GitLab:8867649002": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "GitLab:8916232002": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "GitLab:8940982002": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "GitLab:8970804002": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "Glean:4006731005": {
+  "grad": false,
+  "software": true,
+  "years": 6.0
+ },
+ "Glean:4012745005": {
+  "grad": false,
+  "software": true,
+  "years": 6.0
+ },
+ "Glean:4012824005": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Glean:4536272005": {
+  "grad": false,
+  "software": false,
+  "years": 2.0
+ },
+ "Glean:4739203005": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Graviton Research Capital:4004918002": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "Graviton Research Capital:4004920002": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Graviton Research Capital:5099344002": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Graviton Research Capital:6947471002": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Graviton Research Capital:8147013002": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Guidewire:15060": {
+  "grad": false,
+  "locations": [
+   "India - Bangalore"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 4.0
+ },
+ "Guidewire:15232": {
+  "grad": false,
+  "locations": [
+   "India - Bangalore"
+  ],
+  "posted": "2026-11-05",
+  "software": false,
+  "years": 5.0
+ },
+ "Guidewire:15266": {
+  "grad": false,
+  "locations": [
+   "India - Bangalore"
+  ],
+  "posted": "2026-10-15",
+  "software": false,
+  "years": 2.0
+ },
+ "Guidewire:15466": {
+  "grad": false,
+  "locations": [
+   "India - Bangalore"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 3.0
+ },
+ "HPE:1191423": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-12",
+  "software": true,
+  "years": null
+ },
+ "HPE:1203110-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-07-10",
+  "software": true,
+  "years": 6.0
+ },
+ "HPE:1209758-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-07-29",
+  "software": true,
+  "years": 4.0
+ },
+ "HPE:1209935": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1210035": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-30",
+  "software": true,
+  "years": 7.0
+ },
+ "HPE:1210836-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-08-19",
+  "software": true,
+  "years": 4.0
+ },
+ "HPE:1211844": {
+  "grad": true,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": null
+ },
+ "HPE:1211943-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-26",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1211994-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-08-24",
+  "software": true,
+  "years": 8.0
+ },
+ "HPE:1212153-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 7.0
+ },
+ "HPE:1213916-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-09-15",
+  "software": true,
+  "years": 6.0
+ },
+ "HPE:1213945-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-11",
+  "software": false,
+  "years": 7.0
+ },
+ "HPE:1214828-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-09-28",
+  "software": true,
+  "years": null
+ },
+ "HPE:1215453-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-09-29",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1215455-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-09-29",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1215497": {
+  "grad": false,
+  "locations": [
+   "Pune, Maharashtra, India"
+  ],
+  "posted": "2026-10-06",
+  "software": true,
+  "years": 7.0
+ },
+ "HPE:1215505-2": {
+  "grad": false,
+  "locations": [
+   "Pune, Maharashtra, India"
+  ],
+  "posted": "2026-10-06",
+  "software": true,
+  "years": 7.0
+ },
+ "HPE:1215526-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-10-06",
+  "software": true,
+  "years": 3.0
+ },
+ "HPE:1215532-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-10-06",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1215856-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-06",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1216055-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-10-26",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1216307-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-10-03",
+  "software": false,
+  "years": 5.0
+ },
+ "HPE:1216505-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": 6.0
+ },
+ "HPE:1216815-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 3.0
+ },
+ "HPE:1216822-2": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana, India"
+  ],
+  "posted": "2026-10-28",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1216894": {
+  "grad": false,
+  "locations": [
+   "Kondapur, Telangana, India"
+  ],
+  "posted": "2026-11-25",
+  "software": false,
+  "years": 4.0
+ },
+ "HPE:1216951-1": {
+  "grad": false,
+  "locations": [
+   "Kondapur, Telangana, India"
+  ],
+  "posted": "2026-11-28",
+  "software": false,
+  "years": 6.0
+ },
+ "HPE:1216956": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-10-26",
+  "software": false,
+  "years": 5.0
+ },
+ "HPE:1216976-2": {
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana, India"
+  ],
+  "posted": "2026-11-11",
+  "software": false,
+  "years": 3.0
+ },
+ "HPE:1217254-2": {
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana, India"
+  ],
+  "posted": "2026-10-26",
+  "software": false,
+  "years": 5.0
+ },
+ "HPE:1217256-1": {
+  "grad": false,
+  "locations": [
+   "Hyderabad, Telangana, India"
+  ],
+  "posted": "2026-10-26",
+  "software": false,
+  "years": 5.0
+ },
+ "HPE:1217332-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-11",
+  "software": true,
+  "years": null
+ },
+ "HPE:1217520-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-11",
+  "software": true,
+  "years": 10.0
+ },
+ "HPE:1217550-3": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-11",
+  "software": false,
+  "years": 2.0
+ },
+ "HPE:1217587-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-15",
+  "software": false,
+  "years": null
+ },
+ "HPE:1217653-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-30",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1217738-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-11",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1218263": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-07",
+  "software": true,
+  "years": 4.0
+ },
+ "HPE:1218335-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1218444-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-23",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1218446-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-23",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1218466-3": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-26",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1218484-3": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-26",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1218552-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-11-16",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1218594-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-01",
+  "software": true,
+  "years": 7.0
+ },
+ "HPE:1218611-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-04",
+  "software": true,
+  "years": 6.0
+ },
+ "HPE:1218616-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 4.0
+ },
+ "HPE:1218688-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-07",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1218880-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-16",
+  "software": false,
+  "years": 2.0
+ },
+ "HPE:1219035-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 2.0
+ },
+ "HPE:1219196-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-22",
+  "software": false,
+  "years": 5.0
+ },
+ "HPE:1219200-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-22",
+  "software": false,
+  "years": 5.0
+ },
+ "HPE:1219513-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 8.0
+ },
+ "HPE:1219519-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 3.0
+ },
+ "HPE:1219525-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1219753-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": null
+ },
+ "HPE:1219784-1": {
+  "deadline": "2027-02-19",
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 6.0
+ },
+ "HPE:1219785-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 3.0
+ },
+ "HPE:1219913-3": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1219939-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 3.0
+ },
+ "HPE:1219946-3": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 3.0
+ },
+ "HPE:1220124-3": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-21",
+  "software": true,
+  "years": 5.0
+ },
+ "HPE:1220172-2": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, Karnātaka, India"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 2.0
+ },
+ "HackerRank:8273522": {
+  "grad": false,
+  "software": false,
+  "years": 2.0
+ },
+ "Hudson River Trading:8244346": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "IMC Trading:4976994101": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "IMC Trading:4983375101": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "IMC Trading:4983672101": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "IMC Trading:4983696101": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "IMC Trading:4986187101": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "IMC Trading:4988565101": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "IMC Trading:5012013101": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "IMC Trading:5049643101": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Infineon:563808971932857": {
+  "grad": true,
+  "software": true,
+  "years": 1.0
+ },
+ "Infineon:563808971932858": {
+  "grad": true,
+  "software": true,
+  "years": 1.0
+ },
+ "Infineon:563808972200566": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Infineon:563808972296614": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Intel:JR0286602": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-08-26",
+  "software": true,
+  "years": 2.0
+ },
+ "Intel:JR0286746-1": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-09-02",
+  "software": true,
+  "years": 2.0
+ },
+ "Intel:JR0287256": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-09-21",
+  "software": true,
+  "years": 4.0
+ },
+ "Intel:JR0288132": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-10-22",
+  "software": false,
+  "years": 3.0
+ },
+ "Intel:JR0288723": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-11-03",
+  "software": true,
+  "years": 3.0
+ },
+ "Intel:JR0289173": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-11-17",
+  "software": true,
+  "years": 4.0
+ },
+ "Intel:JR0289547": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 5.0
+ },
+ "Intel:JR0289992": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 7.0
+ },
+ "Intel:JR0290143": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 3.0
+ },
+ "Intel:JR0290144": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 3.0
+ },
+ "Intel:JR0290378": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": 10.0
+ },
+ "Intel:JR0290379": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": 3.0
+ },
+ "Intel:JR0290481-1": {
+  "grad": false,
+  "locations": [
+   "India, Bangalore"
+  ],
+  "posted": "2026-12-29",
+  "software": true,
+  "years": 1.0
+ },
+ "KLA:2636502": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2636690": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-10-27",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2636887-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-06-17",
+  "software": false,
+  "years": 2.0
+ },
+ "KLA:2637738": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2638559": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-11-05",
+  "software": true,
+  "years": 5.0
+ },
+ "KLA:2641378": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2643047": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-11-05",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2643217": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-11-16",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2643240-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-03",
+  "software": false,
+  "years": 2.0
+ },
+ "KLA:2643323": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2643505": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2643681": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-10",
+  "software": true,
+  "years": 2.0
+ },
+ "KLA:2644376-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-14",
+  "software": true,
+  "years": 5.0
+ },
+ "KLA:2644737-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-23",
+  "software": false,
+  "years": null
+ },
+ "KLA:2644973-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-29",
+  "software": true,
+  "years": 2.0
+ },
+ "LSEG:R0097557-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2024-12-03",
+  "software": true,
+  "years": 8.0
+ },
+ "LSEG:R0105396-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2025-09-02",
+  "software": true,
+  "years": 5.0
+ },
+ "LSEG:R0109057-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2025-08-12",
+  "software": true,
+  "years": 3.0
+ },
+ "LSEG:R0110262-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2025-11-19",
+  "software": false,
+  "years": null
+ },
+ "LSEG:R0110291-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-03-16",
+  "software": true,
+  "years": 5.0
+ },
+ "LSEG:R0113941-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-01-11",
+  "software": true,
+  "years": 3.0
+ },
+ "LSEG:R0117319": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis",
+   "IND-Hyderabad-CapitaLand"
+  ],
+  "posted": "2026-06-10",
+  "software": false,
+  "years": null
+ },
+ "LSEG:R0117320": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis",
+   "IND-Hyderabad-CapitaLand"
+  ],
+  "posted": "2026-10-22",
+  "software": false,
+  "years": null
+ },
+ "LSEG:R0117362-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-09-24",
+  "software": true,
+  "years": 5.0
+ },
+ "LSEG:R0117364-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-09-03",
+  "software": true,
+  "years": 5.0
+ },
+ "LSEG:R0121179-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-10-12",
+  "software": false,
+  "years": null
+ },
+ "LSEG:R0121185-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-10-12",
+  "software": false,
+  "years": null
+ },
+ "LSEG:R0121252": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-10-22",
+  "software": true,
+  "years": null
+ },
+ "LSEG:R0121560-1": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-10-19",
+  "software": false,
+  "years": 12.0
+ },
+ "LSEG:R0121732": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-07-20",
+  "software": true,
+  "years": null
+ },
+ "LSEG:R0122397": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-11-18",
+  "software": true,
+  "years": 2.0
+ },
+ "LSEG:R0123140": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-11-11",
+  "software": true,
+  "years": 5.0
+ },
+ "LSEG:R0123154": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis",
+   "IND-Hyderabad-CapitaLand"
+  ],
+  "posted": "2026-11-11",
+  "software": true,
+  "years": 7.0
+ },
+ "LSEG:R0123202": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-09-24",
+  "software": true,
+  "years": null
+ },
+ "LSEG:R0123213": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-11-18",
+  "software": true,
+  "years": 8.0
+ },
+ "LSEG:R0123374": {
+  "grad": false,
+  "locations": [
+   "IND-Mumbai-One World Center"
+  ],
+  "posted": "2026-11-06",
+  "software": true,
+  "years": 10.0
+ },
+ "LSEG:R0124062": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": 5.0
+ },
+ "LSEG:R0124230": {
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-12-18",
+  "software": true,
+  "years": null
+ },
+ "LSEG:R0125212-1": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": 6.0
+ },
+ "LSEG:R0125265": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "IND-BLR-Divyasree Technopolis",
+   "IND-Hyderabad-CapitaLand"
+  ],
+  "posted": "2026-12-09",
+  "software": false,
+  "years": 5.0
+ },
+ "LSEG:R0125692": {
+  "deadline": "2027-01-09",
+  "grad": false,
+  "locations": [
+   "IND-Hyderabad-CapitaLand"
+  ],
+  "posted": "2026-12-29",
+  "software": false,
+  "years": 3.0
+ },
+ "LSEG:R0126100": {
+  "deadline": "2027-01-29",
+  "grad": false,
+  "locations": [
+   "IND-Bangalore-A, RMZ Infinity"
+  ],
+  "posted": "2026-12-29",
+  "software": true,
+  "years": 1.0
+ },
+ "Maersk:R192435": {
+  "grad": true,
+  "locations": [
+   "India, Bengaluru, 560064"
+  ],
+  "posted": "2026-11-16",
+  "software": true,
+  "years": 5.0
+ },
+ "Maersk:R204588-1": {
+  "deadline": "2026-12-30",
+  "grad": false,
+  "locations": [
+   "India, Bengaluru, 560064"
+  ],
+  "posted": "2026-12-17",
+  "software": false,
+  "years": 12.0
+ },
+ "Marvell:2604253": {
+  "grad": false,
+  "locations": [
+   "Hyderabad"
+  ],
+  "posted": "2026-11-24",
+  "software": false,
+  "years": null
+ },
+ "Marvell:2604254": {
+  "grad": false,
+  "locations": [
+   "Hyderabad"
+  ],
+  "posted": "2026-10-04",
+  "software": true,
+  "years": null
+ },
+ "Marvell:2604255": {
+  "grad": false,
+  "locations": [
+   "Hyderabad"
+  ],
+  "posted": "2026-10-04",
+  "software": true,
+  "years": null
+ },
+ "Marvell:2604256": {
+  "grad": false,
+  "locations": [
+   "Hyderabad"
+  ],
+  "posted": "2026-10-04",
+  "software": true,
+  "years": null
+ },
+ "Marvell:2604257": {
+  "grad": false,
+  "locations": [
+   "Hyderabad"
+  ],
+  "posted": "2026-10-04",
+  "software": true,
+  "years": null
+ },
+ "Marvell:2604311": {
+  "grad": false,
+  "locations": [
+   "Bangalore",
+   "Hyderabad"
+  ],
+  "posted": "2026-09-09",
+  "software": false,
+  "years": null
+ },
+ "Marvell:2604955": {
+  "grad": false,
+  "locations": [
+   "Bangalore"
+  ],
+  "posted": "2026-10-10",
+  "software": false,
+  "years": 5.0
+ },
+ "Mastercard:R-294084": {
+  "deadline": "2026-12-30",
+  "grad": false,
+  "locations": [
+   "Gurgaon, India"
+  ],
+  "posted": "2026-11-30",
+  "software": false,
+  "years": 8.0
+ },
+ "Micron:JR101206": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-07-02",
+  "software": true,
+  "years": 2.0
+ },
+ "Micron:JR105476-1": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-10-26",
+  "software": true,
+  "years": null
+ },
+ "Micron:JR106926": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-07-28",
+  "software": false,
+  "years": null
+ },
+ "Micron:JR107726-1": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-09-25",
+  "software": false,
+  "years": 3.0
+ },
+ "Micron:JR109678-2": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-11-23",
+  "software": false,
+  "years": 15.0
+ },
+ "Micron:JR112144": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-09-16",
+  "software": true,
+  "years": 8.0
+ },
+ "Micron:JR112270": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-11-06",
+  "software": true,
+  "years": 3.0
+ },
+ "Micron:JR114208": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-10-27",
+  "software": false,
+  "years": 2.0
+ },
+ "Micron:JR115190": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-10-27",
+  "software": true,
+  "years": null
+ },
+ "Micron:JR115271": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-11-02",
+  "software": true,
+  "years": 5.0
+ },
+ "Micron:JR117033": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-11-09",
+  "software": false,
+  "years": 15.0
+ },
+ "Micron:JR117718": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India",
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-11-17",
+  "software": false,
+  "years": null
+ },
+ "Micron:JR117820": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-02",
+  "software": false,
+  "years": 15.0
+ },
+ "Micron:JR118337": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India",
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-12-08",
+  "software": false,
+  "years": 5.0
+ },
+ "Micron:JR119806": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": 5.0
+ },
+ "Micron:JR120414": {
+  "grad": false,
+  "locations": [
+   "Sanand - 303A - AT/SSD/MOD, India"
+  ],
+  "posted": "2026-12-11",
+  "software": false,
+  "years": 2.0
+ },
+ "Micron:JR91001-1": {
+  "grad": false,
+  "locations": [
+   "Hyderabad - Phoenix Aquila, India"
+  ],
+  "posted": "2026-09-30",
+  "software": false,
+  "years": 12.0
+ },
+ "Microsoft:1970393556917519": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Microsoft:1970393556972317": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Microsoft:1970393556972332": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Microsoft:1970393556978214": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Microsoft:1970393557022190": {
+  "grad": true,
+  "software": true,
+  "years": null
+ },
+ "Microsoft:1970393557041198": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Microsoft:1970393557043583": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Microsoft:1970393557050388": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Microsoft:1970393557050960": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Microsoft:1970393557074078": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Microsoft:1970393557113347": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Microsoft:1970393557114411": {
+  "grad": false,
+  "software": false,
+  "years": 10.0
+ },
+ "Microsoft:1970393557131017": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Microsoft:1970393557131716": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "Microsoft:1970393557138194": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "MongoDB:8333589": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Morgan Stanley:549801673620": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Motorola Solutions:R67833": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India (ZIN122)"
+  ],
+  "posted": "2026-09-23",
+  "software": true,
+  "years": 5.0
+ },
+ "Motorola Solutions:R68186": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-16",
+  "software": true,
+  "years": null
+ },
+ "Motorola Solutions:R68277": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-06",
+  "software": false,
+  "years": 2.0
+ },
+ "Motorola Solutions:R69466": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-10-05",
+  "software": false,
+  "years": null
+ },
+ "Motorola Solutions:R69469-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-19",
+  "software": true,
+  "years": 3.0
+ },
+ "Motorola Solutions:R69470": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-16",
+  "software": true,
+  "years": 2.0
+ },
+ "Motorola Solutions:R70675": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-12",
+  "software": true,
+  "years": 3.0
+ },
+ "Motorola Solutions:R70694": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-24",
+  "software": true,
+  "years": 1.0
+ },
+ "Motorola Solutions:R70824": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-11-17",
+  "software": false,
+  "years": 5.0
+ },
+ "Motorola Solutions:R70889": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 3.0
+ },
+ "Motorola Solutions:R70892": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 3.0
+ },
+ "NK Securities Research:4470703101": {
+  "grad": false,
+  "software": true,
+  "years": 0.0
+ },
+ "NK Securities Research:4470772101": {
+  "grad": true,
+  "software": true,
+  "years": 0.0
+ },
+ "NK Securities Research:4519747101": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "NK Securities Research:4811652101": {
+  "grad": false,
+  "software": false,
+  "years": 1.0
+ },
+ "NK Securities Research:4914411101": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "NK Securities Research:4990740101": {
+  "grad": false,
+  "software": false,
+  "years": 1.0
+ },
+ "NK Securities Research:5003460101": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "NVIDIA:JR2008156": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru",
+   "India, Pune"
+  ],
+  "posted": "2026-07-20",
+  "software": false,
+  "years": 2.0
+ },
+ "NVIDIA:JR2019717": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru"
+  ],
+  "posted": "2026-10-30",
+  "software": true,
+  "years": 3.0
+ },
+ "NVIDIA:JR2022682": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru"
+  ],
+  "posted": "2026-08-07",
+  "software": true,
+  "years": 3.0
+ },
+ "NVIDIA:JR2024423": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru"
+  ],
+  "posted": "2026-08-31",
+  "software": true,
+  "years": null
+ },
+ "NVIDIA:JR2025205": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru"
+  ],
+  "posted": "2026-09-09",
+  "software": true,
+  "years": 3.0
+ },
+ "NVIDIA:JR2025702": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru"
+  ],
+  "posted": "2026-12-02",
+  "software": false,
+  "years": 3.0
+ },
+ "NVIDIA:JR2026874": {
+  "grad": false,
+  "locations": [
+   "India, Pune",
+   "India, Hyderabad",
+   "India, Bengaluru"
+  ],
+  "posted": "2026-10-21",
+  "software": false,
+  "years": 10.0
+ },
+ "NVIDIA:JR2028483": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru",
+   "India, Hyderabad",
+   "India, Pune"
+  ],
+  "posted": "2026-11-19",
+  "software": true,
+  "years": 3.0
+ },
+ "NVIDIA:JR2030549": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru",
+   "India, Pune"
+  ],
+  "posted": "2026-11-25",
+  "software": true,
+  "years": 3.0
+ },
+ "NVIDIA:JR2030702": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru"
+  ],
+  "posted": "2026-11-26",
+  "software": true,
+  "years": 3.0
+ },
+ "NVIDIA:JR2030860": {
+  "grad": false,
+  "locations": [
+   "India, Pune"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 2.0
+ },
+ "NVIDIA:JR2031860": {
+  "grad": false,
+  "locations": [
+   "India, Bengaluru"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 2.0
+ },
+ "NVIDIA:JR2031871": {
+  "grad": false,
+  "locations": [
+   "India, Pune",
+   "India, Bengaluru"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 4.0
+ },
+ "Okta:8377182": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "PayPal:R0137569": {
+  "grad": true,
+  "locations": [
+   "Bangalore, Karnataka, India",
+   "Chennai, Tamil Nadu, India"
+  ],
+  "posted": "2026-12-18",
+  "software": false,
+  "years": null
+ },
+ "PayPal:R0139494-1": {
+  "grad": false,
+  "locations": [
+   "Bangalore, Karnataka, India",
+   "Chennai, Tamil Nadu, India"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": 1.0
+ },
+ "PayPal:R0139495": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, Karnataka, India",
+   "Chennai, Tamil Nadu, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 1.0
+ },
+ "PayPal:R0139639": {
+  "grad": true,
+  "locations": [
+   "Chennai, Tamil Nadu, India"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": 3.0
+ },
+ "PayPal:R0139730-1": {
+  "grad": false,
+  "locations": [
+   "Chennai, Tamil Nadu, India"
+  ],
+  "posted": "2026-12-17",
+  "software": true,
+  "years": 1.0
+ },
+ "PayPal:R0139912": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, Karnataka, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": null
+ },
+ "PayPal:R0139940": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bangalore, Karnataka, India",
+   "Chennai, Tamil Nadu, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": null
+ },
+ "Philips:595964-1": {
+  "grad": false,
+  "locations": [
+   "Pune"
+  ],
+  "posted": "2026-12-15",
+  "software": false,
+  "years": 6.0
+ },
+ "Philips:596048": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune"
+  ],
+  "posted": "2026-12-17",
+  "software": false,
+  "years": 6.0
+ },
+ "Philips:596360": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune"
+  ],
+  "posted": "2026-12-17",
+  "software": false,
+  "years": 6.0
+ },
+ "Philips:596380": {
+  "grad": false,
+  "locations": [
+   "Pune"
+  ],
+  "posted": "2026-12-11",
+  "software": false,
+  "years": 6.0
+ },
+ "Philips:596652": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Pune"
+  ],
+  "posted": "2026-12-17",
+  "software": false,
+  "years": 8.0
+ },
+ "Point72:8099477002": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "Point72:8100112002": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "Point72:8239406002": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Point72:8389781002": {
+  "grad": false,
+  "software": false,
+  "years": 6.0
+ },
+ "Point72:8487494002": {
+  "grad": false,
+  "software": true,
+  "years": 14.0
+ },
+ "Point72:8488736002": {
+  "grad": false,
+  "software": false,
+  "years": 7.0
+ },
+ "Point72:8525045002": {
+  "grad": false,
+  "software": false,
+  "years": 7.0
+ },
+ "Point72:8551296002": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Point72:8568266002": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Point72:8576953002": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Point72:8605296002": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Point72:8729686002": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Point72:8783744002": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Point72:8864085002": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Point72:8864086002": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Point72:8929684002": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Point72:8932970002": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "Point72:8932971002": {
+  "grad": false,
+  "software": false,
+  "years": 5.0
+ },
+ "Point72:8948017002": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Point72:8985348002": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Pure Storage:8130111": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Pure Storage:8169046": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "Pure Storage:8190456": {
+  "grad": false,
+  "software": true,
+  "years": 7.0
+ },
+ "Pure Storage:8190560": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Pure Storage:8207176": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Pure Storage:8207184": {
+  "grad": false,
+  "software": true,
+  "years": 15.0
+ },
+ "Pure Storage:8210171": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Pure Storage:8266627": {
+  "grad": false,
+  "software": true,
+  "years": 15.0
+ },
+ "Pure Storage:8273641": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Pure Storage:8312377": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Pure Storage:8324417": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Pure Storage:8336344": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Pure Storage:8337315": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Pure Storage:8345505": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Pure Storage:8354808": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Pure Storage:8382294": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Pure Storage:8382538": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Pure Storage:8392185": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Pure Storage:8392187": {
+  "grad": false,
+  "software": true,
+  "years": 8.0
+ },
+ "Pure Storage:8392207": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Pure Storage:8392922": {
+  "grad": false,
+  "software": true,
+  "years": 15.0
+ },
+ "Pure Storage:8394951": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "Pure Storage:8394986": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Pure Storage:8395019": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Pure Storage:8418667": {
+  "grad": false,
+  "software": true,
+  "years": 10.0
+ },
+ "Pure Storage:8437264": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Pure Storage:8437587": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Pure Storage:8461835": {
+  "grad": false,
+  "software": true,
+  "years": 15.0
+ },
+ "Pure Storage:8476128": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "Qualcomm:446715228264": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Qualcomm:446715259078": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Qualcomm:446716047533": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Qualcomm:446716241943": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446717035100": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446717801058": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446718146936": {
+  "grad": false,
+  "software": true,
+  "years": 6.0
+ },
+ "Qualcomm:446718405394": {
+  "grad": false,
+  "software": true,
+  "years": 10.0
+ },
+ "Qualcomm:446718431136": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Qualcomm:446718942952": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Qualcomm:446719193740": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446719366353": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446719783573": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446719785836": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446719814299": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446719935827": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Qualcomm:446720156834": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446720256997": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446720751091": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Qualcomm:446720816242": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446720858537": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446720933788": {
+  "grad": true,
+  "software": true,
+  "years": 3.0
+ },
+ "Qualcomm:446721035926": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Qualcomm:446721041865": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446721052756": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446721164775": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446721212936": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Qualcomm:446721334825": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446721334828": {
+  "grad": false,
+  "software": false,
+  "years": 1.0
+ },
+ "Qualcomm:446721742536": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Qualcomm:446721778413": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446721834810": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446721996927": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446721997186": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446722076274": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446722086417": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446722206529": {
+  "grad": true,
+  "software": true,
+  "years": 3.0
+ },
+ "Qualcomm:446722208738": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446722234783": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446722343492": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446722373417": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Qualcomm:446722447362": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446722449458": {
+  "grad": false,
+  "software": true,
+  "years": 0.0
+ },
+ "Qualcomm:446722458331": {
+  "grad": false,
+  "software": true,
+  "years": 0.0
+ },
+ "Qualcomm:446722477536": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446722548488": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446722629740": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446722633775": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446722633786": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Qualcomm:446722651717": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Qualcomm:446722664421": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446722665078": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Qualcomm:446722765024": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Qualcomm:446722986773": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Qube Research & Technologies:5953097002": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "Qube Research & Technologies:8977845002": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Red Hat:R-061138": {
+  "deadline": "2027-01-01",
+  "grad": true,
+  "locations": [
+   "Pune - Tower 6"
+  ],
+  "posted": "2026-12-15",
+  "software": false,
+  "years": null
+ },
+ "Red Hat:R-061139": {
+  "deadline": "2027-01-01",
+  "grad": true,
+  "locations": [
+   "Pune - Tower 6"
+  ],
+  "posted": "2026-12-15",
+  "software": true,
+  "years": null
+ },
+ "Rubrik:7956918": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Rubrik:8161018": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Rubrik:8166537": {
+  "grad": true,
+  "software": true,
+  "years": null
+ },
+ "Rubrik:8349847": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Rubrik:8377184": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "Rubrik:8405589": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Salesforce:JR350272": {
+  "deadline": "2026-12-30",
+  "grad": false,
+  "locations": [
+   "India - Hyderabad"
+  ],
+  "posted": "2026-12-29",
+  "software": true,
+  "years": null
+ },
+ "SambaNova:6271382004": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Samsung:R114954": {
+  "deadline": "2027-02-17",
+  "grad": false,
+  "locations": [
+   "SSIR, Goldstone, Bangalore, India"
+  ],
+  "posted": "2026-02-26",
+  "software": true,
+  "years": 4.0
+ },
+ "Samsung:R55619-2": {
+  "deadline": "2027-01-31",
+  "grad": false,
+  "locations": [
+   "SSIR, Goldstone, Bangalore, India"
+  ],
+  "posted": "2026-07-30",
+  "software": true,
+  "years": 13.0
+ },
+ "SentinelOne:8222079003": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Sigmoid:8951153002": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Sigmoid:8956084002": {
+  "grad": false,
+  "software": false,
+  "years": 3.0
+ },
+ "Sprinklr:112834-JOB-1": {
+  "grad": false,
+  "locations": [
+   "India - Haryana - Gurgaon"
+  ],
+  "posted": "2026-10-09",
+  "software": true,
+  "years": 5.0
+ },
+ "Squarepoint Capital:1433622": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Squarepoint Capital:239376": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Squarepoint Capital:2546549": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Squarepoint Capital:271708": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Squarepoint Capital:4346989": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Squarepoint Capital:6069464": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Squarepoint Capital:6212106": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Squarepoint Capital:8092644": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Squarepoint Capital:953511": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Stripe:7543868": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Stripe:8185012": {
+  "grad": false,
+  "software": false,
+  "years": 8.0
+ },
+ "Target:R0000483032-1": {
+  "grad": false,
+  "locations": [
+   "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+   "Bangalore,India"
+  ],
+  "posted": "2026-12-07",
+  "software": false,
+  "years": null
+ },
+ "Texas Instruments:25020198": {
+  "grad": false,
+  "software": false,
+  "years": 2.0
+ },
+ "Texas Instruments:25020422": {
+  "grad": false,
+  "software": false,
+  "years": 4.0
+ },
+ "Thomson Reuters:JREQ204702": {
+  "deadline": "2027-01-13",
+  "grad": false,
+  "locations": [
+   "India, Bengaluru, Karnataka",
+   "India, Hyderabad, Telangana"
+  ],
+  "posted": "2026-12-09",
+  "software": true,
+  "years": 3.0
+ },
+ "Thomson Reuters:JREQ204719": {
+  "deadline": "2027-01-14",
+  "grad": false,
+  "locations": [
+   "India, Hyderabad, Telangana",
+   "India, Bengaluru, Karnataka"
+  ],
+  "posted": "2026-12-08",
+  "software": true,
+  "years": 4.0
+ },
+ "Thomson Reuters:JREQ207012": {
+  "deadline": "2027-01-25",
+  "grad": false,
+  "locations": [
+   "India, Bengaluru, Karnataka"
+  ],
+  "posted": "2026-12-28",
+  "software": true,
+  "years": 3.0
+ },
+ "Tower Research Capital:4357723": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Tower Research Capital:6629676": {
+  "grad": false,
+  "software": true,
+  "years": 3.0
+ },
+ "Tower Research Capital:7102180": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "Tower Research Capital:8184771": {
+  "grad": false,
+  "software": false,
+  "years": 0.0
+ },
+ "Tower Research Capital:8441554": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Turing:6266941004": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Twilio:8258587": {
+  "grad": false,
+  "software": true,
+  "years": 5.0
+ },
+ "WorldQuant:4673030006": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "WorldQuant:4703128006": {
+  "grad": false,
+  "software": false,
+  "years": null
+ },
+ "WorldQuant:4715001006": {
+  "grad": false,
+  "software": true,
+  "years": null
+ },
+ "Zscaler:5266827007": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
+ },
+ "Zscaler:5271559007": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
+ "eBay:R0069578": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 8.0
+ },
+ "eBay:R0069928": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-11",
+  "software": true,
+  "years": 6.0
+ },
+ "eBay:R0071419": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-18",
+  "software": true,
+  "years": 5.0
+ },
+ "eBay:R0072746": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-11-27",
+  "software": true,
+  "years": 8.0
+ },
+ "eBay:R0072843": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-09-25",
+  "software": false,
+  "years": 5.0
+ },
+ "eBay:R0076347": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-08",
+  "software": false,
+  "years": 3.0
+ },
+ "eBay:R0076428": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-03",
+  "software": true,
+  "years": 10.0
+ },
+ "eBay:R0076563-1": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-11-04",
+  "software": true,
+  "years": 3.0
+ },
+ "eBay:R0076576": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-10-30",
+  "software": false,
+  "years": 6.0
+ },
+ "eBay:R0077155": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-16",
+  "software": true,
+  "years": 4.0
+ },
+ "eBay:R0077650": {
+  "deadline": "2026-12-31",
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-04",
+  "software": false,
+  "years": 6.0
+ },
+ "eBay:R0077651": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-11-25",
+  "software": false,
+  "years": 3.0
+ },
+ "eBay:R0077727": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 5.0
+ },
+ "eBay:R0077730": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-02",
+  "software": true,
+  "years": 5.0
+ },
+ "eBay:R0077741": {
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-23",
+  "software": true,
+  "years": 8.0
+ },
+ "eBay:R0078098": {
+  "deadline": "2027-01-15",
+  "grad": false,
+  "locations": [
+   "Bengaluru, India"
+  ],
+  "posted": "2026-12-22",
+  "software": true,
+  "years": 4.0
+ }
+}
