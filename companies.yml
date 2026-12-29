@@ -5,6 +5,8 @@
 #   workday:    <host>.myworkdayjobs.com/<site>   ->  Name: host/site
 #   eightfold:  <host>/careers                    ->  Name: host/company-domain
 #   oracle:     <host>/hcmUI/.../sites/<site>     ->  Name: host/site
+#   smartrecruiters: careers.smartrecruiters.com/<company>  ->  Name: company
+#   sitemap:    any site whose sitemap lists job pages      ->  Name: sitemap URL
 # Then run:  python -m tracker --only "Name" --dry-run
 
 greenhouse:
@@ -80,6 +82,35 @@ greenhouse:
   Sigmoid: sigmoid
   Zenoti: zenoti
   HighRadius: highradius
+  # More with India offices
+  Arcesium: arcesiumllc
+  BitGo: bitgo
+  Blink Health: blinkhealth
+  Bugcrowd: bugcrowd
+  Contentstack: contentstack
+  Couchbase: couchbaseinc
+  DeepIntent: deepintent
+  DevRev: devrev
+  DigitalOcean: digitalocean98
+  FalconX: falconx
+  Graphcore: graphcore
+  Instawork: instawork
+  JFrog: jfrog
+  Karat: karat
+  Netradyne: netradyne
+  OneTrust: onetrust
+  PubMatic: pubmatic
+  Smartsheet: smartsheet
+  Tide: tide
+  TrueFoundry: truefoundry
+  Yext: yext
+  ZoomInfo: zoominfo
+  Zuora: zuora
+  Nebius: nebius
+  Together AI: togetherai
+  CloudSEK: cloudsek
+  Nasuni: nasuni
+  AQR: aqr
 
 lever:
   CRED: cred
@@ -100,6 +131,13 @@ lever:
   Netomi: netomi
   Sonatype: sonatype
   Palantir: palantir
+  Greenlight: greenlight
+  JumpCloud: jumpcloud
+  Outreach: outreach
+  Pattern: pattern
+  Perforce: perforce
+  Tala: tala
+  Safe Security: safe
 
 ashby:
   Sarvam AI: sarvam
@@ -120,6 +158,23 @@ ashby:
   Giga: gigaml
   Redis: redis
   UiPath: uipath
+  Bolna: bolna
+  Cerebras: cerebras
+  ClickHouse: clickhouse
+  Demandbase: demandbase
+  DriveWealth: drivewealth
+  Headout: headout
+  Kong: kong
+  Ocrolus: ocrolus
+  OpenGov: opengov
+  Quantcast: quantcast
+  Skydio: skydio
+  Smallest.ai: smallest
+  SpotDraft: spotdraft
+  Tekion: tekion
+  Zapier: zapier
+  Cartesia: cartesia
+  Atlys: atlys
 
 workday:
   NVIDIA: nvidia.wd5/NVIDIAExternalCareerSite
@@ -162,6 +217,35 @@ workday:
   Trimble: trimble.wd1/TrimbleCareers
   Thomson Reuters: thomsonreuters.wd5/External_Career_Site
   Zoom: zoom.wd5/Zoom
+  HP: hp.wd5/ExternalCareerSite
+  F5: ffive.wd5/f5jobs
+  Ciena: ciena.wd5/Careers
+  Rakuten: rakuten.wd1/RakutenInc
+  athenahealth: athenahealth.wd1/External
+  State Street: statestreet.wd1/Global
+  Blackstone: blackstone.wd1/Blackstone_Careers
+  Nasdaq: nasdaq.wd1/Global_External_Site
+  S&P Global: spgi.wd5/SPGI_Careers
+  FactSet: factset.wd108/FactSetCareers
+  Northern Trust: ntrs.wd1/northerntrust
+  MUFG: mufgub.wd3/MUFG-Careers
+  Visa: visa.wd5/Visa
+  Visa (early careers): visa.wd5/Visa_Early_Careers
+  PTC: ptc.wd1/PTC
+  GE Aerospace: geaerospace.wd5/GE_ExternalSite
+  Rolls-Royce: rollsroyce.wd3/professional
+  Nike: nike.wd1/nke
+  DXC Technology: dxctechnology.wd1/DXCJobs
+  FICO: fico.wd1/External
+  Equinix: equinix.wd1/External
+  Proofpoint: proofpoint.wd5/ProofpointCareers
+  SailPoint: sailpoint.wd1/SailPoint
+  Verizon: verizon.wd12/verizon-careers
+  Silicon Labs: silabs.wd1/SiliconlabsCareers
+  GlobalFoundries: globalfoundries.wd1/External
+  Alteryx: alteryx.wd108/AlteryxCareers
+  AstraZeneca: astrazeneca.wd3/Careers
+  Novartis: novartis.wd3/Novartis_Careers
 
 eightfold:
   Microsoft: apply.careers.microsoft.com/microsoft.com
@@ -173,9 +257,32 @@ oracle:
   JPMorgan Chase: jpmc.fa.oraclecloud.com/CX_1001
   Oracle: eeho.fa.us2.oraclecloud.com/CX_45001
   Texas Instruments: edbz.fa.us2.oraclecloud.com/CX
+  Uber: iaziqy.fa.ocs.oraclecloud.com/UberCareers
+  American Express: egug.fa.us2.oraclecloud.com/CX_1
+
+smartrecruiters:
+  LinkedIn: LinkedIn3
+  Freshworks: Freshworks
+  Arista: AristaNetworks
+  Experian: Experian
+  Intuitive: Intuitive
+  NielsenIQ: NielsenIQ
+  Continental: Continental
+  Grab: Grab
+  Western Digital: WesternDigital
+
+sitemap:
+  Meta: https://www.metacareers.com/jobsearch/sitemap.xml
+  ServiceNow: https://careers.servicenow.com/sitemap.xml
+  Nutanix: https://careers.nutanix.com/sitemap.xml
+  Quadeye: https://www.quadeye.com/sitemap.xml
 
 # Companies with their own careers site; each has a dedicated function in sources.py
 custom:
   Google: google
   Amazon: amazon
   Apple: apple
+  Swiggy: swiggy
+  PhonePe: phonepe
+  D. E. Shaw: deshaw
+  Atlassian: atlassian
