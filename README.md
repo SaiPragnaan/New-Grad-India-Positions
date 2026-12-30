@@ -7,7 +7,7 @@ Software, systems, AI/ML, data and quant openings in India for students and new 
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
 
-Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Workday, Zoom, athenahealth, eBay.
+Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, Genesys, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Walmart, Wells Fargo, Workday, Zoom, athenahealth, eBay.
 
 ## New grad / entry level
 
