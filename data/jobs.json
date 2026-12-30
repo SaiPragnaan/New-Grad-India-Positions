@@ -2390,9 +2390,22 @@
   "locations": [
    "Vadodara, India"
   ],
+  "misses": 1,
   "posted": "2026-12-02",
   "title": "Research Associate",
   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164776070-research-associate"
+ },
+ "NielsenIQ:744000169392610": {
+  "company": "NielsenIQ",
+  "field": "SWE",
+  "first_seen": "2026-12-30",
+  "level": "newgrad",
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-30",
+  "title": "Software Test Engineer",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer"
  },
  "Northern Trust:R159413-1": {
   "company": "Northern Trust",
@@ -3099,6 +3112,7 @@
   "locations": [
    "Bangalore, India"
   ],
+  "misses": 1,
   "posted": "2026-10-30",
   "title": "Associate Engineer - WLAN Firmware",
   "url": "https://careers.qualcomm.com/careers/job/446721778413"

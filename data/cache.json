@@ -4886,7 +4886,23 @@
  "Meta:1013029088279316": {
   "skip": true
  },
+ "Meta:1014133444993510": {
+  "skip": true
+ },
  "Meta:1016147127616653": {
+  "skip": true
+ },
+ "Meta:1017560617426882": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-07-01",
+  "software": true,
+  "title": "ASIC Engineer, Infrastructure Specialist",
+  "years": 6.0
+ },
+ "Meta:1017755164517174": {
   "skip": true
  },
  "Meta:1018123650708727": {
@@ -4908,6 +4924,9 @@
   "skip": true
  },
  "Meta:1021010247004920": {
+  "skip": true
+ },
+ "Meta:1022178240788536": {
   "skip": true
  },
  "Meta:1023092976990066": {
@@ -4984,6 +5003,9 @@
   "skip": true
  },
  "Meta:1043087054976326": {
+  "skip": true
+ },
+ "Meta:1044745675213474": {
   "skip": true
  },
  "Meta:1045686578504912": {
@@ -5066,6 +5088,9 @@
  "Meta:1061832823523863": {
   "skip": true
  },
+ "Meta:1061970113523061": {
+  "skip": true
+ },
  "Meta:1062032900196411": {
   "skip": true
  },
@@ -5078,16 +5103,25 @@
  "Meta:1063449896341082": {
   "skip": true
  },
+ "Meta:1063563173314893": {
+  "skip": true
+ },
  "Meta:1063946209792967": {
   "skip": true
  },
  "Meta:1064155186370895": {
   "skip": true
  },
+ "Meta:1064265249654997": {
+  "skip": true
+ },
  "Meta:1064895849707262": {
   "skip": true
  },
  "Meta:1065192952780304": {
+  "skip": true
+ },
+ "Meta:1065276992935295": {
   "skip": true
  },
  "Meta:1070147800777577": {
@@ -5099,6 +5133,9 @@
  "Meta:1074024352049491": {
   "skip": true
  },
+ "Meta:1074436122076930": {
+  "skip": true
+ },
  "Meta:1074744035395074": {
   "skip": true
  },
@@ -5106,6 +5143,9 @@
   "skip": true
  },
  "Meta:1075389717795087": {
+  "skip": true
+ },
+ "Meta:1075693681619982": {
   "skip": true
  },
  "Meta:1077183915190935": {
@@ -5123,6 +5163,9 @@
  "Meta:1079627324896327": {
   "skip": true
  },
+ "Meta:1081255008061721": {
+  "skip": true
+ },
  "Meta:1083634127930537": {
   "skip": true
  },
@@ -5132,13 +5175,13 @@
  "Meta:1084587480946081": {
   "skip": true
  },
+ "Meta:1085427191009477": {
+  "skip": true
+ },
  "Meta:1086151640855627": {
   "skip": true
  },
  "Meta:1086502401129423": {
-  "skip": true
- },
- "Meta:1086884784057067": {
   "skip": true
  },
  "Meta:1087742840660039": {
@@ -5153,7 +5196,13 @@
  "Meta:1091979063350479": {
   "skip": true
  },
+ "Meta:1092820423611310": {
+  "skip": true
+ },
  "Meta:1092979223754272": {
+  "skip": true
+ },
+ "Meta:1094260393089204": {
   "skip": true
  },
  "Meta:1094336790239599": {
@@ -5165,13 +5214,22 @@
  "Meta:1094628856764257": {
   "skip": true
  },
+ "Meta:1095542206195257": {
+  "skip": true
+ },
  "Meta:1095563319757160": {
   "skip": true
  },
  "Meta:1096046982813396": {
   "skip": true
  },
+ "Meta:1096213456288397": {
+  "skip": true
+ },
  "Meta:1096443896755762": {
+  "skip": true
+ },
+ "Meta:1097633679812207": {
   "skip": true
  },
  "Meta:1099237849230868": {
@@ -5222,6 +5280,9 @@
  "Meta:1107154275003262": {
   "skip": true
  },
+ "Meta:1107571295091375": {
+  "skip": true
+ },
  "Meta:1109011065312550": {
   "skip": true
  },
@@ -5234,7 +5295,16 @@
  "Meta:1110323608323248": {
   "skip": true
  },
+ "Meta:1110356658031232": {
+  "skip": true
+ },
  "Meta:1110879381568123": {
+  "skip": true
+ },
+ "Meta:1111723361506997": {
+  "skip": true
+ },
+ "Meta:1112309651311277": {
   "skip": true
  },
  "Meta:1112322581632595": {
@@ -5247,6 +5317,9 @@
   "skip": true
  },
  "Meta:1114515371646131": {
+  "skip": true
+ },
+ "Meta:1114862541082678": {
   "skip": true
  },
  "Meta:1115171328100974": {
@@ -5336,6 +5409,9 @@
  "Meta:1128180916721141": {
   "skip": true
  },
+ "Meta:1128496099859192": {
+  "skip": true
+ },
  "Meta:1129435743389273": {
   "skip": true
  },
@@ -5422,6 +5498,9 @@
   "skip": true
  },
  "Meta:1143322661654500": {
+  "skip": true
+ },
+ "Meta:1143672684856388": {
   "skip": true
  },
  "Meta:1143849258615388": {
@@ -5782,6 +5861,12 @@
  "Meta:1238249364564427": {
   "skip": true
  },
+ "Meta:1260164620521180": {
+  "skip": true
+ },
+ "Meta:1262422456956937": {
+  "skip": true
+ },
  "Meta:1276843437932538": {
   "skip": true
  },
@@ -5794,10 +5879,19 @@
  "Meta:1277771494565971": {
   "skip": true
  },
+ "Meta:1278346834421210": {
+  "skip": true
+ },
  "Meta:1278473358193132": {
   "skip": true
  },
+ "Meta:1281177703893886": {
+  "skip": true
+ },
  "Meta:1283364266159062": {
+  "skip": true
+ },
+ "Meta:1283568050445825": {
   "skip": true
  },
  "Meta:1283598853967973": {
@@ -5833,7 +5927,13 @@
  "Meta:1323018429937708": {
   "skip": true
  },
+ "Meta:1328138949105236": {
+  "skip": true
+ },
  "Meta:1336334539566931": {
+  "skip": true
+ },
+ "Meta:1343564164433660": {
   "skip": true
  },
  "Meta:1345122305360373": {
@@ -5876,6 +5976,9 @@
   "skip": true
  },
  "Meta:1367959535215289": {
+  "skip": true
+ },
+ "Meta:1368940075402433": {
   "skip": true
  },
  "Meta:1369229648397146": {
@@ -5950,8 +6053,21 @@
  "Meta:1387509373596400": {
   "skip": true
  },
+ "Meta:1389772523328596": {
+  "skip": true
+ },
  "Meta:1390888449604521": {
   "skip": true
+ },
+ "Meta:1391461065951901": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-09-28",
+  "software": false,
+  "title": "Technical Program Manager, ASIC",
+  "years": 10.0
  },
  "Meta:1391579109078509": {
   "skip": true
@@ -5969,6 +6085,9 @@
   "skip": true
  },
  "Meta:1394915781774041": {
+  "skip": true
+ },
+ "Meta:1395155118889560": {
   "skip": true
  },
  "Meta:1397212694826926": {
@@ -5995,6 +6114,9 @@
  "Meta:1402699157903809": {
   "skip": true
  },
+ "Meta:1403071628129596": {
+  "skip": true
+ },
  "Meta:1403577618658210": {
   "skip": true
  },
@@ -6010,6 +6132,9 @@
  "Meta:1405758674776749": {
   "skip": true
  },
+ "Meta:1405975361470175": {
+  "skip": true
+ },
  "Meta:1406063418333628": {
   "skip": true
  },
@@ -6020,6 +6145,9 @@
   "skip": true
  },
  "Meta:1407489568097442": {
+  "skip": true
+ },
+ "Meta:1407517847676303": {
   "skip": true
  },
  "Meta:1407878191449887": {
@@ -6046,6 +6174,12 @@
  "Meta:1412629094407475": {
   "skip": true
  },
+ "Meta:1413600470222789": {
+  "skip": true
+ },
+ "Meta:1414134214191432": {
+  "skip": true
+ },
  "Meta:1414687763929828": {
   "skip": true
  },
@@ -6070,10 +6204,23 @@
  "Meta:1419329117926909": {
   "skip": true
  },
+ "Meta:1420264290310565": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-10-16",
+  "software": false,
+  "title": "WhatsApp - Software Engineer - Android",
+  "years": 8.0
+ },
  "Meta:1420853345578936": {
   "skip": true
  },
  "Meta:1421237029757490": {
+  "skip": true
+ },
+ "Meta:1421379753477566": {
   "skip": true
  },
  "Meta:1422641519995485": {
@@ -6174,17 +6321,33 @@
  "Meta:1442324251147141": {
   "skip": true
  },
+ "Meta:1442662441082363": {
+  "skip": true
+ },
+ "Meta:1443090567764073": {
+  "skip": true
+ },
  "Meta:1443535437197189": {
   "skip": true
  },
  "Meta:1443966497808163": {
   "skip": true
  },
- "Meta:1445092670383137": {
+ "Meta:1444040850982414": {
   "skip": true
  },
  "Meta:1445318067460987": {
   "skip": true
+ },
+ "Meta:1446008381918730": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-10-16",
+  "software": false,
+  "title": "Product Manager, WhatsApp - India",
+  "years": 8.0
  },
  "Meta:1446699654285629": {
   "skip": true
@@ -6252,6 +6415,9 @@
  "Meta:1463640159052438": {
   "skip": true
  },
+ "Meta:1465440579993286": {
+  "skip": true
+ },
  "Meta:1465603252451425": {
   "skip": true
  },
@@ -6294,10 +6460,16 @@
  "Meta:1474508431373156": {
   "skip": true
  },
+ "Meta:1475372737760099": {
+  "skip": true
+ },
  "Meta:1475483788092881": {
   "skip": true
  },
  "Meta:1476374641074357": {
+  "skip": true
+ },
+ "Meta:1476493301035580": {
   "skip": true
  },
  "Meta:1477068794491983": {
@@ -6391,6 +6563,9 @@
   "skip": true
  },
  "Meta:1500136678656794": {
+  "skip": true
+ },
+ "Meta:1501113458299192": {
   "skip": true
  },
  "Meta:1504698378149747": {
@@ -6499,6 +6674,9 @@
   "title": "Product Management Director",
   "years": 12.0
  },
+ "Meta:1538803054712332": {
+  "skip": true
+ },
  "Meta:1542665797915073": {
   "skip": true
  },
@@ -6506,6 +6684,9 @@
   "skip": true
  },
  "Meta:1544580087688952": {
+  "skip": true
+ },
+ "Meta:1544779060820466": {
   "skip": true
  },
  "Meta:1545399120674825": {
@@ -6520,6 +6701,9 @@
  "Meta:1551507749512061": {
   "skip": true
  },
+ "Meta:1552795169327162": {
+  "skip": true
+ },
  "Meta:1553890293163197": {
   "skip": true
  },
@@ -6527,6 +6711,12 @@
   "skip": true
  },
  "Meta:1556258143188105": {
+  "skip": true
+ },
+ "Meta:1557308069050870": {
+  "skip": true
+ },
+ "Meta:1558754689628941": {
   "skip": true
  },
  "Meta:1559003698884457": {
@@ -6547,7 +6737,13 @@
  "Meta:1562262598600346": {
   "skip": true
  },
+ "Meta:1562541372542422": {
+  "skip": true
+ },
  "Meta:1564387271657413": {
+  "skip": true
+ },
+ "Meta:1565004731662609": {
   "skip": true
  },
  "Meta:1565671701971589": {
@@ -6575,6 +6771,9 @@
   "skip": true
  },
  "Meta:1575742013956905": {
+  "skip": true
+ },
+ "Meta:1578890533342456": {
   "skip": true
  },
  "Meta:1582569213186235": {
@@ -6628,6 +6827,16 @@
  "Meta:1598332891844375": {
   "skip": true
  },
+ "Meta:1598333112322426": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-10-16",
+  "software": false,
+  "title": "Product Designer — WhatsApp India",
+  "years": 6.0
+ },
  "Meta:1600283378263128": {
   "skip": true
  },
@@ -6658,6 +6867,9 @@
  "Meta:1606503408178719": {
   "skip": true
  },
+ "Meta:1606573550460175": {
+  "skip": true
+ },
  "Meta:1609572737498554": {
   "skip": true
  },
@@ -6678,6 +6890,9 @@
   "years": 15.0
  },
  "Meta:1610690950707967": {
+  "skip": true
+ },
+ "Meta:1611664887040314": {
   "skip": true
  },
  "Meta:1611860677320474": {
@@ -6719,6 +6934,9 @@
  "Meta:1618444803369050": {
   "skip": true
  },
+ "Meta:1618611489618646": {
+  "skip": true
+ },
  "Meta:1619290696213069": {
   "skip": true
  },
@@ -6731,6 +6949,9 @@
  "Meta:1619928619723577": {
   "skip": true
  },
+ "Meta:1620747463058317": {
+  "skip": true
+ },
  "Meta:1620771789592841": {
   "skip": true
  },
@@ -6741,6 +6962,9 @@
   "skip": true
  },
  "Meta:1622696969378908": {
+  "skip": true
+ },
+ "Meta:1624891432439039": {
   "skip": true
  },
  "Meta:1625515955324134": {
@@ -6827,6 +7051,9 @@
  "Meta:1647111540287326": {
   "skip": true
  },
+ "Meta:1647308343713350": {
+  "skip": true
+ },
  "Meta:1648122343381284": {
   "skip": true
  },
@@ -6848,6 +7075,9 @@
  "Meta:1653726129532121": {
   "skip": true
  },
+ "Meta:1654480162903792": {
+  "skip": true
+ },
  "Meta:1655658162184700": {
   "skip": true
  },
@@ -6864,6 +7094,9 @@
   "skip": true
  },
  "Meta:1657933385282251": {
+  "skip": true
+ },
+ "Meta:1659928415915116": {
   "skip": true
  },
  "Meta:1660129028990068": {
@@ -7097,6 +7330,9 @@
  "Meta:1709646870834088": {
   "skip": true
  },
+ "Meta:1710406003571071": {
+  "skip": true
+ },
  "Meta:1711716557400510": {
   "skip": true
  },
@@ -7125,6 +7361,9 @@
   "skip": true
  },
  "Meta:1716715563447639": {
+  "skip": true
+ },
+ "Meta:1716951046247425": {
   "skip": true
  },
  "Meta:1717395896720243": {
@@ -7184,6 +7423,9 @@
  "Meta:1734756811407923": {
   "skip": true
  },
+ "Meta:1736158034450556": {
+  "skip": true
+ },
  "Meta:1737156724682117": {
   "skip": true
  },
@@ -7238,6 +7480,9 @@
  "Meta:1751935042548465": {
   "skip": true
  },
+ "Meta:1752750375978024": {
+  "skip": true
+ },
  "Meta:1753127672585918": {
   "skip": true
  },
@@ -7250,6 +7495,12 @@
  "Meta:1755220638866949": {
   "skip": true
  },
+ "Meta:1755410732408318": {
+  "skip": true
+ },
+ "Meta:1757499218621634": {
+  "skip": true
+ },
  "Meta:1759122348532861": {
   "skip": true
  },
@@ -7259,10 +7510,16 @@
  "Meta:1760115831936752": {
   "skip": true
  },
+ "Meta:1760886881800470": {
+  "skip": true
+ },
  "Meta:1761926741754475": {
   "skip": true
  },
  "Meta:1763059401583227": {
+  "skip": true
+ },
+ "Meta:1763344164969127": {
   "skip": true
  },
  "Meta:1765096791303185": {
@@ -7287,6 +7544,9 @@
   "skip": true
  },
  "Meta:1773516363840036": {
+  "skip": true
+ },
+ "Meta:1773947077277080": {
   "skip": true
  },
  "Meta:1773988763858457": {
@@ -7322,10 +7582,23 @@
  "Meta:1784709659480153": {
   "skip": true
  },
+ "Meta:1785662459469947": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-07-10",
+  "software": true,
+  "title": "ASIC Engineer, Implementation",
+  "years": 6.0
+ },
  "Meta:1789380188995838": {
   "skip": true
  },
  "Meta:1792578481861391": {
+  "skip": true
+ },
+ "Meta:1793454285057119": {
   "skip": true
  },
  "Meta:1795363151729651": {
@@ -7343,6 +7616,9 @@
   "software": true,
   "title": "ASIC Engineer, Design",
   "years": 6.0
+ },
+ "Meta:1796500981494634": {
+  "skip": true
  },
  "Meta:1798744768209840": {
   "skip": true
@@ -7420,6 +7696,9 @@
  "Meta:1823307875501968": {
   "skip": true
  },
+ "Meta:1823768988630973": {
+  "skip": true
+ },
  "Meta:1825938675214521": {
   "skip": true
  },
@@ -7463,6 +7742,9 @@
   "skip": true
  },
  "Meta:1839680137188723": {
+  "skip": true
+ },
+ "Meta:1839912343809045": {
   "skip": true
  },
  "Meta:1840012173969619": {
@@ -7510,10 +7792,16 @@
  "Meta:1851134056233013": {
   "skip": true
  },
+ "Meta:1851348099357899": {
+  "skip": true
+ },
  "Meta:1852411295782141": {
   "skip": true
  },
  "Meta:1854498562466510": {
+  "skip": true
+ },
+ "Meta:1854901739028477": {
   "skip": true
  },
  "Meta:1859643131946338": {
@@ -7526,6 +7814,9 @@
   "skip": true
  },
  "Meta:1863525258169409": {
+  "skip": true
+ },
+ "Meta:1863890048102334": {
   "skip": true
  },
  "Meta:1864104884808218": {
@@ -7670,6 +7961,9 @@
  "Meta:1932997321470373": {
   "skip": true
  },
+ "Meta:1940312740718917": {
+  "skip": true
+ },
  "Meta:1942816500435054": {
   "skip": true
  },
@@ -7680,6 +7974,9 @@
   "skip": true
  },
  "Meta:1949737129012337": {
+  "skip": true
+ },
+ "Meta:1951195652505011": {
   "skip": true
  },
  "Meta:1952991802037374": {
@@ -7706,10 +8003,19 @@
  "Meta:1980138896302704": {
   "skip": true
  },
+ "Meta:1980766752569637": {
+  "skip": true
+ },
+ "Meta:1982667469079015": {
+  "skip": true
+ },
  "Meta:1987182942659790": {
   "skip": true
  },
  "Meta:1987641745525671": {
+  "skip": true
+ },
+ "Meta:1990053158370397": {
   "skip": true
  },
  "Meta:2004222000254303": {
@@ -7722,6 +8028,9 @@
   "skip": true
  },
  "Meta:2008068076557032": {
+  "skip": true
+ },
+ "Meta:2010995136240732": {
   "skip": true
  },
  "Meta:2018699405745973": {
@@ -7760,6 +8069,12 @@
  "Meta:2041601249825323": {
   "skip": true
  },
+ "Meta:2045779119402472": {
+  "skip": true
+ },
+ "Meta:2050456652268351": {
+  "skip": true
+ },
  "Meta:2060837558185979": {
   "skip": true
  },
@@ -7775,7 +8090,13 @@
  "Meta:2068897733740737": {
   "skip": true
  },
+ "Meta:2072264953651886": {
+  "skip": true
+ },
  "Meta:2073016820044190": {
+  "skip": true
+ },
+ "Meta:2073946013166100": {
   "skip": true
  },
  "Meta:2074478733432625": {
@@ -7817,6 +8138,9 @@
  "Meta:2088285795129882": {
   "skip": true
  },
+ "Meta:2091533434973305": {
+  "skip": true
+ },
  "Meta:2091557968116092": {
   "skip": true
  },
@@ -7827,6 +8151,9 @@
   "skip": true
  },
  "Meta:2096856094249635": {
+  "skip": true
+ },
+ "Meta:2097712830820463": {
   "skip": true
  },
  "Meta:2103834143641313": {
@@ -7880,6 +8207,9 @@
  "Meta:2130868564194467": {
   "skip": true
  },
+ "Meta:2133495827507055": {
+  "skip": true
+ },
  "Meta:2136758413640094": {
   "skip": true
  },
@@ -7887,6 +8217,9 @@
   "skip": true
  },
  "Meta:2144356669514140": {
+  "skip": true
+ },
+ "Meta:2145980249595711": {
   "skip": true
  },
  "Meta:2148951462675796": {
@@ -7931,6 +8264,9 @@
   "skip": true
  },
  "Meta:2161583831378405": {
+  "skip": true
+ },
+ "Meta:2161686134610956": {
   "skip": true
  },
  "Meta:2162194194667254": {
@@ -8023,7 +8359,13 @@
  "Meta:2237395286830639": {
   "skip": true
  },
+ "Meta:2237519230439134": {
+  "skip": true
+ },
  "Meta:2241203016462012": {
+  "skip": true
+ },
+ "Meta:2245120489365403": {
   "skip": true
  },
  "Meta:2245964885941213": {
@@ -8044,7 +8386,13 @@
  "Meta:2269281750552752": {
   "skip": true
  },
+ "Meta:2270377726700595": {
+  "skip": true
+ },
  "Meta:2270908273486802": {
+  "skip": true
+ },
+ "Meta:2271558583687956": {
   "skip": true
  },
  "Meta:2273509843425444": {
@@ -8177,6 +8525,9 @@
  "Meta:2371617566946574": {
   "skip": true
  },
+ "Meta:2372364560183020": {
+  "skip": true
+ },
  "Meta:2374330646419740": {
   "grad": false,
   "locations": [
@@ -8215,6 +8566,9 @@
  "Meta:2408326996652440": {
   "skip": true
  },
+ "Meta:2411086396300206": {
+  "skip": true
+ },
  "Meta:2415511932187448": {
   "skip": true
  },
@@ -8228,6 +8582,9 @@
   "skip": true
  },
  "Meta:2432079507324778": {
+  "skip": true
+ },
+ "Meta:2432994397235709": {
   "skip": true
  },
  "Meta:2433915370787674": {
@@ -8266,6 +8623,9 @@
  "Meta:2495000261308579": {
   "skip": true
  },
+ "Meta:2502850056895620": {
+  "skip": true
+ },
  "Meta:2503995206787248": {
   "skip": true
  },
@@ -8291,7 +8651,13 @@
   "title": "Applied AI Architect, Meta Enterprise Platform (India)",
   "years": 5.0
  },
+ "Meta:2549001132281569": {
+  "skip": true
+ },
  "Meta:2557535021423887": {
+  "skip": true
+ },
+ "Meta:2560531364428830": {
   "skip": true
  },
  "Meta:2561197087738216": {
@@ -8321,6 +8687,9 @@
  "Meta:2590816078008008": {
   "skip": true
  },
+ "Meta:26024270537191968": {
+  "skip": true
+ },
  "Meta:2609404716185600": {
   "skip": true
  },
@@ -8328,6 +8697,9 @@
   "skip": true
  },
  "Meta:2620015085187521": {
+  "skip": true
+ },
+ "Meta:2623937954716288": {
   "skip": true
  },
  "Meta:2633768500380737": {
@@ -8345,7 +8717,13 @@
  "Meta:2640447616470444": {
   "skip": true
  },
+ "Meta:2642803532856407": {
+  "skip": true
+ },
  "Meta:2647717112305510": {
+  "skip": true
+ },
+ "Meta:26504700389186009": {
   "skip": true
  },
  "Meta:2657619158074216": {
@@ -8381,6 +8759,9 @@
   "skip": true
  },
  "Meta:2695412760880172": {
+  "skip": true
+ },
+ "Meta:2697455420705628": {
   "skip": true
  },
  "Meta:2699888846886727": {
@@ -8449,6 +8830,9 @@
  "Meta:28014079301609056": {
   "skip": true
  },
+ "Meta:28059780470387858": {
+  "skip": true
+ },
  "Meta:28124832457102718": {
   "skip": true
  },
@@ -8464,10 +8848,19 @@
  "Meta:28247714948264084": {
   "skip": true
  },
+ "Meta:28391927437139576": {
+  "skip": true
+ },
+ "Meta:28471939065778915": {
+  "skip": true
+ },
  "Meta:28481093051507524": {
   "skip": true
  },
  "Meta:28510310425331245": {
+  "skip": true
+ },
+ "Meta:28521165324173186": {
   "skip": true
  },
  "Meta:28622085427440843": {
@@ -8578,6 +8971,9 @@
  "Meta:29781117681496882": {
   "skip": true
  },
+ "Meta:2978982495789572": {
+  "skip": true
+ },
  "Meta:29794806430135909": {
   "skip": true
  },
@@ -8587,7 +8983,13 @@
  "Meta:2983607128688068": {
   "skip": true
  },
+ "Meta:2988199118196184": {
+  "skip": true
+ },
  "Meta:30074803715536707": {
+  "skip": true
+ },
+ "Meta:300760325782735": {
   "skip": true
  },
  "Meta:3010192069330658": {
@@ -8668,6 +9070,9 @@
  "Meta:3557491641077012": {
   "skip": true
  },
+ "Meta:3578241972328416": {
+  "skip": true
+ },
  "Meta:3579602805553049": {
   "skip": true
  },
@@ -8677,10 +9082,19 @@
  "Meta:3619470651584996": {
   "skip": true
  },
+ "Meta:3627905054044796": {
+  "skip": true
+ },
+ "Meta:3638157606325591": {
+  "skip": true
+ },
  "Meta:3649689908539558": {
   "skip": true
  },
  "Meta:3661368204023469": {
+  "skip": true
+ },
+ "Meta:3680225632143182": {
   "skip": true
  },
  "Meta:3713685685437806": {
@@ -8753,11 +9167,24 @@
  "Meta:4306076489609814": {
   "skip": true
  },
+ "Meta:4322884088022032": {
+  "skip": true
+ },
  "Meta:435020605866341": {
   "skip": true
  },
  "Meta:4368390950043825": {
   "skip": true
+ },
+ "Meta:4374182922893050": {
+  "grad": false,
+  "locations": [
+   "Bangalore, India, Bangalore, India"
+  ],
+  "posted": "2026-10-11",
+  "software": false,
+  "title": "Data Scientist, Product",
+  "years": 10.0
  },
  "Meta:4384466011807153": {
   "skip": true
@@ -8799,6 +9226,9 @@
   "skip": true
  },
  "Meta:4529244430625751": {
+  "skip": true
+ },
+ "Meta:4538695409740903": {
   "skip": true
  },
  "Meta:4539253743016608": {
@@ -8849,6 +9279,12 @@
  "Meta:4668118953405347": {
   "skip": true
  },
+ "Meta:4669809629922768": {
+  "skip": true
+ },
+ "Meta:4681548652164642": {
+  "skip": true
+ },
  "Meta:4696318910587452": {
   "skip": true
  },
@@ -8897,6 +9333,12 @@
  "Meta:704019139159184": {
   "skip": true
  },
+ "Meta:720234290553790": {
+  "skip": true
+ },
+ "Meta:724650760083360": {
+  "skip": true
+ },
  "Meta:733224206480023": {
   "skip": true
  },
@@ -8904,6 +9346,9 @@
   "skip": true
  },
  "Meta:744914351191839": {
+  "skip": true
+ },
+ "Meta:761097313681765": {
   "skip": true
  },
  "Meta:769709699353828": {
@@ -8918,6 +9363,9 @@
  "Meta:816501496761265": {
   "skip": true
  },
+ "Meta:819572631178199": {
+  "skip": true
+ },
  "Meta:831663409504316": {
   "skip": true
  },
@@ -8927,7 +9375,19 @@
  "Meta:841258682365503": {
   "skip": true
  },
+ "Meta:844038592087318": {
+  "skip": true
+ },
+ "Meta:848358355026771": {
+  "skip": true
+ },
+ "Meta:848491638323385": {
+  "skip": true
+ },
  "Meta:855251524209676": {
+  "skip": true
+ },
+ "Meta:869377912876339": {
   "skip": true
  },
  "Meta:870265539483095": {
@@ -8949,6 +9409,9 @@
   "skip": true
  },
  "Meta:893926973732328": {
+  "skip": true
+ },
+ "Meta:897982373175803": {
   "skip": true
  },
  "Meta:899348339326560": {
@@ -8981,10 +9444,10 @@
  "Meta:913805691774438": {
   "skip": true
  },
- "Meta:916838077403328": {
+ "Meta:915768267709333": {
   "skip": true
  },
- "Meta:919118150955812": {
+ "Meta:916838077403328": {
   "skip": true
  },
  "Meta:921348677281196": {
@@ -9011,10 +9474,16 @@
  "Meta:933751172631170": {
   "skip": true
  },
+ "Meta:934454852653183": {
+  "skip": true
+ },
  "Meta:935421859289673": {
   "skip": true
  },
  "Meta:935521119427537": {
+  "skip": true
+ },
+ "Meta:938733315911187": {
   "skip": true
  },
  "Meta:938746892241216": {
@@ -9048,6 +9517,9 @@
   "skip": true
  },
  "Meta:950350708105091": {
+  "skip": true
+ },
+ "Meta:953255894453403": {
   "skip": true
  },
  "Meta:954075164459022": {
@@ -9739,15 +10211,6 @@
   "software": true,
   "years": 3.0
  },
- "NielsenIQ:744000164776070": {
-  "grad": false,
-  "locations": [
-   "Vadodara, India"
-  ],
-  "posted": "2026-12-02",
-  "software": false,
-  "years": null
- },
  "NielsenIQ:744000166376773": {
   "grad": false,
   "locations": [
@@ -9762,6 +10225,15 @@
  },
  "NielsenIQ:744000169289569": {
   "skip": true
+ },
+ "NielsenIQ:744000169392610": {
+  "grad": false,
+  "locations": [
+   "Chennai, India"
+  ],
+  "posted": "2026-12-30",
+  "software": false,
+  "years": 1.0
  },
  "Northern Trust:R158438": {
   "deadline": "2026-12-31",
@@ -10916,16 +11388,6 @@
   "software": false,
   "years": 1.0
  },
- "Qualcomm:446721742536": {
-  "grad": false,
-  "software": true,
-  "years": 4.0
- },
- "Qualcomm:446721778413": {
-  "grad": false,
-  "software": true,
-  "years": null
- },
  "Qualcomm:446721834810": {
   "grad": false,
   "software": true,
@@ -11259,9 +11721,6 @@
  "ServiceNow:jbr0002605": {
   "skip": true
  },
- "ServiceNow:jbr0002611": {
-  "skip": true
- },
  "ServiceNow:jbr0002754": {
   "grad": false,
   "locations": [
@@ -11294,9 +11753,6 @@
   "skip": true
  },
  "ServiceNow:jbr0004056": {
-  "skip": true
- },
- "ServiceNow:jbr0004095": {
   "skip": true
  },
  "ServiceNow:jbr0004212": {

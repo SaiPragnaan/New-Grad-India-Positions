@@ -3,11 +3,11 @@
 Software, systems, AI/ML, data and quant openings in India for students and new graduates, collected every 3 hours from the companies' own careers feeds. Every link goes to the company's posting.
 
 <!-- jobs:start -->
-**124 new grad / entry-level** and **28 internship** openings across 255 companies. Last changed 2026-12-30.
+**125 new grad / entry-level** and **28 internship** openings across 255 companies. Last changed 2026-12-30.
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
 
-Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, Genesys, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Walmart, Wells Fargo, Workday, Zoom, athenahealth, eBay.
+Could not be checked in the latest run, so their rows may be out of date: Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Walmart, Wells Fargo, Workday, Zoom, athenahealth, eBay.
 
 ## New grad / entry level
 
@@ -15,6 +15,7 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 
 | Company | Role | Field | Location | Posted | Closes |
 |---|---|---|---|---|---|
+| **NielsenIQ** | [Software Test Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer) | SWE | Chennai | 2026-12-30 |  |
 | **Qualcomm** | [Associate Engineer](https://careers.qualcomm.com/careers/job/446722447362) | SWE | Hyderabad | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher - Derivatives and Crypto](https://www.quadeye.com/jobs/37/quantitative-researcher-derivatives-and-crypto) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher- All Asset Classes](https://www.quadeye.com/jobs/40/quantitative-researcher-all-asset-classes) | Quant | Gurugram | 2026-12-29 |  |
