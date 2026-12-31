@@ -636,6 +636,18 @@
   "title": "System Development Engineer, Kindle Ingestion eXperience",
   "url": "https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience"
  },
+ "Amazon:10639715": {
+  "company": "Amazon",
+  "field": "Data",
+  "first_seen": "2026-12-31",
+  "level": "newgrad",
+  "locations": [
+   "Bengaluru, Karnataka, IND"
+  ],
+  "posted": "2026-12-31",
+  "title": "Data Engineer I, SCOT BizOps Infrastructure",
+  "url": "https://www.amazon.jobs/en/jobs/10639715/data-engineer-i-scot-bizops-infrastructure"
+ },
  "Amazon:3205651": {
   "company": "Amazon",
   "field": "SWE",
@@ -2382,19 +2394,6 @@
   "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
  },
- "NielsenIQ:744000164776070": {
-  "company": "NielsenIQ",
-  "field": "AI/ML",
-  "first_seen": "2026-12-29",
-  "level": "unstated",
-  "locations": [
-   "Vadodara, India"
-  ],
-  "misses": 1,
-  "posted": "2026-12-02",
-  "title": "Research Associate",
-  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164776070-research-associate"
- },
  "NielsenIQ:744000169392610": {
   "company": "NielsenIQ",
   "field": "SWE",
@@ -3112,7 +3111,6 @@
   "locations": [
    "Bangalore, India"
   ],
-  "misses": 1,
   "posted": "2026-10-30",
   "title": "Associate Engineer - WLAN Firmware",
   "url": "https://careers.qualcomm.com/careers/job/446721778413"

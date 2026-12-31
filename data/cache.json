@@ -10323,9 +10323,6 @@
  "Nutanix:32888": {
   "skip": true
  },
- "Nutanix:32891": {
-  "skip": true
- },
  "Nutanix:32969": {
   "skip": true
  },
@@ -11387,6 +11384,16 @@
   "grad": false,
   "software": false,
   "years": 1.0
+ },
+ "Qualcomm:446721742536": {
+  "grad": false,
+  "software": true,
+  "years": 4.0
+ },
+ "Qualcomm:446721778413": {
+  "grad": false,
+  "software": true,
+  "years": null
  },
  "Qualcomm:446721834810": {
   "grad": false,

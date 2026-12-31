@@ -3,11 +3,11 @@
 Software, systems, AI/ML, data and quant openings in India for students and new graduates, collected every 3 hours from the companies' own careers feeds. Every link goes to the company's posting.
 
 <!-- jobs:start -->
-**125 new grad / entry-level** and **28 internship** openings across 255 companies. Last changed 2026-12-30.
+**126 new grad / entry-level** and **28 internship** openings across 255 companies. Last changed 2026-12-31.
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
 
-Could not be checked in the latest run, so their rows may be out of date: Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Walmart, Wells Fargo, Workday, Zoom, athenahealth, eBay.
+Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Wells Fargo, Workday, Zoom, athenahealth, eBay.
 
 ## New grad / entry level
 
@@ -15,6 +15,7 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 
 | Company | Role | Field | Location | Posted | Closes |
 |---|---|---|---|---|---|
+| **Amazon** | [Data Engineer I, SCOT BizOps Infrastructure](https://www.amazon.jobs/en/jobs/10639715/data-engineer-i-scot-bizops-infrastructure) | Data | Bengaluru | 2026-12-31 |  |
 | **NielsenIQ** | [Software Test Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer) | SWE | Chennai | 2026-12-30 |  |
 | **Qualcomm** | [Associate Engineer](https://careers.qualcomm.com/careers/job/446722447362) | SWE | Hyderabad | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher - Derivatives and Crypto](https://www.quadeye.com/jobs/37/quantitative-researcher-derivatives-and-crypto) | Quant | Gurugram | 2026-12-29 |  |
@@ -178,7 +179,7 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 
 The title is not senior and the posting gives no number of years. Some suit new grads, many do not: read before applying.
 
-<details><summary>Show 142 roles</summary>
+<details><summary>Show 140 roles</summary>
 
 | Company | Role | Field | Location | Posted | Closes |
 |---|---|---|---|---|---|
@@ -188,7 +189,6 @@ The title is not senior and the posting gives no number of years. Some suit new 
 | **Quadeye** | [Quantitative Researcher- Derivatives](https://www.quadeye.com/jobs/39/quantitative-researcher-derivatives) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher- All Asset Classes \| All Market](https://www.quadeye.com/jobs/46/quantitative-researcher-all-asset-classes-all-market) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Trader](https://www.quadeye.com/jobs/47/quantitative-trader) | Quant | Gurugram | 2026-12-29 |  |
-| **Barclays** | [Reporting Developer](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Reporting-Developer_JR-0000117056-1) | SWE | Chennai | 2026-12-29 | 2026-12-30 |
 | **Barclays** | [Data & Analytics](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Gurugram-DLF-Downtown/Data---Analytics_JR-0000123295-1) | Data | Gurugram | 2026-12-29 | 2026-12-31 |
 | **Barclays** | [Software Engineer AI](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer-AI_JR-0000135987) | AI/ML | Pune | 2026-12-29 | 2026-12-31 |
 | **Barclays** | [Platform Engineering](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Platform-Engineering_JR-0000100184) | Systems | Pune | 2026-12-28 | 2027-01-03 |
@@ -247,7 +247,6 @@ The title is not senior and the posting gives no number of years. Some suit new 
 | **Cisco** | [Cloud Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2031649-1) | Systems | Bengaluru | 2026-12-03 |  |
 | **Amazon** | [System Development Engineer, UTR Tech in Last Mile](https://www.amazon.jobs/en/jobs/10620359/system-development-engineer-utr-tech-in-last-mile) | Systems | Gurugram | 2026-12-03 |  |
 | **Pure Storage** | [Member of Technical Staff - MLOP's](https://job-boards.greenhouse.io/purestorage/jobs/8336344) | SWE | Bengaluru | 2026-12-02 |  |
-| **NielsenIQ** | [Research Associate](https://jobs.smartrecruiters.com/NielsenIQ/744000164776070-research-associate) | AI/ML | India | 2026-12-02 |  |
 | **Amazon** | [Applied Scientist, Print On Demand Science](https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science) | AI/ML | Bengaluru | 2026-12-01 |  |
 | **Atlan** | [AI Native Builder - Frontend](https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638) | AI/ML | India | 2026-11-26 |  |
 | **MUFG** | [DOT NET Developer - Analyst](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/DOT-NET-Developer---Analyst_10081013-WD) | SWE | Bengaluru | 2026-11-25 |  |
