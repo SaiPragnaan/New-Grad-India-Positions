@@ -612,19 +612,6 @@
   "title": "System Development Engineer, Amazon Global Logistics",
   "url": "https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics"
  },
- "Amazon:10635078": {
-  "company": "Amazon",
-  "field": "AI/ML",
-  "first_seen": "2026-12-29",
-  "level": "newgrad",
-  "locations": [
-   "Bengaluru, Karnataka, IND"
-  ],
-  "misses": 1,
-  "posted": "2026-12-22",
-  "title": "Applied Scientist I, Prime Video Experiences Technology",
-  "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology"
- },
  "Amazon:10637187": {
   "company": "Amazon",
   "field": "Systems",
@@ -1741,19 +1728,6 @@
   "title": "Software Engineer in Test",
   "url": "https://jobs.ashbyhq.com/headout/575a9f45-486b-4368-a69c-aab596733817"
  },
- "Hevo Data:4eccaf98-ba19-42ea-b040-e0976d4dadfe": {
-  "company": "Hevo Data",
-  "field": "SWE",
-  "first_seen": "2026-12-29",
-  "level": "newgrad",
-  "locations": [
-   "Bangalore, India"
-  ],
-  "misses": 1,
-  "posted": "2026-11-18",
-  "title": "Associate SDE",
-  "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe"
- },
  "Hevo Data:6cbbe304-e065-4711-bf3e-756795d2bc2a": {
   "company": "Hevo Data",
   "field": "SWE",
@@ -2417,9 +2391,22 @@
   "locations": [
    "Chennai, India"
   ],
+  "misses": 1,
   "posted": "2026-12-30",
   "title": "Software Test Engineer",
   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer"
+ },
+ "NielsenIQ:744000169542074": {
+  "company": "NielsenIQ",
+  "field": "Data",
+  "first_seen": "2026-12-31",
+  "level": "newgrad",
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-31",
+  "title": "Associate Data Scientist",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542074-associate-data-scientist"
  },
  "Northern Trust:R159413-1": {
   "company": "Northern Trust",
@@ -3018,6 +3005,7 @@
   "locations": [
    "Hyderabad, Telangāna, India"
   ],
+  "misses": 1,
   "posted": "2026-12-10",
   "title": "Interim Engineering Intern_2027_SW",
   "url": "https://careers.qualcomm.com/careers/job/446719785836"
@@ -3174,6 +3162,7 @@
   "locations": [
    "Hyderabad, Telangāna, India"
   ],
+  "misses": 1,
   "posted": "2026-12-15",
   "title": "Engineer - SSG TME developer",
   "url": "https://careers.qualcomm.com/careers/job/446722086417"
@@ -3186,6 +3175,7 @@
   "locations": [
    "Bangalore, India"
   ],
+  "misses": 1,
   "posted": "2026-11-24",
   "title": "CPU Software Engineer",
   "url": "https://careers.qualcomm.com/careers/job/446722234783"
@@ -3210,6 +3200,7 @@
   "locations": [
    "Hyderabad, Telangāna, India"
   ],
+  "misses": 1,
   "posted": "2026-12-29",
   "title": "Associate Engineer",
   "url": "https://careers.qualcomm.com/careers/job/446722447362"
@@ -3234,6 +3225,7 @@
   "locations": [
    "Hyderabad, Telangāna, India"
   ],
+  "misses": 1,
   "posted": "2026-12-07",
   "title": "Camera Firmware Engineer",
   "url": "https://careers.qualcomm.com/careers/job/446722458331"

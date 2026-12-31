@@ -3,11 +3,11 @@
 Software, systems, AI/ML, data and quant openings in India for students and new graduates, collected every 3 hours from the companies' own careers feeds. Every link goes to the company's posting.
 
 <!-- jobs:start -->
-**126 new grad / entry-level** and **28 internship** openings across 255 companies. Last changed 2026-12-31.
+**125 new grad / entry-level** and **28 internship** openings across 255 companies. Last changed 2026-12-31.
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
 
-Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Zoom, athenahealth, eBay.
+Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Workday, Zoom, athenahealth, eBay.
 
 ## New grad / entry level
 
@@ -15,6 +15,7 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 
 | Company | Role | Field | Location | Posted | Closes |
 |---|---|---|---|---|---|
+| **NielsenIQ** | [Associate Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169542074-associate-data-scientist) | Data | Pune | 2026-12-31 |  |
 | **Amazon** | [Data Engineer I, SCOT BizOps Infrastructure](https://www.amazon.jobs/en/jobs/10639715/data-engineer-i-scot-bizops-infrastructure) | Data | Bengaluru | 2026-12-31 |  |
 | **NielsenIQ** | [Software Test Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer) | SWE | Chennai | 2026-12-30 |  |
 | **Qualcomm** | [Associate Engineer](https://careers.qualcomm.com/careers/job/446722447362) | SWE | Hyderabad | 2026-12-29 |  |
@@ -32,7 +33,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **Apple** | [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200701539/site-reliability-engineer) | Systems | Bengaluru | 2026-12-24 |  |
 | **Apple** | [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200701540/site-reliability-engineer) | Systems | Bengaluru | 2026-12-24 |  |
 | **Verizon** | [Analyst-Data Rptg & Analysis](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Chennai-India/Analyst-Data-Rptg---Analysis_R-1102824-1) | Data | Chennai, Hyderabad | 2026-12-22 | 2027-01-09 |
-| **Amazon** | [Applied Scientist I, Prime Video Experiences Technology](https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology) | AI/ML | Bengaluru | 2026-12-22 |  |
 | **Qualcomm** | [Associate Agentic Application Developer](https://careers.qualcomm.com/careers/job/446722449458) | SWE | Bengaluru | 2026-12-21 |  |
 | **Citi** | [Junior iOS Developer](https://citi.wd5.myworkdayjobs.com/2/job/1124-SHIVAJI-GARDENS-MOONLI/Junior-iOS-Developer_261016730-1) | SWE | India | 2026-12-21 |  |
 | **Amazon** | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics) | Systems | Hyderabad | 2026-12-21 |  |
@@ -80,7 +80,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **Qualcomm** | [CPU Software Engineer](https://careers.qualcomm.com/careers/job/446722234783) | SWE | Bengaluru | 2026-11-24 |  |
 | **Cisco** | [Software Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031151-1) | SWE | Bengaluru | 2026-11-23 |  |
 | **Sigmoid** | [Data Scientist](https://job-boards.greenhouse.io/sigmoid/jobs/8951153002) | Data | Bengaluru | 2026-11-19 |  |
-| **Hevo Data** | [Associate SDE](https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe) | SWE | Bengaluru | 2026-11-18 |  |
 | **Google** | [Data Engineer](https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer) | Data | Bengaluru | 2026-11-18 |  |
 | **Qualcomm** | [Engineer](https://careers.qualcomm.com/careers/job/446722076274) | SWE | Hyderabad | 2026-11-13 |  |
 | **Apple** | [Functional Software QA Engineer](https://jobs.apple.com/en-us/details/200691510/functional-software-qa-engineer) | SWE | Bengaluru | 2026-11-11 |  |

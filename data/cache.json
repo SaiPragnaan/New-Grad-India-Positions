@@ -5828,6 +5828,9 @@
  "Meta:1206110849029302": {
   "skip": true
  },
+ "Meta:1207169961830159": {
+  "skip": true
+ },
  "Meta:1209043004893414": {
   "skip": true
  },
@@ -6183,9 +6186,6 @@
  "Meta:1413600470222789": {
   "skip": true
  },
- "Meta:1414134214191432": {
-  "skip": true
- },
  "Meta:1414687763929828": {
   "skip": true
  },
@@ -6413,9 +6413,6 @@
   "skip": true
  },
  "Meta:1461053675924234": {
-  "skip": true
- },
- "Meta:1461164175486256": {
   "skip": true
  },
  "Meta:1463640159052438": {
@@ -7190,9 +7187,6 @@
   "skip": true
  },
  "Meta:1676541020697010": {
-  "skip": true
- },
- "Meta:1676903474082602": {
   "skip": true
  },
  "Meta:1677269310727708": {
@@ -8067,9 +8061,6 @@
   "skip": true
  },
  "Meta:2035912784006651": {
-  "skip": true
- },
- "Meta:2038889080121637": {
   "skip": true
  },
  "Meta:2041601249825323": {
@@ -9889,30 +9880,10 @@
   "software": true,
   "years": 1.0
  },
- "Microsoft:1970393557050960": {
-  "grad": false,
-  "software": true,
-  "years": 4.0
- },
  "Microsoft:1970393557074078": {
   "grad": false,
   "software": true,
   "years": null
- },
- "Microsoft:1970393557113347": {
-  "grad": false,
-  "software": true,
-  "years": 2.0
- },
- "Microsoft:1970393557114411": {
-  "grad": false,
-  "software": false,
-  "years": 10.0
- },
- "Microsoft:1970393557131017": {
-  "grad": false,
-  "software": true,
-  "years": 4.0
  },
  "Microsoft:1970393557131716": {
   "grad": false,
@@ -10232,15 +10203,6 @@
  "NielsenIQ:744000169289569": {
   "skip": true
  },
- "NielsenIQ:744000169392610": {
-  "grad": false,
-  "locations": [
-   "Chennai, India"
-  ],
-  "posted": "2026-12-30",
-  "software": false,
-  "years": 1.0
- },
  "NielsenIQ:744000169500299": {
   "grad": false,
   "locations": [
@@ -10249,6 +10211,24 @@
   "posted": "2026-12-31",
   "software": true,
   "years": 6.0
+ },
+ "NielsenIQ:744000169518008": {
+  "grad": false,
+  "locations": [
+   "Vadodara, India"
+  ],
+  "posted": "2026-12-31",
+  "software": true,
+  "years": 2.0
+ },
+ "NielsenIQ:744000169542074": {
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-31",
+  "software": false,
+  "years": 0.0
  },
  "Northern Trust:R158438": {
   "deadline": "2026-12-31",
@@ -11277,11 +11257,6 @@
   "software": true,
   "years": 1.0
  },
- "Qualcomm:446718146936": {
-  "grad": false,
-  "software": true,
-  "years": 6.0
- },
  "Qualcomm:446718405394": {
   "grad": false,
   "software": true,
@@ -11311,16 +11286,6 @@
   "grad": false,
   "software": true,
   "years": null
- },
- "Qualcomm:446719785836": {
-  "grad": false,
-  "software": true,
-  "years": null
- },
- "Qualcomm:446719814299": {
-  "grad": false,
-  "software": true,
-  "years": 2.0
  },
  "Qualcomm:446719935404": {
   "grad": false,
@@ -11432,25 +11397,10 @@
   "software": true,
   "years": 1.0
  },
- "Qualcomm:446722086417": {
-  "grad": false,
-  "software": true,
-  "years": null
- },
  "Qualcomm:446722206529": {
   "grad": true,
   "software": true,
   "years": 3.0
- },
- "Qualcomm:446722208738": {
-  "grad": false,
-  "software": true,
-  "years": 2.0
- },
- "Qualcomm:446722234783": {
-  "grad": false,
-  "software": true,
-  "years": 1.0
  },
  "Qualcomm:446722343492": {
   "grad": false,
@@ -11462,17 +11412,7 @@
   "software": true,
   "years": 3.0
  },
- "Qualcomm:446722447362": {
-  "grad": false,
-  "software": true,
-  "years": null
- },
  "Qualcomm:446722449458": {
-  "grad": false,
-  "software": true,
-  "years": 0.0
- },
- "Qualcomm:446722458331": {
   "grad": false,
   "software": true,
   "years": 0.0
@@ -11501,11 +11441,6 @@
   "grad": false,
   "software": true,
   "years": 1.0
- },
- "Qualcomm:446722651717": {
-  "grad": false,
-  "software": true,
-  "years": 2.0
  },
  "Qualcomm:446722664421": {
   "grad": false,
@@ -11773,16 +11708,6 @@
  },
  "ServiceNow:jbr0004056": {
   "skip": true
- },
- "ServiceNow:jbr0004212": {
-  "grad": false,
-  "locations": [
-   "Hyderabad-India, Hyderabad, India"
-  ],
-  "posted": "2026-12-16",
-  "software": true,
-  "title": "Software Engineer - Full Stack",
-  "years": 3.0
  },
  "ServiceNow:jbr0004504": {
   "skip": true
