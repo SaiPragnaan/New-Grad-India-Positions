@@ -4218,6 +4218,12 @@
   "software": true,
   "years": 4.0
  },
+ "JPMorgan Chase:210812261": {
+  "deadline": "2027-01-14",
+  "grad": false,
+  "software": false,
+  "years": null
+ },
  "KLA:2636502": {
   "grad": false,
   "locations": [
@@ -10235,6 +10241,15 @@
   "software": false,
   "years": 1.0
  },
+ "NielsenIQ:744000169500299": {
+  "grad": false,
+  "locations": [
+   "Pune, India"
+  ],
+  "posted": "2026-12-31",
+  "software": true,
+  "years": 6.0
+ },
  "Northern Trust:R158438": {
   "deadline": "2026-12-31",
   "grad": false,
@@ -10360,9 +10375,6 @@
   "skip": true
  },
  "Nutanix:33155": {
-  "skip": true
- },
- "Nutanix:33162": {
   "skip": true
  },
  "Nutanix:33179": {

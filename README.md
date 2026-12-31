@@ -7,7 +7,7 @@ Software, systems, AI/ML, data and quant openings in India for students and new 
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
 
-Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Wells Fargo, Workday, Zoom, athenahealth, eBay.
+Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Zoom, athenahealth, eBay.
 
 ## New grad / entry level
 
@@ -179,10 +179,11 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 
 The title is not senior and the posting gives no number of years. Some suit new grads, many do not: read before applying.
 
-<details><summary>Show 140 roles</summary>
+<details><summary>Show 141 roles</summary>
 
 | Company | Role | Field | Location | Posted | Closes |
 |---|---|---|---|---|---|
+| **JPMorgan Chase** | [Associate - Business Management - Data Analytics & Transformation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812261) | Data | Mumbai | 2026-12-31 | 2027-01-14 |
 | **Quadeye** | [Quantitative Researcher - Machine Learning / Data Science](https://www.quadeye.com/jobs/33/quantitative-researcher-machine-learning-data-science) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher Commodity, Crypto and India](https://www.quadeye.com/jobs/34/quantitative-researcher-commodity-crypto-and-india) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Systems Engineer - (C++ Developer)](https://www.quadeye.com/jobs/36/systems-engineer-c-developer) | Systems | Gurugram | 2026-12-29 |  |

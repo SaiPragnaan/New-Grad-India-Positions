@@ -620,6 +620,7 @@
   "locations": [
    "Bengaluru, Karnataka, IND"
   ],
+  "misses": 1,
   "posted": "2026-12-22",
   "title": "Applied Scientist I, Prime Video Experiences Technology",
   "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology"
@@ -1748,6 +1749,7 @@
   "locations": [
    "Bangalore, India"
   ],
+  "misses": 1,
   "posted": "2026-11-18",
   "title": "Associate SDE",
   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe"
@@ -1852,6 +1854,19 @@
   "posted": "2026-12-29",
   "title": "AI Model Optimization Engineer",
   "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1"
+ },
+ "JPMorgan Chase:210812261": {
+  "company": "JPMorgan Chase",
+  "deadline": "2027-01-14",
+  "field": "Data",
+  "first_seen": "2026-12-31",
+  "level": "unstated",
+  "locations": [
+   "Mumbai, Maharashtra, India"
+  ],
+  "posted": "2026-12-31",
+  "title": "Associate - Business Management - Data Analytics & Transformation",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812261"
  },
  "KLA:2644737-1": {
   "company": "KLA",
