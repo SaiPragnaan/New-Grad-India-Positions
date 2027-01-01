@@ -4849,16 +4849,6 @@
   "software": false,
   "years": 5.0
  },
- "Mastercard:R-294084": {
-  "deadline": "2026-12-30",
-  "grad": false,
-  "locations": [
-   "Gurgaon, India"
-  ],
-  "posted": "2026-11-30",
-  "software": false,
-  "years": 8.0
- },
  "Meta:1001245402541256": {
   "skip": true
  },
@@ -7783,9 +7773,6 @@
  "Meta:1849177283023720": {
   "skip": true
  },
- "Meta:1849789769345973": {
-  "skip": true
- },
  "Meta:1851134056233013": {
   "skip": true
  },
@@ -9086,9 +9073,6 @@
   "skip": true
  },
  "Meta:3680225632143182": {
-  "skip": true
- },
- "Meta:3713685685437806": {
   "skip": true
  },
  "Meta:3727662564049855": {
