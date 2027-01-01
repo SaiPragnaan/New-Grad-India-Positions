@@ -3,11 +3,11 @@
 Software, systems, AI/ML, data and quant openings in India for students and new graduates, collected every 3 hours from the companies' own careers feeds. Every link goes to the company's posting.
 
 <!-- jobs:start -->
-**125 new grad / entry-level** and **28 internship** openings across 255 companies. Last changed 2026-12-31.
+**119 new grad / entry-level** and **25 internship** openings across 255 companies. Last changed 2027-01-01.
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
 
-Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Workday, Zoom, athenahealth, eBay.
+Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Workday, Zoom, athenahealth, eBay.
 
 ## New grad / entry level
 
@@ -17,8 +17,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 |---|---|---|---|---|---|
 | **NielsenIQ** | [Associate Data Scientist](https://jobs.smartrecruiters.com/NielsenIQ/744000169542074-associate-data-scientist) | Data | Pune | 2026-12-31 |  |
 | **Amazon** | [Data Engineer I, SCOT BizOps Infrastructure](https://www.amazon.jobs/en/jobs/10639715/data-engineer-i-scot-bizops-infrastructure) | Data | Bengaluru | 2026-12-31 |  |
-| **NielsenIQ** | [Software Test Engineer](https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer) | SWE | Chennai | 2026-12-30 |  |
-| **Qualcomm** | [Associate Engineer](https://careers.qualcomm.com/careers/job/446722447362) | SWE | Hyderabad | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher - Derivatives and Crypto](https://www.quadeye.com/jobs/37/quantitative-researcher-derivatives-and-crypto) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher- All Asset Classes](https://www.quadeye.com/jobs/40/quantitative-researcher-all-asset-classes) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [2027 Graduate - Systems Engineer](https://www.quadeye.com/jobs/8/2027-graduate-systems-engineer) | Systems | Gurugram | 2026-12-29 |  |
@@ -43,9 +41,7 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **Qualcomm** | [Engineer](https://careers.qualcomm.com/careers/job/446722343492) | SWE | Hyderabad | 2026-12-17 |  |
 | **Qualcomm** | [ISP Algorithm Development Engineer](https://careers.qualcomm.com/careers/job/446722633775) | SWE | Bengaluru | 2026-12-17 |  |
 | **Qualcomm** | [AI-Assisted ISP Development Engineer](https://careers.qualcomm.com/careers/job/446722633786) | AI/ML | Bengaluru | 2026-12-17 |  |
-| **PayPal** | [Software Engineer, iOS](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495) | SWE | Bengaluru, Chennai | 2026-12-17 | 2026-12-31 |
 | **PayPal** | [Software Engineer, Fullstack](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1) | SWE | Chennai | 2026-12-17 |  |
-| **Northern Trust** | [Quantitative Engineer - Associate](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Quantitative-Engineer---Associate_R162452) | Quant | Bengaluru | 2026-12-16 | 2026-12-31 |
 | **PayPal** | [Software Engineer, iOS](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1) | SWE | Bengaluru, Chennai | 2026-12-15 |  |
 | **PhonePe** | [Site Reliability Engineer (1 to 3 Years) - Pune](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588-site-reliability-engineer-1-to-3-years-pune) | Systems | Pune | 2026-12-14 |  |
 | **Amazon** | [Systems Development Engineer I, FO Support, FO Support](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) | Systems | Hyderabad | 2026-12-14 |  |
@@ -65,7 +61,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **PhonePe** | [Site Reliability Engineer - Big Data (1 to 3 Years)](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144-site-reliability-engineer-big-data-1-to-3-years-) | Systems | Bengaluru | 2026-12-08 |  |
 | **Headout** | [Software Engineer in Test](https://jobs.ashbyhq.com/headout/575a9f45-486b-4368-a69c-aab596733817) | SWE | Bengaluru | 2026-12-08 |  |
 | **Amazon** | [Data Engineer I](https://www.amazon.jobs/en/jobs/10616803/data-engineer-i) | Data | Hyderabad | 2026-12-08 |  |
-| **Qualcomm** | [Camera Firmware Engineer](https://careers.qualcomm.com/careers/job/446722458331) | Systems | Hyderabad | 2026-12-07 |  |
 | **Cisco** | [Software Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032521-1) | SWE | Bengaluru | 2026-12-07 |  |
 | **Amazon** | [Data Engineer I, ISS Central Science and Analytics](https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics) | Data | Bengaluru | 2026-12-04 |  |
 | **PhonePe** | [Software Engineer - iOS](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007750-software-engineer-ios-) | SWE | Bengaluru | 2026-12-03 |  |
@@ -77,7 +72,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **Cisco** | [Cloud Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2032930-1) | Systems | Bengaluru, Hyderabad | 2026-11-30 |  |
 | **Cisco** | [Software Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030036-1) | SWE | Bengaluru | 2026-11-26 |  |
 | **Amazon** | [Software Dev Engineer I, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition) | SWE | Bengaluru | 2026-11-25 |  |
-| **Qualcomm** | [CPU Software Engineer](https://careers.qualcomm.com/careers/job/446722234783) | SWE | Bengaluru | 2026-11-24 |  |
 | **Cisco** | [Software Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031151-1) | SWE | Bengaluru | 2026-11-23 |  |
 | **Sigmoid** | [Data Scientist](https://job-boards.greenhouse.io/sigmoid/jobs/8951153002) | Data | Bengaluru | 2026-11-19 |  |
 | **Google** | [Data Engineer](https://www.google.com/about/careers/applications/jobs/results/96475915810153158-data-engineer) | Data | Bengaluru | 2026-11-18 |  |
@@ -148,8 +142,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **Quadeye** | [2027 Intern - Software Developer (Product)](https://www.quadeye.com/jobs/10/2027-intern-software-developer-product) | SWE | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [2027 Intern - Quant Researcher](https://www.quadeye.com/jobs/12/2027-intern-quant-researcher) | Quant | Gurugram | 2026-12-29 |  |
 | **S&P Global** | [Apprentice, Data Research](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Data-Research_333898-2) | Data | Ahmedabad | 2026-12-24 | 2027-01-04 |
-| **PayPal** | [Cyber Security Engineer – Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) | SWE | Bengaluru | 2026-12-22 | 2026-12-31 |
-| **PayPal** | [Machine Learning, AI Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940) | AI/ML | Bengaluru, Chennai | 2026-12-22 | 2026-12-31 |
 | **CloudSEK** | [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | SWE | Bengaluru | 2026-12-21 |  |
 | **Google** | [Research Scientist PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/116926126638408390-research-scientist-phd-intern-summer-2027) 🎓 | AI/ML | Hyderabad | 2026-12-18 |  |
 | **Red Hat** | [Apprentice – Associate Data Scientist (AI & Data)](https://redhat.wd5.myworkdayjobs.com/jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138) | AI/ML | Pune | 2026-12-15 | 2027-01-01 |
@@ -157,7 +149,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **PayPal** | [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) | Data | Chennai | 2026-12-15 |  |
 | **Microsoft** | [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) | AI/ML | India | 2026-12-14 |  |
 | **Amazon** | [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | SWE | Bengaluru | 2026-12-14 |  |
-| **Qualcomm** | [Interim Engineering Intern_2027_SW](https://careers.qualcomm.com/careers/job/446719785836) | SWE | Hyderabad | 2026-12-10 |  |
 | **HPE** | [Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844) | SWE | Bengaluru | 2026-12-10 |  |
 | **SambaNova** | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Systems | Bengaluru | 2026-12-04 |  |
 | **Proofpoint** | [AI Research Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075) | AI/ML | Hyderabad | 2026-12-03 | 2027-04-01 |
@@ -178,7 +169,7 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 
 The title is not senior and the posting gives no number of years. Some suit new grads, many do not: read before applying.
 
-<details><summary>Show 141 roles</summary>
+<details><summary>Show 133 roles</summary>
 
 | Company | Role | Field | Location | Posted | Closes |
 |---|---|---|---|---|---|
@@ -189,14 +180,10 @@ The title is not senior and the posting gives no number of years. Some suit new 
 | **Quadeye** | [Quantitative Researcher- Derivatives](https://www.quadeye.com/jobs/39/quantitative-researcher-derivatives) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Researcher- All Asset Classes \| All Market](https://www.quadeye.com/jobs/46/quantitative-researcher-all-asset-classes-all-market) | Quant | Gurugram | 2026-12-29 |  |
 | **Quadeye** | [Quantitative Trader](https://www.quadeye.com/jobs/47/quantitative-trader) | Quant | Gurugram | 2026-12-29 |  |
-| **Barclays** | [Data & Analytics](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Gurugram-DLF-Downtown/Data---Analytics_JR-0000123295-1) | Data | Gurugram | 2026-12-29 | 2026-12-31 |
-| **Barclays** | [Software Engineer AI](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer-AI_JR-0000135987) | AI/ML | Pune | 2026-12-29 | 2026-12-31 |
 | **Barclays** | [Platform Engineering](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Platform-Engineering_JR-0000100184) | Systems | Pune | 2026-12-28 | 2027-01-03 |
 | **Barclays** | [Software Engineer - AI](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137744-1) | SWE | Pune | 2026-12-28 | 2027-01-04 |
 | **Pure Storage** | [Member of Technical Staff, Kernel](https://job-boards.greenhouse.io/purestorage/jobs/8210171) | SWE | Bengaluru | 2026-12-27 |  |
-| **State Street** | [Data Engineer - Oficer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Data-Engineer---Oficer_R-801556) | Data | Bengaluru | 2026-12-24 | 2026-12-31 |
 | **Cisco** | [Software Engineer (004)](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer--004-_2034667-1) | SWE | Bengaluru | 2026-12-24 |  |
-| **Barclays** | [.Net Developer](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/XMLNAME-Net-Developer_JR-0000091499) | SWE | Pune | 2026-12-24 | 2026-12-31 |
 | **Amazon** | [System Development Engineer, Kindle Ingestion eXperience](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) | Systems | Bengaluru | 2026-12-24 |  |
 | **KLA** | [Product Development Applications Engineer - eBeam](https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Product-Development-Applications-Engineer---eBeam_2644737-1) | SWE | Chennai | 2026-12-23 |  |
 | **Google** | [Data and AI Engineer](https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer) | AI/ML | Hyderabad, Bengaluru | 2026-12-23 |  |
@@ -223,7 +210,6 @@ The title is not senior and the posting gives no number of years. Some suit new 
 | **Pure Storage** | [Devops Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8476128) | Systems | Bengaluru | 2026-12-16 |  |
 | **Morgan Stanley** | [Fixed Income Division - Associate/Senior Associate, Rates Trading Assistant (Mumbai)](https://morganstanley.eightfold.ai/careers/job/549801634533) | Quant | Mumbai | 2026-12-16 |  |
 | **Qualcomm** | [Engineer](https://careers.qualcomm.com/careers/job/446721997186) | SWE | Bengaluru | 2026-12-15 |  |
-| **Qualcomm** | [Engineer - SSG TME developer](https://careers.qualcomm.com/careers/job/446722086417) | SWE | Hyderabad | 2026-12-15 |  |
 | **Qualcomm** | [Automation Developer](https://careers.qualcomm.com/careers/job/446722665078) | SWE | Hyderabad | 2026-12-15 |  |
 | **HPE** | [Network Security Engineer - Security Service Edge](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Network-Security-Engineer---Security-Service-Edge_1217587-2) | SWE | Bengaluru | 2026-12-15 |  |
 | **Qualcomm** | [Engineer - Linux Audio Device Drivers](https://careers.qualcomm.com/careers/job/446722629740) | Systems | Hyderabad | 2026-12-14 |  |
@@ -232,14 +218,12 @@ The title is not senior and the posting gives no number of years. Some suit new 
 | **Amazon** | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics) | Systems | Hyderabad | 2026-12-14 |  |
 | **Amazon** | [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10627825/system-development-engineer-amazon-global-logistics) | Systems | Hyderabad | 2026-12-14 |  |
 | **Amazon** | [System Development Engineer, Salesforce & AWS Developer, Amazon Shipping](https://www.amazon.jobs/en/jobs/10627482/system-development-engineer-salesforce-aws-developer-amazon-shipping) | Systems | Hyderabad | 2026-12-12 |  |
-| **Northern Trust** | [Analyst (Python) - Software Engineering](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Analyst---Software-Engineering_R159413-1) | SWE | Pune | 2026-12-11 | 2026-12-31 |
 | **GitLab** | [Quality Assurance Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8970804002) | SWE | Bengaluru | 2026-12-09 |  |
 | **Bolna** | [Data Scientist](https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0) | Data | Bengaluru | 2026-12-09 |  |
 | **Amazon** | [System Development Engineer](https://www.amazon.jobs/en/jobs/10624106/system-development-engineer) | Systems | Bengaluru | 2026-12-09 |  |
 | **Cisco** | [Security Engineer – Cisco Identity Intelligence](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Security-Engineer---Cisco-Identity-Intelligence_2032439-1) | SWE | Bengaluru | 2026-12-08 |  |
 | **Cisco** | [Cloud Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2033846-1) | Systems | Bengaluru | 2026-12-08 |  |
 | **Deliveroo** | [Software Engineer- (Market Accelerator)](https://job-boards.greenhouse.io/deliveroo/jobs/8456045) | SWE | Hyderabad | 2026-12-07 |  |
-| **Applied Materials** | [Application Engineer](https://amat.wd1.myworkdayjobs.com/External/job/BangaloreIND/Application-Engineer_R2633864) | SWE | Bengaluru | 2026-12-07 | 2026-12-31 |
 | **Amazon** | [System Development Engineer, SNOW](https://www.amazon.jobs/en/jobs/10622196/system-development-engineer-snow) | Systems | Hyderabad | 2026-12-07 |  |
 | **Pure Storage** | [Member of Technical Staff - Site Reliability Engineering](https://job-boards.greenhouse.io/purestorage/jobs/8324417) | SWE | Bengaluru | 2026-12-04 |  |
 | **Tower Research Capital** | [Quantitative Analyst](https://www.tower-research.com/open-positions/?gh_jid=8441554) | Quant | GIFT City | 2026-12-03 |  |
@@ -307,7 +291,6 @@ The title is not senior and the posting gives no number of years. Some suit new 
 | **Plane** | [Software Engineer, Backend (Python)](https://jobs.ashbyhq.com/plane/00beeb42-56c0-48ce-9082-9fba93836b54) | SWE | India | 2026-07-14 |  |
 | **NK Securities Research** | [AI/ML Researcher](https://job-boards.eu.greenhouse.io/nksecuritiesresearch/jobs/4914411101) | AI/ML | Gurugram | 2026-07-01 |  |
 | **Amazon** | [Applied Scientist, International Machine Learning](https://www.amazon.jobs/en/jobs/10458636/applied-scientist-international-machine-learning) | AI/ML | Bengaluru | 2026-06-25 |  |
-| **LSEG** | [C# OR C++ / .NET Engineer](https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-BLR-Divyasree-Technopolis/C--OR-C-----NET-Engineer_R0117319) | Systems | Hyderabad | 2026-06-10 | 2026-12-31 |
 | **Proofpoint** | [Backend Golang Developer](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Bengaluru-India---Remote/Backend-Golang-Developer_R14190) | SWE | Bengaluru | 2026-05-13 |  |
 | **Proofpoint** | [Backend Golang Developer](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Bengaluru-India---Remote/Backend-Golang-Developer_R14192) | SWE | Bengaluru | 2026-05-13 |  |
 | **Plane** | [Software Engineer, Frontend (React)](https://jobs.ashbyhq.com/plane/15cf6387-af74-4616-924f-3659fb76de01) | SWE | India | 2026-04-22 |  |
