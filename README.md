@@ -3,11 +3,11 @@
 Software, systems, AI/ML, data and quant openings in India for students and new graduates, collected every 3 hours from the companies' own careers feeds. Every link goes to the company's posting.
 
 <!-- jobs:start -->
-**119 new grad / entry-level** and **25 internship** openings across 255 companies. Last changed 2027-01-01.
+**118 new grad / entry-level** and **23 internship** openings across 255 companies. Last changed 2027-01-02.
 
 🎓 = asks for a PhD (completed or in progress). *Closes* is blank when the company gives no date.
 
-Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PTC, PayPal, Philips, Proofpoint, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Workday, Zoom, athenahealth, eBay.
+Could not be checked in the latest run, so their rows may be out of date: Adobe, Analog Devices, Applied Materials, AstraZeneca, Barclays, BlackRock, Blackstone, Broadcom, Cadence, Ciena, Cisco, Citi, CrowdStrike, DXC Technology, Deutsche Bank, Equinix, F5, FICO, Fidelity, GE Aerospace, Genesys, GlobalFoundries, Guidewire, HP, HPE, Intel, KLA, LSEG, Lowe's, MUFG, Maersk, Marvell, Mastercard, Micron, Motorola Solutions, NVIDIA, Nasdaq, Nike, Northern Trust, Novartis, PayPal, Philips, Proofpoint, Rakuten, Red Hat, Rolls-Royce, S&P Global, SailPoint, Samsung, Silicon Labs, Sprinklr, State Street, Target, Thomson Reuters, Trimble, Visa, Visa (early careers), Wells Fargo, Workday, Zoom, athenahealth.
 
 ## New grad / entry level
 
@@ -25,7 +25,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **Intel** | [AI Model Optimization Engineer](https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0290481-1) | AI/ML | Bengaluru | 2026-12-29 |  |
 | **D. E. Shaw** | [Member/Senior Member, Tech Ops (GAI Tech)](https://www.deshawindia.com/careers/Member-Senior-Member-Tech-Ops-GAI-Tech-7310) | SWE | Hyderabad, Gurugram | 2026-12-29 |  |
 | **D. E. Shaw** | [Member/Senior Member, Data Engineer (Data Extraction)](https://www.deshawindia.com/careers/Member-Senior-Member-Data-Engineer-Data-Extraction-8617) | Data | Hyderabad, Bengaluru, Gurugram | 2026-12-29 |  |
-| **S&P Global** | [Data Research – Associate](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Data-Research---Associate_333914-1) | Data | Hyderabad | 2026-12-28 | 2027-01-01 |
 | **Google** | [Pre-Doctoral Researcher, University Graduate, 2027 Starts (Fixed-Term Contract)](https://www.google.com/about/careers/applications/jobs/results/131764895048704710-pre-doctoral-researcher-university-graduate-2027-starts-fixed-term-contract) | AI/ML | Bengaluru | 2026-12-24 |  |
 | **Cisco** | [Software Engineer](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2034672-1) | SWE | Bengaluru | 2026-12-24 |  |
 | **Apple** | [Site Reliability Engineer](https://jobs.apple.com/en-us/details/200701539/site-reliability-engineer) | Systems | Bengaluru | 2026-12-24 |  |
@@ -144,8 +143,6 @@ Titled as new grad or level 1, or asking for at most one year of experience.
 | **S&P Global** | [Apprentice, Data Research](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Data-Research_333898-2) | Data | Ahmedabad | 2026-12-24 | 2027-01-04 |
 | **CloudSEK** | [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | SWE | Bengaluru | 2026-12-21 |  |
 | **Google** | [Research Scientist PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/116926126638408390-research-scientist-phd-intern-summer-2027) 🎓 | AI/ML | Hyderabad | 2026-12-18 |  |
-| **Red Hat** | [Apprentice – Associate Data Scientist (AI & Data)](https://redhat.wd5.myworkdayjobs.com/jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138) | AI/ML | Pune | 2026-12-15 | 2027-01-01 |
-| **Red Hat** | [Apprentice - Associate Software Engineer](https://redhat.wd5.myworkdayjobs.com/jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139) | SWE | Pune | 2026-12-15 | 2027-01-01 |
 | **PayPal** | [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) | Data | Chennai | 2026-12-15 |  |
 | **Microsoft** | [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) | AI/ML | India | 2026-12-14 |  |
 | **Amazon** | [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | SWE | Bengaluru | 2026-12-14 |  |

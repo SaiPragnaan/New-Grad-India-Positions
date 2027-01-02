@@ -11406,11 +11406,6 @@
   "software": true,
   "years": 2.0
  },
- "Qualcomm:446722629740": {
-  "grad": false,
-  "software": true,
-  "years": null
- },
  "Qualcomm:446722633775": {
   "grad": false,
   "software": true,
@@ -12061,26 +12056,6 @@
    "Bengaluru, India"
   ],
   "posted": "2026-10-30",
-  "software": false,
-  "years": 6.0
- },
- "eBay:R0077155": {
-  "deadline": "2026-12-31",
-  "grad": false,
-  "locations": [
-   "Bengaluru, India"
-  ],
-  "posted": "2026-12-16",
-  "software": true,
-  "years": 4.0
- },
- "eBay:R0077650": {
-  "deadline": "2026-12-31",
-  "grad": false,
-  "locations": [
-   "Bengaluru, India"
-  ],
-  "posted": "2026-12-04",
   "software": false,
   "years": 6.0
  },
