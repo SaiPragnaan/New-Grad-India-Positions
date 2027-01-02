@@ -11218,6 +11218,11 @@
   "software": true,
   "years": 5.0
  },
+ "Qualcomm:446716241943": {
+  "grad": false,
+  "software": true,
+  "years": 2.0
+ },
  "Qualcomm:446717035100": {
   "grad": false,
   "software": true,
@@ -11302,6 +11307,11 @@
   "grad": false,
   "software": true,
   "years": 3.0
+ },
+ "Qualcomm:446721041865": {
+  "grad": false,
+  "software": true,
+  "years": 1.0
  },
  "Qualcomm:446721052756": {
   "grad": false,
